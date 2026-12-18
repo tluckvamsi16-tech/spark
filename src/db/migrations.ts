@@ -82,6 +82,16 @@ export const MIGRATIONS: string[] = [
     solved_at INTEGER
   );
   `,
+  // v3: Explore articles (Wikipedia) cached for offline reading
+  `
+  CREATE TABLE IF NOT EXISTS explore_articles (
+    title TEXT PRIMARY KEY NOT NULL,
+    json TEXT NOT NULL,
+    saved INTEGER NOT NULL DEFAULT 0,
+    viewed_at INTEGER NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS idx_explore_viewed ON explore_articles(viewed_at);
+  `,
 ];
 
 export const SCHEMA_VERSION = MIGRATIONS.length;
@@ -97,6 +107,7 @@ export const USER_TABLES = [
   'activity',
   'gym_sessions',
   'lab_progress',
+  'explore_articles',
 ] as const;
 
 export async function migrate(db: SqlDriver): Promise<number> {

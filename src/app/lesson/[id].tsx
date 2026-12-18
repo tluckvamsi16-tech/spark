@@ -177,6 +177,11 @@ export default function LessonScreen() {
             <T muted>{lesson.summary}</T>
           </View>
 
+          <Button
+            label="Watch as a reel with Kai's voice"
+            icon="play-circle"
+            onPress={() => router.navigate({ pathname: '/', params: { lesson: lesson.id } })}
+          />
           <ModeToggle mode={mode} onChange={setMode} />
 
           {mode === 'watch' ? (

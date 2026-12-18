@@ -9,13 +9,14 @@ export type KaiMood = 'happy' | 'think' | 'wow' | 'proud' | 'oops';
  * Kai: Spark's original guide character. A young inventor-scientist with
  * goggles, a lab coat and a habit of saying "Let's test it!".
  */
-export function KaiFigure({ mood = 'happy', t = 0 }: { mood?: KaiMood; t?: number }) {
+export function KaiFigure({ mood = 'happy', t = 0, talking = false }: { mood?: KaiMood; t?: number; talking?: boolean }) {
   const blink = (t % 3.6) > 3.45 ? 0.15 : 1;
   const bob = Math.sin(t * 2) * 1.2;
   const skin = '#F1C7A1';
   const hair = '#24304D';
   const brow = mood === 'think' ? 'M38,36 L46,35 M54,34 L62,32' : mood === 'oops' ? 'M38,33 L46,36 M54,36 L62,33' : 'M38,35 Q42,32 46,34 M54,34 Q58,32 62,35';
-  const mouth =
+  const open = talking ? 1 + 4 * Math.abs(Math.sin(t * 11) * Math.sin(t * 4.3 + 1)) : 0;
+  const mouth = talking ? <Ellipse cx={50} cy={56.5} rx={5} ry={open} fill="#7A2E2E" /> :
     mood === 'wow' ? <Ellipse cx={50} cy={57} rx={4} ry={5} fill="#7A2E2E" /> :
     mood === 'think' ? <Path d="M45,57 Q50,55 56,57" stroke="#7A2E2E" strokeWidth={2} fill="none" strokeLinecap="round" /> :
     mood === 'oops' ? <Path d="M44,58 Q50,54 56,58" stroke="#7A2E2E" strokeWidth={2} fill="none" strokeLinecap="round" /> :
@@ -60,14 +61,14 @@ export function KaiFigure({ mood = 'happy', t = 0 }: { mood?: KaiMood; t?: numbe
 }
 
 /** Animated Kai avatar. */
-export function Kai({ mood = 'happy', size = 56 }: { mood?: KaiMood; size?: number }) {
+export function Kai({ mood = 'happy', size = 56, talking = false, bg = '#DDEDEA' }: { mood?: KaiMood; size?: number; talking?: boolean; bg?: string }) {
   const reduce = useReduceMotion();
-  const t = useClock(!reduce);
+  const t = useClock(!reduce || talking);
   return (
     <View style={{ width: size, height: size }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       <Svg width={size} height={size} viewBox="0 0 100 100">
-        <Rect x={0} y={0} width={100} height={100} rx={28} fill="#DDEDEA" />
-        <KaiFigure mood={mood} t={t} />
+        <Rect x={0} y={0} width={100} height={100} rx={28} fill={bg} />
+        <KaiFigure mood={mood} t={t} talking={talking} />
       </Svg>
     </View>
   );

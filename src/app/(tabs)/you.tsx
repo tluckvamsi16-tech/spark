@@ -205,6 +205,15 @@ export default function YouScreen() {
             trackColor={{ true: colors.primary, false: colors.border }}
           />
         </Row>
+        <Row style={{ justifyContent: 'space-between', minHeight: 48 }}>
+          <T style={{ flex: 1 }}>Kai's voice in reels</T>
+          <Switch
+            value={settings.voiceOn}
+            onValueChange={(v) => set('voiceOn', v)}
+            accessibilityLabel="Kai's voice in reels"
+            trackColor={{ true: colors.primary, false: colors.border }}
+          />
+        </Row>
       </Card>
 
       <SectionHeader title="Goals" />

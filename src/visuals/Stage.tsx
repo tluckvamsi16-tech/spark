@@ -77,6 +77,22 @@ function StageInner({ visual, step = 0, params = {}, description, height }: Stag
   );
 }
 
+/** A stage driven by an outside clock (used by reels, which pause and sync to Kai's voice). */
+export function StageCanvas({ visual, step = 0, params = {}, t, description }: { visual: string; step?: number; params?: StageProps['params']; t: number; description: string }) {
+  const { isDark } = useApp();
+  const reduce = useReduceMotion();
+  const c = isDark ? sceneDark : sceneLight;
+  const Widget = isVisualId(visual) ? VISUALS[visual] : VISUALS.formula;
+  return (
+    <View accessible accessibilityRole="image" accessibilityLabel={description} style={{ width: '100%', aspectRatio: W / H, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: c.bg }}>
+      <Svg width="100%" height="100%" viewBox={`0 0 ${W} ${H}`}>
+        <Rect x={0} y={0} width={W} height={H} fill={c.bg} />
+        <Widget t={reduce ? 6 : t} step={step} p={params} c={c} />
+      </Svg>
+    </View>
+  );
+}
+
 /** Tap the stage to replay the animation from the start. */
 export function Stage(props: StageProps) {
   const [replays, setReplays] = useState(0);

@@ -11,6 +11,8 @@ export interface Settings {
   dailyLessonGoal: number;
   dailyQuestionGoal: number;
   reduceMotion: boolean;
+  /** Kai's voice in reels. */
+  voiceOn: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -20,6 +22,7 @@ export const DEFAULT_SETTINGS: Settings = {
   dailyLessonGoal: 1,
   dailyQuestionGoal: 10,
   reduceMotion: false,
+  voiceOn: true,
 };
 
 export type ActivityKind = 'lesson' | 'question' | 'gym';
@@ -224,6 +227,13 @@ export class Repository {
     return r?.t ?? null;
   }
 
+  /** Lessons to bring back in the reels feed: due reviews first, then recent mistakes. */
+  async reviewLessons(): Promise<string[]> {
+    const due = await this.dueCards(30);
+    const wrong = await this.mistakes(30);
+    return [...new Set([...due.map((c) => c.lessonId), ...wrong.map((m) => m.lessonId)])];
+  }
+
   /** Questions whose most recent answer was wrong. */
   async mistakes(limit = 100): Promise<MistakeRow[]> {
     const rows = await this.db.all<{ question_id: string; lesson_id: string; lapses: number; updated_at: number }>(
@@ -340,6 +350,38 @@ export class Repository {
   async bookmarks(): Promise<string[]> {
     const rows = await this.db.all<{ lesson_id: string }>('SELECT lesson_id FROM bookmarks ORDER BY created_at DESC');
     return rows.map((r) => r.lesson_id);
+  }
+
+  // ───────── Explore (Wikipedia articles kept for offline reading) ─────────
+  /** Remembers an article you opened. Keeps every saved one plus the 30 most recent others. */
+  async cacheArticle(title: string, json: string): Promise<void> {
+    const now = this.clock();
+    await this.db.run(
+      `INSERT INTO explore_articles (title, json, saved, viewed_at) VALUES (?, ?, 0, ?)
+       ON CONFLICT(title) DO UPDATE SET json = excluded.json, viewed_at = excluded.viewed_at`,
+      [title, json, now],
+    );
+    await this.db.run(
+      `DELETE FROM explore_articles WHERE saved = 0 AND title NOT IN
+        (SELECT title FROM explore_articles WHERE saved = 0 ORDER BY viewed_at DESC LIMIT 30)`,
+    );
+  }
+
+  async cachedArticle(title: string): Promise<{ json: string; saved: boolean } | null> {
+    const r = await this.db.first<{ json: string; saved: number }>('SELECT json, saved FROM explore_articles WHERE title = ?', [title]);
+    return r ? { json: r.json, saved: r.saved === 1 } : null;
+  }
+
+  async setArticleSaved(title: string, saved: boolean): Promise<void> {
+    await this.db.run('UPDATE explore_articles SET saved = ? WHERE title = ?', [saved ? 1 : 0, title]);
+  }
+
+  async exploreHistory(limit = 30): Promise<{ title: string; saved: boolean; viewedAt: number }[]> {
+    const rows = await this.db.all<{ title: string; saved: number; viewed_at: number }>(
+      'SELECT title, saved, viewed_at FROM explore_articles ORDER BY saved DESC, viewed_at DESC LIMIT ?',
+      [limit],
+    );
+    return rows.map((r) => ({ title: r.title, saved: r.saved === 1, viewedAt: r.viewed_at }));
   }
 
   // ───────── Backup, restore and reset ─────────

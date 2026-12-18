@@ -38,6 +38,7 @@ function Navigator() {
         <Stack.Screen name="shortcuts" options={{ title: 'Shortcut Lab' }} />
         <Stack.Screen name="lab/index" options={{ title: "Kai's Lab" }} />
         <Stack.Screen name="lab/[id]" options={{ title: "Kai's Lab" }} />
+        <Stack.Screen name="explore/[title]" options={{ headerShown: false }} />
       </Stack>
     </>
   );
