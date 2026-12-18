@@ -1,0 +1,101 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Fail early if the signing key is missing
+        env:
+          KS: ${{ secrets.SPARK_KEYSTORE_BASE64 }}
+          KSP: ${{ secrets.SPARK_KEYSTORE_PASSWORD }}
+          KA: ${{ secrets.SPARK_KEY_ALIAS }}
+          KP: ${{ secrets.SPARK_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KS" ] || [ -z "$KSP" ] || [ -z "$KA" ] || [ -z "$KP" ]; then
+            echo "::error::Signing secrets are missing. Add SPARK_KEYSTORE_BASE64, SPARK_KEYSTORE_PASSWORD, SPARK_KEY_ALIAS and SPARK_KEY_PASSWORD in repository settings."
+            exit 1
+          fi
+
+      - name: Compute version code
+        run: echo "SPARK_VERSION_CODE=$(( ${{ github.run_number }} + ${{ vars.VERSION_CODE_OFFSET || 0 }} ))" >> "$GITHUB_ENV"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck and test
+        run: npm run typecheck && npm test
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      - name: Restore signing key
+        env:
+          KS: ${{ secrets.SPARK_KEYSTORE_BASE64 }}
+        run: |
+          echo "$KS" | base64 --decode > "$RUNNER_TEMP/spark-upload.jks"
+          echo "SPARK_KEYSTORE_PATH=$RUNNER_TEMP/spark-upload.jks" >> "$GITHUB_ENV"
+
+      - name: Generate native Android project
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Build release APK
+        env:
+          SPARK_KEYSTORE_PASSWORD: ${{ secrets.SPARK_KEYSTORE_PASSWORD }}
+          SPARK_KEY_ALIAS: ${{ secrets.SPARK_KEY_ALIAS }}
+          SPARK_KEY_PASSWORD: ${{ secrets.SPARK_KEY_PASSWORD }}
+        run: |
+          cd android
+          ./gradlew assembleRelease --no-daemon
+          VERSION=$(node -p "require('../package.json').version")
+          mkdir -p ../dist
+          cp app/build/outputs/apk/release/app-release.apk "../dist/Spark-v${VERSION}-build${SPARK_VERSION_CODE}.apk"
+
+      - name: Verify the APK is signed with the upload key
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs dist/*.apk | tee dist/signature.txt
+          if grep -q "CN=Android Debug" dist/signature.txt; then
+            echo "::error::APK is signed with the debug key; check the signing secrets."; exit 1
+          fi
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Spark-apk-build${{ env.SPARK_VERSION_CODE }}
+          path: dist/*.apk
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ env.SPARK_VERSION_CODE }}
+          name: Spark build ${{ env.SPARK_VERSION_CODE }}
+          body: |
+            Install this APK over your existing Spark app; your progress is kept.
+            Commit: ${{ github.sha }}
+          files: dist/*.apk
