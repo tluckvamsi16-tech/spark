@@ -1,0 +1,166 @@
+{
+  "packId": "core-space",
+  "version": 1,
+  "title": "Core Space and Astronomy",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "space-orbits",
+      "subjectId": "space",
+      "title": "Orbits: How Satellites Stay Up",
+      "summary": "A satellite is always falling, but moving sideways so fast that it keeps missing the Earth. Here is the physics, from the Space Station to GPS.",
+      "level": "intermediate",
+      "minutes": 13,
+      "tags": ["orbit", "satellite", "gravity", "space station", "geostationary", "gps", "kepler", "space"],
+      "aliases": ["orbits", "satellites", "how satellites stay in orbit", "weightlessness"],
+      "whatIsIt": "An orbit is the curved path of an object moving around a larger body under gravity. The Moon orbits Earth, Earth orbits the Sun, and thousands of artificial satellites orbit Earth, relaying communications, forecasting weather, mapping the land and providing navigation.\n\nA satellite stays up not because gravity is absent but because it is moving sideways fast enough that, as it falls, the curved Earth falls away beneath it.",
+      "imagine": "Newton imagined a cannon on a very tall mountain. Fire a ball slowly and it lands nearby. Fire faster and it lands farther away. Fire fast enough, about 7.9 km/s at the surface if there were no air, and the ground curves away as fast as the ball drops. The ball never lands: it is in orbit.",
+      "howItWorks": [
+        "Gravity pulls the satellite towards Earth's centre, continuously bending its path.",
+        "Its sideways speed carries it forward. The combination is a curve that wraps around the planet.",
+        "For a circular orbit, gravity supplies exactly the centripetal force needed: GMm/r² = mv²/r, so v = √(GM/r).",
+        "Lower orbits need higher speeds and have shorter periods. The International Space Station, about 400 km up, moves at about 7.7 km/s and circles Earth roughly every 92 minutes.",
+        "At about 35 786 km above the equator, a satellite takes one sidereal day (23 h 56 min) per orbit, so it hovers over the same spot: a geostationary orbit, used by many TV and weather satellites.",
+        "Rockets reach orbit mainly by going sideways fast, not just by going up. Most of their fuel is spent gaining horizontal speed."
+      ],
+      "whyItWorks": "Newton's law of gravitation says every mass attracts every other with a force F = GMm/r². His first law says a moving object goes straight unless a force acts. Combine them: gravity constantly turns the satellite's straight-line motion into a curve. If the speed is just right for the distance, the curve is a circle; slightly more or less gives an ellipse.\n\nAstronauts float inside the Space Station not because there is no gravity (at 400 km it is still about 90% as strong as on the ground) but because they and the station are falling together. With nothing pushing up on them, they feel weightless. This is called free fall.",
+      "formulas": [
+        {
+          "id": "gravitation",
+          "name": "Newton's law of universal gravitation",
+          "expression": "F = G × M × m ÷ r²",
+          "variables": [
+            { "symbol": "G", "meaning": "gravitational constant, 6.674 × 10⁻¹¹", "unit": "N·m²/kg²" },
+            { "symbol": "M, m", "meaning": "the two masses", "unit": "kg" },
+            { "symbol": "r", "meaning": "distance between their centres", "unit": "m" }
+          ],
+          "notes": "Doubling the distance cuts the force to a quarter (inverse-square law)."
+        },
+        {
+          "id": "orbital-speed",
+          "name": "Circular orbital speed",
+          "expression": "v = √(G × M ÷ r)",
+          "variables": [
+            { "symbol": "GM", "meaning": "for Earth ≈ 3.99 × 10¹⁴", "unit": "m³/s²" },
+            { "symbol": "r", "meaning": "orbit radius from Earth's centre (Earth's radius ≈ 6 371 km + altitude)", "unit": "m" }
+          ],
+          "example": "At 400 km altitude, r ≈ 6.77 × 10⁶ m: v ≈ √(5.89 × 10⁷) ≈ 7 680 m/s."
+        },
+        {
+          "id": "kepler-third",
+          "name": "Kepler's third law",
+          "expression": "T² ∝ r³   (exactly, T² = 4π²r³ ÷ GM)",
+          "variables": [
+            { "symbol": "T", "meaning": "orbital period", "unit": "s" },
+            { "symbol": "r", "meaning": "orbit radius (semi-major axis for ellipses)", "unit": "m" }
+          ]
+        }
+      ],
+      "examples": [
+        { "title": "GPS navigation", "body": "About 30 GPS satellites orbit roughly 20 200 km up, each circling Earth twice a day. Your phone measures how long signals from at least four of them take to arrive and calculates its position. Their atomic clocks must be corrected for relativity by about 38 microseconds per day, or positions would drift by kilometres each day." },
+        { "title": "Space debris", "body": "At orbital speeds even a paint fleck carries a lot of energy. The Space Station has shielding and sometimes manoeuvres to dodge tracked debris." },
+        { "title": "Indian missions", "body": "ISRO's Mars Orbiter Mission (2013) and Chandrayaan missions used repeated engine burns near Earth to raise their orbits step by step, saving fuel before heading out." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "There is no gravity in space.", "fact": "Gravity extends indefinitely, weakening with distance. It holds the Moon in orbit 384 000 km away. Astronauts feel weightless because they are in free fall." },
+        { "myth": "Satellites need engines running to stay in orbit.", "fact": "In a vacuum nothing slows them down, so no thrust is needed. Low satellites do brush the thin upper atmosphere, so they occasionally fire thrusters to make up for the drag." },
+        { "myth": "Heavier satellites need to go faster to stay up.", "fact": "Orbital speed depends only on the central body's mass and the orbit radius. The satellite's own mass cancels out." }
+      ],
+      "questions": [
+        { "id": "space-orbits:q1", "type": "truefalse", "prompt": "Astronauts float on the International Space Station because there is no gravity at that height.", "answer": false, "explanation": "Gravity there is about 90% of surface gravity. They float because they and the station are in continuous free fall.", "difficulty": 1 },
+        { "id": "space-orbits:q2", "type": "numeric", "prompt": "Using v = √(GM/r) with GM = 3.99 × 10¹⁴ m³/s² and r = 6.77 × 10⁶ m, find the orbital speed in km/s (one decimal place).", "answer": 7.7, "tolerance": 0.05, "unit": "km/s", "explanation": "GM/r ≈ 5.89 × 10⁷ m²/s²; the square root is about 7 680 m/s ≈ 7.7 km/s.", "difficulty": 3 },
+        { "id": "space-orbits:q3", "type": "mcq", "prompt": "What is special about a geostationary orbit?", "options": ["It passes over both poles", "Its period matches Earth's rotation, so it stays above one point on the equator", "It is the lowest possible orbit", "Satellites there need no power"], "answer": 1, "explanation": "At about 35 786 km above the equator, the orbital period equals one sidereal day.", "difficulty": 1 },
+        { "id": "space-orbits:q4", "type": "mcq", "prompt": "If a satellite moves to an orbit twice as far from Earth's centre, the gravitational force on it becomes:", "options": ["Half as strong", "A quarter as strong", "Twice as strong", "Unchanged"], "answer": 1, "explanation": "Gravity follows an inverse-square law: (1/2)² = 1/4.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "phys-newtons-laws", "type": "prerequisite" },
+        { "id": "arith-speed-distance", "type": "prerequisite" },
+        { "id": "space-stars", "type": "related" },
+        { "id": "trig-heights-distances", "type": "related", "note": "Parallax measures distances to stars." }
+      ],
+      "advanced": "Kepler discovered his three laws of planetary motion from Tycho Brahe's observations between 1609 and 1619: orbits are ellipses with the Sun at one focus; a line from Sun to planet sweeps out equal areas in equal times; and T² ∝ a³. Newton showed in 1687 that all three follow from an inverse-square law of gravity.\n\nMoving between orbits uses Hohmann transfers: an engine burn raises the far side of the orbit into an ellipse, and a second burn at the high point circularises it. Counterintuitively, to catch up with a spacecraft ahead of you in the same orbit, you briefly slow down, dropping to a lower, faster orbit, then speed up to climb back.\n\nGPS needs both of Einstein's theories. Special relativity makes the fast-moving satellite clocks run about 7 µs/day slow; general relativity makes them, being higher in Earth's gravity well, run about 45 µs/day fast. The net +38 µs/day is corrected in the system.",
+      "revision": [
+        "An orbit is continuous falling while moving sideways.",
+        "F = GMm/r²: inverse-square law.",
+        "Circular orbit speed v = √(GM/r); independent of satellite mass.",
+        "ISS: ~400 km, ~7.7 km/s, ~92 min per orbit.",
+        "Geostationary: ~35 786 km, one sidereal day.",
+        "Weightlessness is free fall, not absence of gravity."
+      ],
+      "sources": [
+        { "title": "OpenStax University Physics Vol. 1, Ch. 13: Gravitation", "url": "https://openstax.org/details/books/university-physics-volume-1", "license": "CC BY 4.0" },
+        { "title": "OpenStax Astronomy 2e, Ch. 3: Orbits and Gravity", "url": "https://openstax.org/details/books/astronomy-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "space-stars",
+      "subjectId": "space",
+      "title": "How Stars Shine: Nuclear Fusion",
+      "summary": "The Sun turns about four million tonnes of matter into energy every second. Here is how fusion works, why stars don't explode or collapse, and where the elements came from.",
+      "level": "intermediate",
+      "minutes": 13,
+      "tags": ["stars", "sun", "fusion", "e=mc2", "hydrogen", "helium", "supernova", "elements", "space"],
+      "aliases": ["how the sun works", "nuclear fusion", "how stars produce energy", "stellar evolution"],
+      "whatIsIt": "A star is a huge ball of hot gas (mostly hydrogen and helium) held together by its own gravity and powered by nuclear fusion in its core. Fusion joins light atomic nuclei into heavier ones, releasing energy.\n\nThe Sun is an ordinary, middle-aged star about 4.6 billion years old. In its core, at roughly 15 million °C, it fuses hydrogen into helium. The energy works its way out and leaves the surface as sunlight, which takes about 8 minutes 20 seconds to reach Earth.",
+      "imagine": "Picture a balloon kept inflated by a heater inside. Gravity squeezes the balloon inward; heat from the core pushes outward. If the heater grows hotter, the balloon swells and cools slightly; if it weakens, the balloon shrinks, squeezes and heats up again. A star is a self-adjusting balance like this, lasting billions of years.",
+      "howItWorks": [
+        "Gravity compresses the star's core, making it extremely hot and dense.",
+        "At these temperatures hydrogen nuclei (protons) move fast enough to overcome their electrical repulsion, getting close enough for the strong nuclear force to bind them.",
+        "Through a chain of steps (the proton–proton chain), four protons become one helium-4 nucleus.",
+        "The helium nucleus has about 0.7% less mass than the four protons. That missing mass becomes energy, as described by E = mc².",
+        "Energy diffuses outward through the radiative zone (a slow random walk of absorption and re-emission) and then rises by convection to the surface.",
+        "Outward pressure from the hot gas balances gravity's inward pull: hydrostatic equilibrium."
+      ],
+      "whyItWorks": "Einstein's E = mc² says mass and energy are interchangeable, with c² ≈ 9 × 10¹⁶ m²/s² as the exchange rate. A tiny amount of mass therefore corresponds to a vast amount of energy. The Sun converts about 4.3 million tonnes of mass per second into energy, producing about 3.8 × 10²⁶ watts.\n\nFusion releases energy for light elements because the nucleons in the product are more tightly bound. Binding energy per nucleon rises from hydrogen up to around iron and nickel. Beyond iron, fusion absorbs energy instead of releasing it, which is why iron marks the end of the road for energy production in stellar cores.",
+      "formulas": [
+        {
+          "id": "emc2",
+          "name": "Mass–energy equivalence",
+          "expression": "E = m × c²",
+          "variables": [
+            { "symbol": "E", "meaning": "energy", "unit": "J" },
+            { "symbol": "m", "meaning": "mass converted", "unit": "kg" },
+            { "symbol": "c", "meaning": "speed of light ≈ 3.00 × 10⁸", "unit": "m/s" }
+          ],
+          "example": "1 kg of mass ↔ 9 × 10¹⁶ J, roughly the energy of 21 million tonnes of TNT."
+        }
+      ],
+      "examples": [
+        { "title": "You are made of star stuff", "body": "Hydrogen and most helium date from the Big Bang. Carbon, oxygen, nitrogen and other elements up to iron were made by fusion in stars. Many heavier elements formed in supernova explosions and in collisions of neutron stars, which scatter them into space to form new stars, planets and people." },
+        { "title": "Fusion power on Earth", "body": "Experimental reactors such as tokamaks confine hydrogen isotopes at over 100 million °C using magnetic fields. In 2022 the US National Ignition Facility achieved a laser-driven fusion reaction that released more energy than the lasers delivered to the fuel, though not yet more than the facility used overall." },
+        { "title": "Solar energy", "body": "Solar panels, wind (driven by uneven solar heating) and the food we eat all ultimately run on energy released by fusion in the Sun." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "The Sun is burning, like a giant fire.", "fact": "Burning is a chemical reaction needing oxygen. The Sun is powered by nuclear fusion, which releases millions of times more energy per kilogram of fuel." },
+        { "myth": "The Sun will explode as a supernova.", "fact": "The Sun is not massive enough. In about 5 billion years it will swell into a red giant, shed its outer layers and leave behind a white dwarf." },
+        { "myth": "Stars are all the same, just at different distances.", "fact": "Stars differ hugely in mass, temperature, size and colour. Blue stars are hottest, red stars coolest, and the most massive stars live only a few million years." }
+      ],
+      "questions": [
+        { "id": "space-stars:q1", "type": "mcq", "prompt": "What balances gravity to stop a star collapsing?", "options": ["Its magnetic field", "Outward pressure from hot gas and radiation", "Its rotation", "The pull of other stars"], "answer": 1, "explanation": "Hydrostatic equilibrium: pressure from energy released in the core balances gravity.", "difficulty": 1 },
+        { "id": "space-stars:q2", "type": "mcq", "prompt": "In hydrogen fusion, roughly what fraction of the mass is converted to energy?", "options": ["About 0.7%", "About 7%", "About 50%", "All of it"], "answer": 0, "explanation": "A helium-4 nucleus has about 0.7% less mass than four protons.", "difficulty": 2 },
+        { "id": "space-stars:q3", "type": "truefalse", "prompt": "The Sun produces energy by chemical burning of hydrogen with oxygen.", "answer": false, "explanation": "It produces energy by nuclear fusion of hydrogen into helium, with no oxygen involved.", "difficulty": 1 },
+        { "id": "space-stars:q4", "type": "numeric", "prompt": "Using E = mc² with c = 3 × 10⁸ m/s, how much energy (in units of 10¹⁶ J) is equivalent to 1 kg of mass?", "answer": 9, "unit": "× 10¹⁶ J", "explanation": "E = 1 × (3 × 10⁸)² = 9 × 10¹⁶ J.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "chem-atoms-elements", "type": "prerequisite" },
+        { "id": "space-orbits", "type": "related" },
+        { "id": "bio-photosynthesis", "type": "applies-in", "note": "Sunlight powers life on Earth." },
+        { "id": "every-sky-blue", "type": "related" }
+      ],
+      "advanced": "A photon produced in the Sun's core does not fly straight out. It is absorbed and re-emitted countless times in random directions; estimates of how long energy takes to reach the surface range from thousands to over a hundred thousand years. Neutrinos, also produced by fusion, barely interact and escape in about two seconds. Detecting solar neutrinos confirmed fusion as the Sun's power source, and a shortfall in the numbers detected led to the discovery that neutrinos have mass (Nobel Prize, 2015).\n\nA star's mass determines its fate. Stars below about 8 solar masses end as white dwarfs. More massive stars build up layers fusing ever-heavier elements, until an iron core collapses in a fraction of a second, triggering a core-collapse supernova and leaving a neutron star or black hole.",
+      "revision": [
+        "Stars are powered by nuclear fusion, not burning.",
+        "Sun's core ≈ 15 million °C; fuses hydrogen into helium.",
+        "~0.7% of mass becomes energy: E = mc².",
+        "Gravity is balanced by pressure (hydrostatic equilibrium).",
+        "Elements up to iron are made in stars; many heavier ones in supernovae and neutron-star mergers.",
+        "Sunlight takes ~8 min 20 s to reach Earth."
+      ],
+      "sources": [
+        { "title": "OpenStax Astronomy 2e, Ch. 16: The Sun: A Nuclear Powerhouse", "url": "https://openstax.org/details/books/astronomy-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

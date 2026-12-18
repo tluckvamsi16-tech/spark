@@ -1,0 +1,149 @@
+{
+  "packId": "core-psychology",
+  "version": 1,
+  "title": "Psychology and the Brain",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "psych-neurons",
+      "subjectId": "psychology",
+      "title": "Neurons: How Your Brain Sends Signals",
+      "summary": "About 86 billion cells that talk with electricity and chemicals. How a signal fires, crosses a gap, and how practice rewires the brain.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["neuron", "brain", "nervous system", "synapse", "neurotransmitter", "action potential", "neuroplasticity", "psychology"],
+      "aliases": ["nerve cells", "how the brain works", "synapses", "brain signals"],
+      "whatIsIt": "A neuron is a cell specialised to send signals. Your brain contains roughly 86 billion of them, each connected to thousands of others. Neurons carry everything you sense, think, remember and do.\n\nA typical neuron has branching dendrites that receive signals, a cell body, and a long axon that sends a signal onward to other neurons, muscles or glands.",
+      "imagine": "Picture a line of people passing a message. Each person listens to several neighbours, and if enough of them shout at once, that person shouts too, passing the message on. Neurons work like this, except the shout is an electrical pulse and the gap between people is crossed by chemical messengers.",
+      "howItWorks": [
+        "At rest, the inside of a neuron is about 70 millivolts negative compared with the outside, because of how ions are distributed across its membrane.",
+        "Signals from other neurons nudge this voltage up or down. If it rises past a threshold, channels open and sodium ions rush in: the neuron fires an action potential.",
+        "The pulse travels down the axon like a wave. Potassium ions flowing out reset the membrane behind it.",
+        "Fatty myelin insulation lets the signal jump between gaps, reaching speeds of up to about 100 metres per second.",
+        "At the axon's end, the electrical signal triggers the release of neurotransmitters, which cross a tiny gap (the synapse) and bind to receptors on the next cell.",
+        "Some neurotransmitters, such as glutamate, excite the next neuron; others, such as GABA, inhibit it."
+      ],
+      "whyItWorks": "Neurons use electricity for speed within a cell and chemistry for flexibility between cells. The electrical pulse is all-or-nothing: a neuron either fires fully or not at all. A stronger stimulus does not make bigger pulses; it makes more pulses per second.\n\nSynapses are where learning happens. When two connected neurons are repeatedly active together, the connection between them tends to strengthen, an idea proposed by psychologist Donald Hebb in 1949 and often summarised as “neurons that fire together wire together”. This lifelong ability of the brain to change its connections is called neuroplasticity.",
+      "formulas": [
+        {
+          "id": "conduction-time",
+          "name": "Signal travel time",
+          "expression": "t = d ÷ v",
+          "variables": [
+            { "symbol": "t", "meaning": "time for the signal to arrive", "unit": "s" },
+            { "symbol": "d", "meaning": "length of the nerve path", "unit": "m" },
+            { "symbol": "v", "meaning": "conduction speed (about 1–120 depending on the fibre)", "unit": "m/s" }
+          ],
+          "example": "From toe to spinal cord, about 1 m at 50 m/s: t = 0.02 s = 20 ms."
+        }
+      ],
+      "examples": [
+        { "title": "Reflexes", "body": "When you touch something hot, a signal can loop through your spinal cord and back to your muscles before your brain registers pain, saving precious milliseconds." },
+        { "title": "Medicines and drugs", "body": "Many medicines act at synapses. Some antidepressants change how long serotonin stays in the synapse; local anaesthetics block the sodium channels that let pain signals fire." },
+        { "title": "Multiple sclerosis", "body": "In multiple sclerosis, the immune system damages myelin, slowing or blocking nerve signals and causing problems with movement, vision and sensation." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "We only use 10% of our brains.", "fact": "Brain imaging shows activity across virtually all regions over the course of a day. The brain is about 2% of body weight but uses roughly 20% of the body's energy; it would not stay that expensive if 90% were idle." },
+        { "myth": "Adult brains can't change.", "fact": "Connections keep strengthening, weakening and reorganising throughout life. That is how adults learn new skills and recover after some injuries." },
+        { "myth": "People are either “left-brained” (logical) or “right-brained” (creative).", "fact": "Some functions are lateralised, such as language in most people's left hemisphere, but large studies find no evidence that individuals rely on one side overall." }
+      ],
+      "questions": [
+        { "id": "psych-neurons:q1", "type": "mcq", "prompt": "What crosses the synapse to pass a signal to the next neuron?", "options": ["Electrons", "Neurotransmitters", "Blood cells", "Myelin"], "answer": 1, "explanation": "The electrical signal triggers the release of chemical neurotransmitters, which cross the gap and bind to receptors.", "difficulty": 1 },
+        { "id": "psych-neurons:q2", "type": "truefalse", "prompt": "Humans use only about 10% of their brains.", "answer": false, "explanation": "Imaging shows activity across almost all brain regions; the 10% idea is a myth.", "difficulty": 1 },
+        { "id": "psych-neurons:q3", "type": "numeric", "prompt": "A nerve signal travels 1 m at 50 m/s. How many milliseconds does it take?", "answer": 20, "unit": "ms", "explanation": "t = 1 ÷ 50 = 0.02 s = 20 ms.", "difficulty": 2 },
+        { "id": "psych-neurons:q4", "type": "mcq", "prompt": "A stronger touch on your skin is signalled mainly by:", "options": ["Bigger action potentials", "More action potentials per second", "Slower action potentials", "Different neurotransmitters only"], "answer": 1, "explanation": "Action potentials are all-or-nothing, so intensity is coded by firing rate (and by how many neurons fire).", "difficulty": 2 },
+        { "id": "psych-neurons:q5", "type": "mcq", "prompt": "Which neurotransmitter is the brain's main inhibitory (calming) signal?", "options": ["Glutamate", "GABA", "Adrenaline", "Insulin"], "answer": 1, "explanation": "GABA reduces the chance that the next neuron fires; glutamate is the main excitatory neurotransmitter.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "mind-memory-spacing", "type": "leads-to", "note": "Memory is built from strengthened synapses." },
+        { "id": "anat-eye", "type": "related", "note": "The retina is made of neurons." },
+        { "id": "phys-ohms-law", "type": "related", "note": "Nerve signals are electrical." },
+        { "id": "bio-cell", "type": "prerequisite" }
+      ],
+      "advanced": "The resting potential arises because the sodium–potassium pump moves three Na⁺ ions out for every two K⁺ ions in, and the membrane at rest lets K⁺ leak out more easily than Na⁺ leaks in. The Nernst equation gives the voltage at which each ion would be in balance; the resting potential sits close to potassium's.\n\nAn action potential is a positive-feedback loop: a little depolarisation opens voltage-gated sodium channels, which depolarises further, opening more. Sodium channels then inactivate and potassium channels open, repolarising the membrane. A brief refractory period stops the signal travelling backwards. Alan Hodgkin and Andrew Huxley described this mathematically from experiments on squid giant axons, earning the 1963 Nobel Prize.\n\nLong-term potentiation, a lasting increase in synaptic strength after repeated stimulation, is a leading cellular model of learning and memory.",
+      "revision": [
+        "~86 billion neurons; dendrites receive, axon sends.",
+        "Resting voltage about −70 mV; past threshold → action potential.",
+        "All-or-nothing; intensity = firing rate.",
+        "Myelin speeds signals (up to ~100 m/s).",
+        "Synapse: neurotransmitters cross a gap; glutamate excites, GABA inhibits.",
+        "Practice strengthens synapses: neuroplasticity."
+      ],
+      "sources": [
+        { "title": "OpenStax Psychology 2e, Ch. 3: Biopsychology", "url": "https://openstax.org/details/books/psychology-2e", "license": "CC BY 4.0" },
+        { "title": "OpenStax Anatomy and Physiology 2e, Ch. 12: The Nervous System and Nervous Tissue", "url": "https://openstax.org/details/books/anatomy-and-physiology-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "psych-biases",
+      "subjectId": "psychology",
+      "title": "Cognitive Biases: Why Smart People Make Mistakes",
+      "summary": "The mental shortcuts that make us fast, and the predictable errors they cause, with practical ways to think more clearly.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": ["cognitive bias", "confirmation bias", "anchoring", "heuristics", "decision making", "critical thinking", "psychology"],
+      "aliases": ["biases", "thinking errors", "heuristics", "thinking fast and slow"],
+      "whatIsIt": "A cognitive bias is a systematic pattern of error in thinking. Biases are not random mistakes or signs of low intelligence; everyone has them. They come from mental shortcuts (heuristics) that usually serve us well but mislead us in predictable ways.\n\nKnowing the common biases will not make you immune, but it helps you notice situations where a careful second look is worth it.",
+      "imagine": "Your brain is like a busy chef in a rush. Most of the time, cooking by habit and instinct works brilliantly. But occasionally the chef grabs salt instead of sugar because the jars look alike. Biases are those predictable grabs for the wrong jar.",
+      "howItWorks": [
+        "Psychologists often describe two modes of thinking: fast, automatic and intuitive (sometimes called System 1), and slow, effortful and deliberate (System 2).",
+        "Fast thinking uses shortcuts: judging by what comes to mind easily, by first impressions, or by how well something fits a story.",
+        "Confirmation bias: we seek, notice and remember evidence that supports what we already believe, and discount evidence against it.",
+        "Anchoring: an initial number, even an irrelevant one, pulls later estimates towards it.",
+        "Availability heuristic: we judge how common something is by how easily examples come to mind, so vivid news stories distort our sense of risk.",
+        "Sunk-cost fallacy: we keep investing in something because of what we have already spent, even when continuing makes things worse."
+      ],
+      "whyItWorks": "Our brains evolved to make good-enough decisions quickly with limited information and attention. A shortcut that is right most of the time and costs almost no effort is often a better deal than slow analysis. The trouble is that modern situations such as statistics, finance and online information are full of cases where intuition misleads.\n\nThe effects are well documented. In a classic 1974 experiment, Amos Tversky and Daniel Kahneman spun a rigged wheel of fortune that landed on either 10 or 65, then asked people what percentage of African nations were in the United Nations. Those who saw 10 gave a median estimate of 25%; those who saw 65 gave 45%. A number they knew was random still dragged their answers.",
+      "formulas": [],
+      "examples": [
+        { "title": "The bat and ball", "body": "A bat and a ball cost ₹110 together. The bat costs ₹100 more than the ball. How much is the ball? Fast thinking says ₹10, but then the bat would be ₹110 and the total ₹120. The ball is ₹5. Slowing down to check catches the error." },
+        { "title": "Shopping", "body": "A “was ₹4 999, now ₹2 499” label uses anchoring: the first price makes the second feel like a bargain, whether or not ₹4 999 was ever a fair price." },
+        { "title": "Fear of flying", "body": "Plane crashes get dramatic coverage, so they come to mind easily, but per kilometre travelled, commercial flying is far safer than road travel. This is the availability heuristic at work." }
+      ],
+      "shortcuts": [
+        {
+          "id": "consider-opposite",
+          "name": "Consider the opposite",
+          "normal": "Gather reasons why your first idea is right.",
+          "shortcut": "Before deciding, deliberately list reasons your first idea might be wrong, and what evidence would change your mind.",
+          "why": "It directly counters confirmation bias by forcing attention onto disconfirming evidence; research on debiasing finds this one of the more reliable techniques.",
+          "validWhen": "Important decisions, strong opinions, and any time you feel very sure very quickly.",
+          "notWhen": "Trivial, low-stakes choices where speed matters more than accuracy; overthinking has its own costs.",
+          "examples": ["“This stock will rise.” → What would make it fall?", "“My hypothesis is correct.” → What result would prove it wrong?"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Biases only affect people who aren't smart or educated.", "fact": "Highly intelligent and expert people show the same biases; intelligence can even help people argue more skilfully for what they already believe." },
+        { "myth": "Once you know about a bias, you're protected from it.", "fact": "Awareness helps a little, but biases operate automatically. Habits, checklists and processes (like the scientific method) protect better than knowledge alone." },
+        { "myth": "Intuition is always worse than analysis.", "fact": "In familiar situations with fast, reliable feedback, such as an experienced driver or chess player, intuition can be excellent. It fails most in unfamiliar, statistical or emotionally charged situations." }
+      ],
+      "questions": [
+        { "id": "psych-biases:q1", "type": "numeric", "prompt": "A bat and ball cost ₹110 in total. The bat costs ₹100 more than the ball. How much does the ball cost, in rupees?", "answer": 5, "unit": "₹", "explanation": "Ball = x, bat = x + 100. 2x + 100 = 110, so x = 5. The intuitive answer of ₹10 makes the total ₹120.", "difficulty": 2 },
+        { "id": "psych-biases:q2", "type": "mcq", "prompt": "Riya only reads news sources that agree with her views and dismisses others as biased. This is an example of:", "options": ["Anchoring", "Confirmation bias", "Sunk-cost fallacy", "Availability heuristic"], "answer": 1, "explanation": "Seeking and trusting only agreeing evidence is confirmation bias.", "difficulty": 1 },
+        { "id": "psych-biases:q3", "type": "mcq", "prompt": "You keep watching a boring film because you paid for the ticket. This is:", "options": ["Sunk-cost fallacy", "Anchoring", "Confirmation bias", "Rational planning"], "answer": 0, "explanation": "The money is spent either way; only future enjoyment should count. Continuing because of past cost is the sunk-cost fallacy.", "difficulty": 1 },
+        { "id": "psych-biases:q4", "type": "truefalse", "prompt": "Learning about cognitive biases makes you immune to them.", "answer": false, "explanation": "Biases work automatically. Awareness helps a little; structured habits and processes help more.", "difficulty": 1 },
+        { "id": "psych-biases:q5", "type": "mcq", "prompt": "After seeing several news reports of shark attacks, someone overestimates how common they are. Which bias is this?", "options": ["Availability heuristic", "Sunk-cost fallacy", "Anchoring", "Hindsight bias"], "answer": 0, "explanation": "Vivid, easily recalled examples make an event seem more common than it is.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "sci-scientific-method", "type": "related", "note": "Science is a toolkit for overcoming bias." },
+        { "id": "reason-syllogisms", "type": "related" },
+        { "id": "psych-neurons", "type": "prerequisite" },
+        { "id": "arith-percentages", "type": "applies-in", "note": "Discount anchors and percentage framing." }
+      ],
+      "advanced": "Kahneman and Tversky's prospect theory (1979) showed that people weigh losses roughly twice as heavily as equivalent gains (loss aversion) and evaluate outcomes relative to a reference point rather than in absolute terms. Kahneman received the 2002 Nobel Memorial Prize in Economic Sciences partly for this work, which helped found behavioural economics.\n\nBase-rate neglect is a statistical bias: people ignore how common something is overall. If a disease affects 1 in 1000 people and a test is 99% accurate, a positive result is still more likely to be a false alarm than a true case, because false positives among the 999 healthy people outnumber the one real case. Bayes' theorem gives the correct way to combine base rates with new evidence.\n\nSome famous bias findings have proved weaker on replication, so psychologists now emphasise large, pre-registered studies. The core effects described here, including anchoring, confirmation bias and loss aversion, have held up well.",
+      "revision": [
+        "Biases = predictable errors from useful mental shortcuts.",
+        "Fast (intuitive) vs slow (deliberate) thinking.",
+        "Confirmation bias: favouring agreeing evidence.",
+        "Anchoring: first numbers pull later estimates.",
+        "Availability: vivid examples feel common.",
+        "Sunk cost: past spending shouldn't drive future choices. Counter-move: consider the opposite."
+      ],
+      "sources": [
+        { "title": "OpenStax Psychology 2e, Ch. 7: Thinking and Intelligence", "url": "https://openstax.org/details/books/psychology-2e", "license": "CC BY 4.0" },
+        { "title": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science 185(4157)" }
+      ]
+    }
+  ]
+}

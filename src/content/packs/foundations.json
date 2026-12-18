@@ -1,0 +1,221 @@
+{
+  "packId": "core-foundations",
+  "version": 1,
+  "title": "Thinking, Learning and First Principles",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "sci-scientific-method",
+      "subjectId": "method",
+      "title": "The Scientific Method: How to Find Out What's True",
+      "summary": "Observe, question, hypothesise, test, conclude, and repeat. Plus the controls, variables and traps that separate real evidence from wishful thinking.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["scientific method", "hypothesis", "experiment", "variables", "control group", "correlation", "causation", "critical thinking"],
+      "aliases": ["science method", "fair test", "how science works", "hypothesis testing"],
+      "whatIsIt": "The scientific method is a way of learning about the world by testing ideas against evidence. Instead of deciding what is true by authority or intuition, you make a specific prediction, design a test that could prove it wrong, and let the results decide.\n\nIt is less a fixed recipe than a habit of mind: be curious, be precise, try hard to prove yourself wrong, and update your beliefs when the evidence says so.",
+      "imagine": "Your bread goes mouldy faster in summer. You suspect warmth is the reason. A careless thinker stops there. A scientist asks: “If warmth is the cause, then identical slices kept at different temperatures, with everything else the same, should mould at different rates.” Then she does exactly that and watches what happens.",
+      "howItWorks": [
+        "Observe something carefully and ask a clear question about it.",
+        "Propose a hypothesis: a testable explanation.",
+        "Make a prediction: “If the hypothesis is true, then when I do X, Y will happen.”",
+        "Design a fair test. Change one thing (the independent variable), measure its effect (the dependent variable), and keep everything else the same (controlled variables). Include a control group for comparison.",
+        "Collect data, repeat the test, and analyse the results honestly, including results that don't fit.",
+        "Draw a conclusion: support, reject or revise the hypothesis. Share your methods so others can check and replicate them."
+      ],
+      "whyItWorks": "Human minds are excellent at seeing patterns, including ones that aren't there. We remember hits and forget misses, and we look for evidence that confirms what we already believe (confirmation bias). The scientific method works because it is built to counter these weaknesses.\n\nControls separate the effect of the thing you changed from everything else going on. Repetition and larger samples reduce the influence of chance. Blinding stops expectations from colouring results. Publishing methods lets others catch mistakes. The philosopher Karl Popper emphasised falsifiability: a scientific claim must be capable of being proved wrong. “It will rain tomorrow or it won't” can never fail, and so it tells you nothing.",
+      "formulas": [
+        {
+          "id": "eratosthenes",
+          "name": "Eratosthenes' Earth measurement",
+          "expression": "C = d × 360° ÷ θ",
+          "variables": [
+            { "symbol": "C", "meaning": "Earth's circumference", "unit": "km" },
+            { "symbol": "d", "meaning": "north–south distance between two places", "unit": "km" },
+            { "symbol": "θ", "meaning": "difference in the noon Sun's angle between them", "unit": "degrees" }
+          ],
+          "example": "θ = 7.2°, d = 800 km → C = 800 × 50 = 40 000 km."
+        }
+      ],
+      "examples": [
+        { "title": "Measuring the Earth with a shadow", "body": "Around 240 BCE, Eratosthenes learned that at noon on the summer solstice the Sun shone straight down a well in Syene, while in Alexandria, to the north, a vertical stick cast a shadow at about 7.2°, one-fiftieth of a circle. Knowing the distance between the cities, he multiplied by 50 and estimated Earth's circumference remarkably well, using only geometry and careful observation." },
+        { "title": "The first controlled trial", "body": "In 1747, ship's surgeon James Lind gave six pairs of sailors with scurvy different treatments. The pair given oranges and lemons recovered strikingly fast. This is often cited as one of the first controlled clinical trials." },
+        { "title": "Correlation trap", "body": "Ice-cream sales and drowning deaths rise and fall together. Ice cream doesn't cause drowning: hot weather increases both. A hidden third factor like this is called a confounding variable." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Science proves things true once and for all.", "fact": "Science builds confidence through evidence and remains open to revision. Well-tested theories, like evolution or gravity, are extremely reliable but are still, in principle, testable." },
+        { "myth": "If two things happen together, one causes the other.", "fact": "Correlation does not prove causation. Coincidence, reverse causation or a confounding variable can all produce correlations." },
+        { "myth": "A theory is just a guess.", "fact": "In science, a theory is a well-substantiated explanation supported by a large body of evidence. A guess is closer to a hypothesis." }
+      ],
+      "questions": [
+        { "id": "sci-scientific-method:q1", "type": "mcq", "prompt": "A student tests whether fertiliser amount affects plant height, using identical pots, soil, light and water. What is the dependent variable?", "options": ["Fertiliser amount", "Plant height", "Amount of water", "Type of soil"], "answer": 1, "explanation": "The dependent variable is what you measure in response: plant height. Fertiliser amount is the independent variable; water, soil and light are controlled.", "difficulty": 1 },
+        { "id": "sci-scientific-method:q2", "type": "truefalse", "prompt": "A hypothesis that cannot possibly be tested or shown to be wrong is not a scientific hypothesis.", "answer": true, "explanation": "Falsifiability is a key feature of scientific claims.", "difficulty": 1 },
+        { "id": "sci-scientific-method:q3", "type": "numeric", "prompt": "Two cities are 800 km apart north to south. At noon the Sun's angle differs by 7.2° between them. Using Eratosthenes' method, estimate Earth's circumference in km.", "answer": 40000, "unit": "km", "explanation": "7.2° is 1/50 of 360°, so C = 800 × 50 = 40 000 km.", "difficulty": 2 },
+        { "id": "sci-scientific-method:q4", "type": "mcq", "prompt": "Towns with more fire engines at a fire tend to have more damage. What is the best explanation?", "options": ["Fire engines cause damage", "A confounding variable: bigger fires bring more engines and cause more damage", "Pure coincidence", "Damage attracts fire engines afterwards"], "answer": 1, "explanation": "Fire size drives both. Always look for a third factor before concluding causation.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "reason-syllogisms", "type": "related", "note": "Deduction is one tool inside scientific reasoning." },
+        { "id": "mind-memory-spacing", "type": "related", "note": "Learning science is built on controlled experiments." },
+        { "id": "surv-water-safe", "type": "applies-in" },
+        { "id": "trig-heights-distances", "type": "related", "note": "Eratosthenes used shadow angles." }
+      ],
+      "advanced": "Statistical thinking is the modern heart of the method. A p-value estimates how surprising your data would be if there were no real effect; by convention p < 0.05 is called “significant”, but it is not the probability that the hypothesis is true, and testing many hypotheses guarantees some false positives by chance. Effect sizes and confidence intervals tell you how big an effect is and how precisely it is known, which is usually more useful.\n\nBayesian reasoning offers another view: start with a prior degree of belief, then update it in proportion to how much more likely the evidence is under one hypothesis than another. Extraordinary claims need extraordinary evidence precisely because their prior probability is low.\n\nThe replication crisis, the discovery since about 2010 that many published findings in psychology, medicine and other fields fail to replicate, led to reforms such as pre-registering studies and sharing data.",
+      "revision": [
+        "Observe → question → hypothesis → prediction → test → conclude → share.",
+        "Change one variable; measure one; control the rest.",
+        "Use a control group, repetition and, where possible, blinding.",
+        "Claims must be falsifiable.",
+        "Correlation ≠ causation; look for confounders.",
+        "A scientific theory is a well-supported explanation, not a guess."
+      ],
+      "sources": [
+        { "title": "OpenStax Biology 2e, Ch. 1.2: The Process of Science", "url": "https://openstax.org/details/books/biology-2e", "license": "CC BY 4.0" },
+        { "title": "OpenStax Introductory Statistics 2e, Ch. 1", "url": "https://openstax.org/details/books/introductory-statistics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "mind-memory-spacing",
+      "subjectId": "mind",
+      "title": "How Memory Works and Why Spaced Repetition Beats Cramming",
+      "summary": "The evidence-based study techniques that make learning stick, and how this app's revision system uses them.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": ["memory", "spaced repetition", "retrieval practice", "forgetting curve", "learning", "study skills", "revision"],
+      "aliases": ["how to study", "forgetting curve", "active recall", "spacing effect", "sm-2"],
+      "whatIsIt": "Memory is not a recording; it is a reconstruction. Each time you recall something, you rebuild it, and the act of rebuilding makes the memory stronger and more durable.\n\nResearch over more than a century has identified study methods that reliably improve long-term retention. Two of the strongest are retrieval practice (testing yourself instead of rereading) and spaced practice (spreading study over time instead of cramming).",
+      "imagine": "Think of a path through a forest. Walk it once and the grass springs back within days. Walk it again just as it starts to fade and it becomes clearer and lasts longer. Walk it a few more times, at longer and longer intervals, and it becomes a lasting trail. Reviewing just before you would forget is what carves memories in deep.",
+      "howItWorks": [
+        "Encoding: attention and meaning determine what gets stored. Linking new ideas to what you already know (elaboration) helps.",
+        "Forgetting: without review, memories fade quickly at first and then more slowly, the forgetting curve described by Hermann Ebbinghaus in 1885.",
+        "Retrieval practice: trying to recall (by answering questions, explaining aloud, or using flashcards) strengthens memory far more than rereading.",
+        "Spacing: reviews spread out over days and weeks produce much longer-lasting memory than the same total time crammed into one session.",
+        "Interleaving: mixing different types of problems in practice helps you learn to choose the right method, not just apply one.",
+        "Sleep: memories are consolidated during sleep, so studying across several days with sleep in between beats an all-nighter."
+      ],
+      "whyItWorks": "Effortful recall seems to be the key. When retrieval is easy, as immediately after reading, it does little. When it is harder but still successful, as after some forgetting has occurred, it strengthens the memory and makes it more resistant to future forgetting. This is sometimes called desirable difficulty.\n\nRereading feels productive because the material becomes familiar, but familiarity is not the same as being able to recall it. A large 2013 review of study techniques by Dunlosky and colleagues rated practice testing and distributed (spaced) practice as having high utility, while rereading and highlighting had low utility.\n\nThis app's revision uses the SM-2 algorithm. Each question becomes a card. Answer correctly and the next review is scheduled after 1 day, then 6 days, then roughly 2.5 times longer each time; answer wrongly and it comes back within minutes.",
+      "formulas": [
+        {
+          "id": "sm2-interval",
+          "name": "SM-2 review interval",
+          "expression": "I₁ = 1 day, I₂ = 6 days, Iₙ = Iₙ₋₁ × EF",
+          "variables": [
+            { "symbol": "Iₙ", "meaning": "interval before the n-th review", "unit": "days" },
+            { "symbol": "EF", "meaning": "easiness factor, starting at 2.5 and adjusted by answer quality (minimum 1.3)" }
+          ],
+          "notes": "A wrong answer resets the sequence.",
+          "example": "With EF = 2.5: 1 → 6 → 15 → 37.5 days."
+        }
+      ],
+      "examples": [
+        { "title": "Exam preparation", "body": "Six one-hour sessions spread over two weeks, each starting with a self-test, typically beat six hours of rereading the night before, especially for retention weeks later." },
+        { "title": "Language learning", "body": "Spaced-repetition flashcards are widely used for vocabulary because they focus time on words you are about to forget instead of words you already know." },
+        { "title": "Medical training", "body": "Many medical students use spaced-repetition systems to retain thousands of facts across years of study." }
+      ],
+      "shortcuts": [
+        {
+          "id": "blurting",
+          "name": "Blank-page recall",
+          "normal": "Reread your notes or the lesson until it feels familiar.",
+          "shortcut": "Close the book and write down everything you remember about the topic. Then check what you missed and focus on that.",
+          "why": "It is pure retrieval practice and reveals gaps that rereading hides.",
+          "validWhen": "Any topic after a first study session, and before revisiting it.",
+          "notWhen": "You have never studied the material. Retrieval needs something to retrieve, so learn it first.",
+          "examples": ["After this lesson, list the six techniques without looking", "Explain the heart's four chambers aloud from memory, then check"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Rereading and highlighting are effective ways to study.", "fact": "They feel productive but produce weaker long-term retention than self-testing and spacing." },
+        { "myth": "People learn best in their preferred “learning style” (visual, auditory or kinaesthetic).", "fact": "Controlled studies have generally failed to find that matching teaching to a preferred style improves learning. Matching the method to the material helps more." },
+        { "myth": "Forgetting means you didn't learn it.", "fact": "Some forgetting is normal and even useful: retrieving a partly forgotten memory strengthens it more than retrieving a fresh one." }
+      ],
+      "questions": [
+        { "id": "mind-memory-spacing:q1", "type": "mcq", "prompt": "Which pair of study techniques has the strongest evidence for long-term retention?", "options": ["Rereading and highlighting", "Practice testing and spaced practice", "Summarising and underlining", "Listening to music and cramming"], "answer": 1, "explanation": "Reviews of the research rate practice testing and distributed practice as highly effective.", "difficulty": 1 },
+        { "id": "mind-memory-spacing:q2", "type": "truefalse", "prompt": "Rereading a chapter three times is as effective as testing yourself on it.", "answer": false, "explanation": "Self-testing produces stronger retention; rereading mainly increases familiarity.", "difficulty": 1 },
+        { "id": "mind-memory-spacing:q3", "type": "numeric", "prompt": "Under SM-2 with an easiness factor of 2.5, the first two intervals are 1 day and 6 days. How many days is the third interval?", "answer": 15, "unit": "days", "explanation": "6 × 2.5 = 15 days.", "difficulty": 2 },
+        { "id": "mind-memory-spacing:q4", "type": "mcq", "prompt": "Who first systematically measured the forgetting curve?", "options": ["Hermann Ebbinghaus", "Isaac Newton", "Charles Darwin", "Marie Curie"], "answer": 0, "explanation": "Ebbinghaus published his memory experiments on himself in 1885.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "sci-scientific-method", "type": "related" },
+        { "id": "finance-compound-interest", "type": "related", "note": "Review intervals grow geometrically, like compound interest." },
+        { "id": "anat-eye", "type": "related", "note": "Perception and memory are both constructed by the brain." }
+      ],
+      "advanced": "Neuroscience links memory to changes in the strength of connections (synapses) between neurons. Long-term potentiation, the lasting strengthening of synapses after repeated activation, was first described in the hippocampus in 1973 and is a leading cellular model of learning. The hippocampus is crucial for forming new memories of facts and events, which are gradually reorganised into the cortex over time, partly during sleep.\n\nWorking memory, the mental workspace for holding and manipulating information, is limited to roughly four meaningful chunks at once. Experts get around this by chunking: a chess master sees a familiar pattern of pieces as one unit. This is one reason understanding beats memorisation: connected knowledge forms bigger chunks.",
+      "revision": [
+        "Memory is reconstructed; recalling it strengthens it.",
+        "Forgetting curve: fast at first, then slower (Ebbinghaus, 1885).",
+        "Best techniques: retrieval practice and spacing.",
+        "Interleave problem types; sleep consolidates memory.",
+        "Rereading and highlighting feel good but work poorly.",
+        "SM-2: 1 day → 6 days → × easiness factor."
+      ],
+      "sources": [
+        { "title": "OpenStax Psychology 2e, Ch. 8: Memory", "url": "https://openstax.org/details/books/psychology-2e", "license": "CC BY 4.0" },
+        { "title": "Dunlosky et al. (2013), Improving Students' Learning With Effective Learning Techniques, Psychological Science in the Public Interest 14(1)" }
+      ]
+    },
+    {
+      "id": "surv-water-safe",
+      "subjectId": "survival",
+      "title": "Making Water Safe to Drink",
+      "summary": "How settling, filtering, boiling, chlorine and sunlight each make water safer, what each one cannot do, and the science behind them.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["water purification", "boiling", "chlorine", "filtration", "sodis", "disinfection", "survival", "public health"],
+      "aliases": ["how to purify water", "drinking water treatment", "water purification", "safe water"],
+      "safety": "In an emergency, follow the advice of your local health authority. Boiling is the most reliable way to kill germs. No home method reliably removes chemical contaminants such as arsenic, pesticides or fuel. Never drink seawater. If using bleach, use only plain unscented bleach at the dose given by official public-health guidance, and never mix it with other chemicals.",
+      "whatIsIt": "Water can look clear and still carry disease-causing microbes (bacteria, viruses and parasites) or dissolved chemicals. Making water safe means removing or killing the microbes and, where possible, reducing particles and chemicals.\n\nCity water treatment and simple household methods use the same basic steps: let particles settle, filter, and disinfect.",
+      "imagine": "Think of contaminants in three sizes. Gravel and mud are like footballs: easy to catch with a net. Bacteria and parasites are like marbles: they need a fine mesh, or something that destroys them. Dissolved salts and many chemicals are like smoke: they slip through any ordinary net and need a completely different approach, such as distillation.",
+      "howItWorks": [
+        "Settle: let cloudy water stand so heavy particles sink, then pour off the clearer water. Treatment plants add coagulants such as alum that make fine particles clump and settle faster.",
+        "Filter: pour water through clean cloth, sand or a ceramic filter to remove particles and some microbes. Clearer water also makes the next steps more effective.",
+        "Boil: bring water to a rolling boil for at least 1 minute (3 minutes above about 2 000 m altitude). Heat destroys bacteria, viruses and parasites.",
+        "Chlorinate: chlorine compounds form hypochlorous acid in water, which kills most microbes. Treatment needs the correct dose and contact time (usually at least 30 minutes).",
+        "Solar disinfection (SODIS): fill clear plastic (PET) bottles with clear water and leave them in full sun for at least 6 hours (2 days if cloudy). UV light and warmth together inactivate many pathogens.",
+        "Distil: boil water and condense the steam. This removes salts and many dissolved chemicals as well as microbes, but it is slow and energy-hungry."
+      ],
+      "whyItWorks": "Microbes are made of proteins, membranes and genetic material that are damaged by heat, by strong oxidisers such as chlorine, and by ultraviolet light. Boiling denatures proteins; chlorine oxidises cell components; UV damages DNA so microbes cannot reproduce.\n\nFiltration works by size: particles larger than the gaps are caught. A cloth's gaps are too large for most bacteria, but many disease-causing microbes cling to larger particles and plankton. A study in rural Bangladesh found that filtering water through folded old sari cloth reduced cholera cases substantially, because the cholera bacteria attach to tiny animals that the cloth catches.\n\nDissolved substances are individual ions or molecules, far smaller than any household filter's pores, and boiling does not destroy them. Boiling actually concentrates them slightly as water evaporates. Only methods like distillation or reverse osmosis remove them.",
+      "formulas": [],
+      "equations": [
+        "Cl₂ + H₂O → HOCl + HCl",
+        "NaOCl + H₂O ⇌ HOCl + NaOH"
+      ],
+      "examples": [
+        { "title": "Municipal treatment", "body": "City plants combine coagulation, settling, sand filtration and chlorination, then keep a small residual of chlorine in the pipes to stop recontamination on the way to your tap." },
+        { "title": "Arsenic in groundwater", "body": "In parts of West Bengal and Bangladesh, some tube wells draw groundwater naturally contaminated with arsenic. It is invisible, tasteless and not removed by boiling, which is why testing wells matters." },
+        { "title": "Home RO purifiers", "body": "Reverse-osmosis units push water through a membrane that blocks dissolved salts. They are useful where water is salty or chemically contaminated but waste a portion of the water and remove useful minerals too." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Clear water is safe water.", "fact": "Microbes and many chemicals are invisible. Clear water can still cause serious illness." },
+        { "myth": "Boiling makes any water safe.", "fact": "Boiling kills germs but does not remove chemicals, heavy metals or salt." },
+        { "myth": "A cloth or sand filter makes water fully safe.", "fact": "These reduce particles and some germs but do not reliably remove bacteria and viruses. Always disinfect afterwards." }
+      ],
+      "questions": [
+        { "id": "surv-water-safe:q1", "type": "numeric", "prompt": "At low altitude, for how many minutes should water be kept at a rolling boil to make it microbiologically safe, according to common public-health guidance?", "answer": 1, "unit": "min", "explanation": "One minute at a rolling boil is enough at low altitude; three minutes above about 2 000 m, where water boils at a lower temperature.", "difficulty": 1 },
+        { "id": "surv-water-safe:q2", "type": "truefalse", "prompt": "Boiling water removes dissolved arsenic.", "answer": false, "explanation": "Boiling doesn't remove dissolved chemicals and slightly concentrates them as water evaporates.", "difficulty": 1 },
+        { "id": "surv-water-safe:q3", "type": "mcq", "prompt": "What can distillation remove that boiling alone cannot?", "options": ["Bacteria", "Dissolved salts", "Viruses", "Parasites"], "answer": 1, "explanation": "Both kill microbes, but only distillation separates water from dissolved salts by evaporating and condensing it.", "difficulty": 2 },
+        { "id": "surv-water-safe:q4", "type": "numeric", "prompt": "In solar disinfection (SODIS) with clear water and full sunshine, what is the minimum exposure time in hours?", "answer": 6, "unit": "hours", "explanation": "At least 6 hours in full sun; two consecutive days if the sky is mostly cloudy.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "sci-scientific-method", "type": "related" },
+        { "id": "every-soap", "type": "related" },
+        { "id": "phys-pressure", "type": "related", "note": "Boiling point falls with altitude, so boil longer up high." },
+        { "id": "bio-cell", "type": "related", "note": "Disinfection works by damaging microbial cells." }
+      ],
+      "advanced": "Disinfection is measured by log reduction: a 1-log reduction kills 90% of microbes, 2-log 99%, 3-log 99.9%. Different pathogens differ greatly in resistance. The parasite Cryptosporidium, for example, has a tough outer shell that resists normal chlorine doses, which is why treatment plants combine filtration, chlorination and sometimes UV.\n\nChlorine's killing power depends on pH: hypochlorous acid (HOCl) is far more effective than the hypochlorite ion (OCl⁻) it turns into in alkaline water. Chlorine can also react with natural organic matter to form disinfection by-products, so treatment plants remove as much organic material as possible before disinfecting, while keeping enough residual chlorine to protect the pipes.",
+      "revision": [
+        "Clear ≠ safe.",
+        "Settle → filter → disinfect.",
+        "Rolling boil ≥ 1 min (3 min above ~2 000 m).",
+        "Chlorine needs correct dose and contact time.",
+        "SODIS: clear PET bottles, ≥ 6 h full sun.",
+        "Only distillation or RO removes dissolved salts and chemicals."
+      ],
+      "sources": [
+        { "title": "OpenStax Microbiology, Ch. 13: Control of Microbial Growth", "url": "https://openstax.org/details/books/microbiology", "license": "CC BY 4.0" },
+        { "title": "Colwell et al. (2003), Reduction of cholera in Bangladeshi villages by simple filtration, PNAS 100(3)" }
+      ]
+    }
+  ]
+}

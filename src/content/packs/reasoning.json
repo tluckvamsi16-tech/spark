@@ -1,0 +1,261 @@
+{
+  "packId": "core-reasoning",
+  "version": 1,
+  "title": "Core Logical Reasoning",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "reason-syllogisms",
+      "subjectId": "reasoning",
+      "title": "Syllogisms with Venn Diagrams",
+      "summary": "Decide what definitely follows from a set of statements by drawing every possible picture, not just the obvious one.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["syllogism", "venn diagram", "deduction", "logic", "aptitude", "reasoning"],
+      "aliases": ["syllogisms", "statements and conclusions", "venn"],
+      "whatIsIt": "A syllogism is an argument in which a conclusion is drawn from two or more statements (premises). In reasoning tests you must judge whether a conclusion definitely follows, treating the statements as true even if they sound absurd (“All cats are cars”).\n\nThe four standard statement types are: All A are B; No A are B; Some A are B; Some A are not B. “Some” means “at least one, possibly all”.",
+      "imagine": "Think of each category as a fenced field. “All dogs are animals” means the dog field lies entirely inside the animal field. “Some animals are pets” means the pet field overlaps the animal field somewhere, but you are not told where. A conclusion only follows if it is true however you arrange the fences, as long as each premise is respected.",
+      "howItWorks": [
+        "Draw each category as a circle, arranged to satisfy every premise in the simplest way.",
+        "Now try to break the conclusion: rearrange the circles in any way that still satisfies all premises.",
+        "If you can find any valid picture in which the conclusion is false, it does not follow.",
+        "If the conclusion is true in every valid picture, it follows.",
+        "Two negative premises, or two “some” premises, never yield a definite conclusion linking the end terms."
+      ],
+      "whyItWorks": "A deductive conclusion must be guaranteed by the premises. Each premise rules out some arrangements of the circles. A conclusion follows exactly when it holds in all arrangements that remain. Searching for one counterexample is therefore a complete test: one picture where the conclusion fails proves it is not guaranteed.\n\nThe most common trap is treating the first picture you draw as the only one. “All roses are flowers; some flowers fade quickly” allows a picture where the fading flowers are all tulips, so “some roses fade quickly” does not follow.",
+      "formulas": [],
+      "examples": [
+        { "title": "Reading claims critically", "body": "“All successful founders take risks. I take risks. So I'll be a successful founder.” This has the form All A are B; X is B; so X is A, which is invalid. The risk-takers' circle can be much bigger than the founders' circle." },
+        { "title": "Medical reasoning", "body": "“All patients with condition X have symptom Y” does not mean everyone with symptom Y has condition X. Mixing up these directions is a known source of diagnostic error." }
+      ],
+      "shortcuts": [
+        {
+          "id": "valid-patterns",
+          "name": "Patterns that always work",
+          "normal": "Draw and test Venn diagrams for every question.",
+          "shortcut": "Memorise four valid forms: (1) All A are B + All B are C → All A are C. (2) All A are B + No B are C → No A are C. (3) Some A are B + All B are C → Some A are C. (4) Some A are B + No B are C → Some A are not C.",
+          "why": "Each follows from the containment or separation of circles. In (3), the overlap of A and B lies inside C, so part of A is in C.",
+          "validWhen": "The premises match one of these forms exactly, with the middle term B linking them.",
+          "notWhen": "The middle term is in the wrong position, e.g. All A are B + Some C are B, which allows A and C to be separate. Then draw diagrams.",
+          "examples": [
+            "All pens are tools; no tools are toys → no pens are toys",
+            "Some cats are pets; all pets are animals → some cats are animals",
+            "All A are B; some B are C → no definite conclusion about A and C"
+          ]
+        },
+        {
+          "id": "either-or",
+          "name": "The complementary-pair rule (exam convention)",
+          "normal": "Check each conclusion individually.",
+          "shortcut": "If two conclusions are about the same two terms, one is “Some A are B” and the other “No A are B” (or “All A are B” and “Some A are not B”), and neither follows on its own, many exams expect the answer “either I or II follows”.",
+          "why": "Exactly one of each pair must be true in any arrangement, so together they cover all possibilities.",
+          "validWhen": "Both conclusions concern exactly the same subject and predicate, and neither follows individually.",
+          "notWhen": "The terms differ, or one conclusion already follows definitely. Check your exam's stated conventions.",
+          "examples": ["Premises: some dogs are cats; some cats are rats. Conclusions: I. some dogs are rats; II. no dog is a rat → either I or II"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "“All A are B” means “All B are A”.", "fact": "All squares are rectangles, but not all rectangles are squares. Containment works in one direction only." },
+        { "myth": "“Some A are B” implies “some A are not B”.", "fact": "In logic, “some” allows “all”. Some squares are rectangles is true even though all of them are." },
+        { "myth": "Use real-world knowledge to judge conclusions.", "fact": "In syllogism tests, only the stated premises count, even if they contradict reality." }
+      ],
+      "questions": [
+        { "id": "reason-syllogisms:q1", "type": "truefalse", "prompt": "Statements: All roses are flowers. Some flowers fade quickly. Conclusion: Some roses fade quickly. Does the conclusion definitely follow?", "answer": false, "explanation": "The flowers that fade quickly might all be non-roses. A valid diagram exists where no rose fades quickly.", "difficulty": 1 },
+        { "id": "reason-syllogisms:q2", "type": "truefalse", "prompt": "Statements: All pens are tools. No tool is a toy. Conclusion: No pen is a toy. Does it follow?", "answer": true, "explanation": "Pens lie entirely inside tools, and tools are entirely separate from toys, so pens are separate from toys.", "difficulty": 1 },
+        { "id": "reason-syllogisms:q3", "type": "mcq", "prompt": "Statements: Some books are novels. All novels are stories. Which conclusion follows?", "options": ["All books are stories", "Some books are stories", "No book is a story", "All stories are books"], "answer": 1, "explanation": "The books that are novels are inside “stories”, so at least some books are stories.", "difficulty": 2 },
+        { "id": "reason-syllogisms:q4", "type": "truefalse", "prompt": "Statements: No apple is a banana. No banana is a cherry. Conclusion: No apple is a cherry. Does it follow?", "answer": false, "explanation": "Two negative premises give no definite link between apples and cherries; they may or may not overlap.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "sci-scientific-method", "type": "related", "note": "Deduction tests what follows; science tests what is true." },
+        { "id": "reason-number-series", "type": "related" },
+        { "id": "reason-direction-sense", "type": "related" }
+      ],
+      "advanced": "Aristotle catalogued syllogisms in the Prior Analytics around 350 BCE. Modern logic expresses them in predicate logic: “All A are B” is ∀x (A(x) → B(x)) and “Some A are B” is ∃x (A(x) ∧ B(x)).\n\nOne subtlety: traditional logic assumed categories are non-empty (“existential import”), so “All A are B” implied “Some A are B”. Modern logic does not: “All unicorns have one horn” is true even though no unicorns exist. Exams normally follow the traditional convention that named categories have members.",
+      "revision": [
+        "Treat statements as true; ignore real-world knowledge.",
+        "A conclusion follows only if true in EVERY valid diagram.",
+        "“Some” means at least one, possibly all.",
+        "All A are B does not reverse.",
+        "Two negatives or two “some” premises → no definite conclusion.",
+        "Complementary pairs → “either-or” when neither follows alone."
+      ],
+      "sources": [
+        { "title": "OpenStax Introduction to Philosophy, Ch. 5: Logic and Reasoning", "url": "https://openstax.org/details/books/introduction-philosophy", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "reason-number-series",
+      "subjectId": "reasoning",
+      "title": "Number Series: Finding the Hidden Rule",
+      "summary": "A systematic checklist for cracking series questions, plus the difference table that solves many of them mechanically.",
+      "level": "foundation",
+      "minutes": 10,
+      "tags": ["number series", "patterns", "sequences", "differences", "aptitude", "reasoning"],
+      "aliases": ["series completion", "missing number", "sequence"],
+      "whatIsIt": "A number series question gives a sequence with a rule hidden inside it and asks for the next or missing term, or the term that breaks the pattern. The skill is pattern recognition, but it can be made systematic: there are only a handful of rule families that appear again and again.",
+      "imagine": "A detective does not guess the culprit; she rules out suspects one by one. Treat each rule family as a suspect. Check differences, then ratios, then squares and cubes, then interleaved patterns, until one rule explains every term.",
+      "howItWorks": [
+        "Look at the differences between consecutive terms. Constant differences mean an arithmetic series.",
+        "If differences are not constant, take differences of the differences. If those are constant, the series is quadratic.",
+        "Check ratios. Constant ratios mean a geometric series (×2, ×3, ÷2).",
+        "Compare terms with squares (1, 4, 9, 16…), cubes (1, 8, 27, 64…) and primes (2, 3, 5, 7, 11…), plus or minus a small number.",
+        "Try mixed rules such as ×2 + 1, and interleaved series where odd and even positions follow separate rules.",
+        "Check additive rules like Fibonacci, where each term is the sum of the previous two."
+      ],
+      "whyItWorks": "Any sequence produced by a polynomial rule of degree k has constant k-th differences. A linear rule (an + b) has constant first differences; a quadratic rule has constant second differences. This is why the difference table identifies so many series.\n\nGeometric rules grow by multiplication, so their differences are themselves geometric and never become constant; that is the signal to check ratios instead.\n\nStrictly, any finite list can be continued in infinitely many ways. Exam questions ask for the simplest rule that fits all given terms, which is a convention, not a law of mathematics.",
+      "formulas": [
+        {
+          "id": "arithmetic-term",
+          "name": "Arithmetic series n-th term",
+          "expression": "aₙ = a₁ + (n − 1)d",
+          "variables": [
+            { "symbol": "a₁", "meaning": "first term" },
+            { "symbol": "d", "meaning": "common difference" }
+          ]
+        },
+        {
+          "id": "geometric-term",
+          "name": "Geometric series n-th term",
+          "expression": "aₙ = a₁ × r^(n − 1)",
+          "variables": [
+            { "symbol": "a₁", "meaning": "first term" },
+            { "symbol": "r", "meaning": "common ratio" }
+          ]
+        }
+      ],
+      "examples": [
+        { "title": "Fibonacci in nature", "body": "The Fibonacci numbers 1, 1, 2, 3, 5, 8, 13… appear in the spiral counts of many sunflower heads and pine cones, a consequence of how new seeds are packed at a constant angle." },
+        { "title": "Forecasting", "body": "Spotting whether growth is additive (same amount each year) or multiplicative (same percentage each year) is exactly the arithmetic-versus-geometric distinction, and it changes long-term predictions enormously." }
+      ],
+      "shortcuts": [
+        {
+          "id": "difference-table",
+          "name": "The difference table",
+          "normal": "Stare at the series and guess possible rules.",
+          "shortcut": "Write differences below the series, then differences of those. When a row becomes constant, extend it back up to get the next term.",
+          "why": "A degree-k polynomial rule has constant k-th differences, so the table must eventually become constant for such series.",
+          "validWhen": "The rule is additive or polynomial (n², n² + n, n³ − 1…).",
+          "notWhen": "The rule is multiplicative or alternating; the differences will not settle. Switch to ratios or split odd and even positions.",
+          "examples": [
+            "2, 6, 12, 20, 30 → differences 4, 6, 8, 10 → next difference 12 → 42",
+            "2, 5, 10, 17, 26 → differences 3, 5, 7, 9 → next 11 → 37 (n² + 1)",
+            "1, 8, 27, 64 → differences 7, 19, 37 → second 12, 18 → third 6 → next 125"
+          ]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Every series has exactly one correct answer.", "fact": "Mathematically, many rules fit any finite list. Exams reward the simplest rule that fits every given term." },
+        { "myth": "If the differences don't work, the question is unfair.", "fact": "Differences catch additive rules only. Multiplicative, square/cube and interleaved patterns need other checks." }
+      ],
+      "questions": [
+        { "id": "reason-number-series:q1", "type": "numeric", "prompt": "Find the next term: 2, 6, 12, 20, 30, ?", "answer": 42, "explanation": "Differences 4, 6, 8, 10, 12. Also n(n + 1): 6 × 7 = 42.", "difficulty": 1 },
+        { "id": "reason-number-series:q2", "type": "numeric", "prompt": "Find the next term: 4, 9, 19, 39, 79, ?", "answer": 159, "explanation": "Each term is double the previous plus 1: 79 × 2 + 1 = 159.", "difficulty": 2 },
+        { "id": "reason-number-series:q3", "type": "numeric", "prompt": "Find the next term: 1, 1, 2, 3, 5, 8, 13, ?", "answer": 21, "explanation": "Fibonacci: each term is the sum of the previous two. 8 + 13 = 21.", "difficulty": 1 },
+        { "id": "reason-number-series:q4", "type": "numeric", "prompt": "Find the next term: 3, 10, 5, 20, 7, 30, 9, ?", "answer": 40, "explanation": "Two interleaved series: odd positions 3, 5, 7, 9 and even positions 10, 20, 30, 40.", "difficulty": 2 },
+        { "id": "reason-number-series:q5", "type": "mcq", "prompt": "Which term is wrong? 1, 4, 9, 15, 25, 36", "options": ["4", "9", "15", "25"], "answer": 2, "explanation": "The series is perfect squares. The fourth term should be 16, not 15.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "arith-divisibility", "type": "related" },
+        { "id": "finance-compound-interest", "type": "related", "note": "Compound growth is a geometric series." },
+        { "id": "reason-syllogisms", "type": "related" }
+      ],
+      "advanced": "The method of finite differences was used by Charles Babbage, whose Difference Engine (designed in the 1820s) was a mechanical calculator built to tabulate polynomials by adding differences, avoiding multiplication entirely.\n\nFor linear recurrences such as Fibonacci (aₙ = aₙ₋₁ + aₙ₋₂), there are closed formulas. Fibonacci numbers satisfy Binet's formula Fₙ = (φⁿ − ψⁿ)/√5, where φ = (1 + √5)/2 ≈ 1.618 is the golden ratio. The ratio of consecutive Fibonacci numbers approaches φ.",
+      "revision": [
+        "Check differences, then second differences.",
+        "Then ratios (geometric).",
+        "Then squares, cubes, primes ± small numbers.",
+        "Then mixed rules (×2 + 1) and interleaved series.",
+        "Then additive rules (Fibonacci).",
+        "Choose the simplest rule that fits every term."
+      ],
+      "sources": [
+        { "title": "OpenStax Algebra and Trigonometry 2e, Ch. 13: Sequences, Probability and Counting Theory", "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "reason-direction-sense",
+      "subjectId": "reasoning",
+      "title": "Direction Sense and Displacement",
+      "summary": "Track turns, find the final direction and the straight-line distance back, and use shadows to work out which way someone faces.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": ["direction sense", "compass", "displacement", "shadows", "aptitude", "reasoning"],
+      "aliases": ["directions", "direction test", "compass directions"],
+      "whatIsIt": "Direction-sense problems describe a route of walks and turns, then ask where the person ends up, which way they face, or how far they are from the start. They test spatial bookkeeping, and they rely on just three ideas: the compass, turning, and Pythagoras for straight-line distance.",
+      "imagine": "Imagine a map pinned to the floor with north at the top. Whatever the person does, keep their position and the direction of their nose on that map. A right turn always rotates the nose clockwise by 90° on the map, whichever way they were facing before.",
+      "howItWorks": [
+        "Draw north up, east right, south down, west left. Mark the start.",
+        "A right turn is 90° clockwise: N → E → S → W → N. A left turn is 90° anticlockwise.",
+        "Track position as east–west and north–south totals. Walking 3 km north then 2 km south leaves you 1 km north.",
+        "Straight-line distance from the start = √(east–west total² + north–south total²).",
+        "For shadows, use the sun: in the morning it is roughly in the east, so shadows point roughly west; in the evening shadows point roughly east."
+      ],
+      "whyItWorks": "Compass directions form a perpendicular grid, so any route breaks into independent east–west and north–south parts. Those parts add separately, and the net displacement is the hypotenuse of the right triangle they form, by Pythagoras.\n\nShadows point directly away from the sun. Because Earth rotates eastward, the sun appears to rise in the eastern sky and set in the western sky, so morning shadows fall westward and evening shadows eastward.",
+      "formulas": [
+        {
+          "id": "displacement",
+          "name": "Net displacement",
+          "expression": "d = √(Δx² + Δy²)",
+          "variables": [
+            { "symbol": "Δx", "meaning": "net east–west distance", "unit": "km or m" },
+            { "symbol": "Δy", "meaning": "net north–south distance", "unit": "km or m" }
+          ],
+          "example": "3 km north and 4 km east: d = 5 km."
+        }
+      ],
+      "examples": [
+        { "title": "Navigation without GPS", "body": "Sailors once used dead reckoning: logging speed, heading and time to estimate position, exactly the bookkeeping these problems train." },
+        { "title": "Orienteering", "body": "Competitors combine compass bearings and pace counting to find checkpoints across unfamiliar terrain." }
+      ],
+      "shortcuts": [
+        {
+          "id": "turn-count",
+          "name": "Count net turns",
+          "normal": "Track the facing direction after every single turn.",
+          "shortcut": "Count right turns as +1 and left turns as −1. The net total modulo 4 gives the final rotation from the starting direction: 1 = right of start, 2 = opposite, 3 = left of start.",
+          "why": "Each turn is a 90° rotation; rotations add, and four make a full circle.",
+          "validWhen": "All turns are exact right or left 90° turns.",
+          "notWhen": "Turns of 45° or 135° are involved; count in steps of 45° (eight per circle) instead.",
+          "examples": ["Facing N: R, R, L → net +1 → E", "Facing S: L, L, R → net −1 → right of S is W, left of S is E → E", "Facing E: R, R, R, R, L → net +3 → N"]
+        },
+        {
+          "id": "shadow-rule",
+          "name": "Shadow direction",
+          "normal": "Reconstruct the sun's position from scratch each time.",
+          "shortcut": "Morning: shadow points west. Evening: shadow points east. Then ask which of the person's sides that is.",
+          "why": "Shadows point away from the sun, which rises in the east and sets in the west.",
+          "validWhen": "Morning or evening questions in standard reasoning tests.",
+          "notWhen": "Questions about noon, which depend on latitude: north of the Tropic of Cancer the noon sun is due south, so shadows point north, but in the southern hemisphere the opposite applies.",
+          "examples": ["Morning, shadow to his right → right is west → he faces south", "Evening, shadow behind her → behind is east → she faces west"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Turning right always means turning towards the east.", "fact": "A right turn is relative to the current facing. Facing south, a right turn faces west." },
+        { "myth": "The sun always rises exactly due east.", "fact": "Only near the equinoxes. In June it rises north of east and in December south of east (in the northern hemisphere). Tests simplify this to “east”." }
+      ],
+      "questions": [
+        { "id": "reason-direction-sense:q1", "type": "numeric", "prompt": "Asha walks 6 km east, then 8 km north, then 6 km west. How far is she from her starting point, in km?", "answer": 8, "unit": "km", "explanation": "East and west cancel; she is 8 km due north.", "difficulty": 1 },
+        { "id": "reason-direction-sense:q2", "type": "mcq", "prompt": "Facing south, Ravi turns left, left again, then right. Which way does he face?", "options": ["North", "South", "East", "West"], "answer": 2, "explanation": "S → left → E → left → N → right → E.", "difficulty": 1 },
+        { "id": "reason-direction-sense:q3", "type": "mcq", "prompt": "One morning, Meena's shadow falls exactly to her right. Which direction is she facing?", "options": ["North", "South", "East", "West"], "answer": 1, "explanation": "Morning shadows point west. If west is on her right, she is facing south.", "difficulty": 2 },
+        { "id": "reason-direction-sense:q4", "type": "numeric", "prompt": "A man walks 5 km north, turns right and walks 12 km, then turns right and walks 10 km. How far is he from the start, in km?", "answer": 13, "unit": "km", "explanation": "Net: 5 − 10 = 5 km south, 12 km east. √(25 + 144) = 13 km.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "geo-pythagoras", "type": "prerequisite", "note": "Straight-line distance back to the start." },
+        { "id": "geo-triangle-angles", "type": "related" },
+        { "id": "space-orbits", "type": "related", "note": "The sun's apparent motion comes from Earth's rotation." }
+      ],
+      "advanced": "Real navigation uses bearings measured clockwise from north (000° to 360°) and must also handle the difference between true north (the geographic pole) and magnetic north, which a compass points to. The angle between them, magnetic declination, varies by place and drifts over years as Earth's magnetic field changes.\n\nOver long distances on Earth's curved surface, the shortest route is a great-circle path, not a straight line on a flat map, which is why flights from India to North America often pass near the Arctic.",
+      "revision": [
+        "Right turn = clockwise 90°; left = anticlockwise.",
+        "Split movement into east–west and north–south totals.",
+        "Distance from start = √(Δx² + Δy²).",
+        "Net turns: right +1, left −1, modulo 4.",
+        "Morning shadow → west; evening shadow → east.",
+        "Noon shadows depend on latitude."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 3: Two-Dimensional Kinematics (vectors)", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

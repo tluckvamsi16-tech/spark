@@ -1,0 +1,262 @@
+{
+  "packId": "core-technology",
+  "version": 1,
+  "title": "Core Technology and Computing",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "eng-electric-motor",
+      "subjectId": "appliances",
+      "title": "How Electric Motors Work",
+      "summary": "From ceiling fans to electric trains: how a current in a magnetic field makes a force, and how motors turn that force into continuous rotation.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["electric motor", "electromagnetism", "magnetic field", "commutator", "generator", "induction motor", "appliances"],
+      "aliases": ["motors", "dc motor", "how motors work", "fleming's left hand rule"],
+      "safety": "Motors in appliances run on mains electricity and can start unexpectedly. Unplug appliances before cleaning or inspecting them.",
+      "whatIsIt": "An electric motor converts electrical energy into mechanical motion. Motors drive fans, pumps, mixers, washing machines, lifts, electric vehicles and trains. A large share of the world's electricity is consumed by electric motors.\n\nEvery motor relies on one effect: a wire carrying current in a magnetic field feels a force.",
+      "imagine": "Hold two magnets near each other and you feel them push or pull. A coil of wire carrying current behaves like a magnet. Put it between fixed magnets and it is pushed round. If you could flip the coil's magnetism at just the right moment every half-turn, it would keep being pushed in the same direction and spin forever. That flip is the whole trick of a motor.",
+      "howItWorks": [
+        "A permanent magnet or electromagnet creates a magnetic field (the stator, which stays still).",
+        "A coil of wire (the rotor or armature) sits in the field and is free to turn.",
+        "Current through the coil makes the field push one side of the coil up and the other side down, producing a turning force (torque).",
+        "After half a turn the forces would reverse and stop the coil. In a simple DC motor, a split-ring commutator with brushes reverses the current every half-turn, so the torque keeps acting the same way.",
+        "AC induction motors, common in pumps and older fans, use alternating current in the stator to create a rotating magnetic field that drags the rotor around by inducing currents in it.",
+        "Brushless DC (BLDC) motors use electronics instead of brushes to switch the coils, giving higher efficiency and longer life."
+      ],
+      "whyItWorks": "Electric current is moving charge, and moving charges in a magnetic field feel a force at right angles to both their motion and the field. Summed over all the charges in a wire, this gives F = BIL.\n\nThe effect works in reverse too. Michael Faraday discovered in 1831 that moving a wire through a magnetic field (or changing the field around it) induces a voltage. So a motor spun by an outside force becomes a generator. Electric vehicles exploit this in regenerative braking, turning the motor into a generator to recharge the battery while slowing down.",
+      "formulas": [
+        {
+          "id": "motor-force",
+          "name": "Force on a current-carrying wire",
+          "expression": "F = B × I × L",
+          "variables": [
+            { "symbol": "F", "meaning": "force on the wire", "unit": "N" },
+            { "symbol": "B", "meaning": "magnetic flux density", "unit": "T (tesla)" },
+            { "symbol": "I", "meaning": "current", "unit": "A" },
+            { "symbol": "L", "meaning": "length of wire inside the field", "unit": "m" }
+          ],
+          "notes": "For a wire at right angles to the field. At other angles multiply by sin θ.",
+          "example": "B = 0.5 T, I = 2 A, L = 0.1 m: F = 0.1 N."
+        },
+        {
+          "id": "efficiency",
+          "name": "Efficiency",
+          "expression": "η = useful output power ÷ input power × 100%",
+          "variables": [
+            { "symbol": "η", "meaning": "efficiency", "unit": "%" }
+          ],
+          "example": "A motor drawing 1000 W and delivering 850 W of mechanical power is 85% efficient; 150 W becomes heat."
+        }
+      ],
+      "examples": [
+        { "title": "Energy-efficient ceiling fans", "body": "Fans with BLDC motors typically use around half the electricity of older induction-motor fans for similar airflow, because electronic switching wastes less energy than induced rotor currents." },
+        { "title": "Electric trains", "body": "Modern electric locomotives use powerful AC traction motors controlled by power electronics. During braking they act as generators and can feed energy back into the overhead line." },
+        { "title": "Vibrating phones", "body": "A tiny motor spinning an off-centre weight makes your phone buzz." }
+      ],
+      "shortcuts": [
+        {
+          "id": "fleming-left",
+          "name": "Fleming's left-hand rule",
+          "normal": "Work out the force direction from the vector cross-product F = I L × B.",
+          "shortcut": "Hold your left hand with thumb, first finger and second finger at right angles. First finger = Field (N to S), seCond finger = Current (+ to −), thuMb = Motion (force).",
+          "why": "It is a physical memory aid for the direction of the cross-product.",
+          "validWhen": "Finding the direction of force on a current in a magnetic field (motors).",
+          "notWhen": "Finding the direction of induced current in a generator: use the right-hand rule instead.",
+          "examples": ["Field left-to-right, current into the page → force upward"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Motors and generators are completely different machines.", "fact": "They are the same kind of machine run in opposite directions. Many motors can generate electricity if spun." },
+        { "myth": "A motor's energy losses are mostly friction.", "fact": "Most losses are electrical heating in the windings (I²R) and magnetic losses in the iron core; bearing friction is usually smaller." }
+      ],
+      "questions": [
+        { "id": "eng-electric-motor:q1", "type": "numeric", "prompt": "A 0.1 m wire carrying 2 A sits at right angles to a 0.5 T magnetic field. What is the force on it, in N?", "answer": 0.1, "unit": "N", "explanation": "F = BIL = 0.5 × 2 × 0.1 = 0.1 N.", "difficulty": 1 },
+        { "id": "eng-electric-motor:q2", "type": "mcq", "prompt": "What does the commutator do in a simple DC motor?", "options": ["Stores energy", "Reverses the current in the coil every half-turn", "Increases the voltage", "Cools the motor"], "answer": 1, "explanation": "Reversing the current keeps the torque acting in the same rotational direction.", "difficulty": 1 },
+        { "id": "eng-electric-motor:q3", "type": "truefalse", "prompt": "An electric motor can also work as a generator.", "answer": true, "explanation": "Spinning the rotor in the magnetic field induces a voltage (Faraday's law). Regenerative braking uses this.", "difficulty": 1 },
+        { "id": "eng-electric-motor:q4", "type": "numeric", "prompt": "A motor takes in 500 W of electrical power and delivers 400 W of mechanical power. What is its efficiency, in %?", "answer": 80, "unit": "%", "explanation": "400 ÷ 500 × 100 = 80%. The other 100 W becomes heat.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "phys-ohms-law", "type": "prerequisite" },
+        { "id": "phys-newtons-laws", "type": "prerequisite" },
+        { "id": "tech-transistors", "type": "related", "note": "Power transistors switch the coils of brushless motors." }
+      ],
+      "advanced": "A motor spinning in its own field also acts as a generator, producing a back-EMF that opposes the supply voltage and grows with speed. At start-up there is no back-EMF, so current surges; as the motor speeds up, back-EMF rises and current falls. This is why motors draw a large inrush current when switched on and why a jammed motor overheats: without rotation, there is no back-EMF to limit current.\n\nInduction motors always turn slightly slower than their rotating field. This difference, the slip, is essential: if the rotor matched the field exactly, no current would be induced in it and there would be no torque. Nikola Tesla and Galileo Ferraris independently developed rotating-field induction motors in the late 1880s.",
+      "revision": [
+        "Current in a magnetic field feels a force: F = BIL.",
+        "Commutator reverses current each half-turn in DC motors.",
+        "Induction motors use a rotating magnetic field.",
+        "BLDC motors switch coils electronically, more efficiently.",
+        "Motors and generators are the same machine in reverse.",
+        "Fleming's LEFT-hand rule for motors."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 22–23: Magnetism and Electromagnetic Induction", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "tech-transistors",
+      "subjectId": "technology",
+      "title": "From Sand to Silicon Chips: Transistors",
+      "summary": "How ordinary quartz becomes ultra-pure silicon, how adding a few impurity atoms makes it controllable, and how billions of tiny switches make a computer.",
+      "level": "intermediate",
+      "minutes": 14,
+      "tags": ["transistor", "semiconductor", "silicon", "doping", "chip", "microprocessor", "mosfet", "technology"],
+      "aliases": ["semiconductors", "microchips", "how chips are made", "silicon wafer"],
+      "whatIsIt": "A transistor is an electronic switch with no moving parts. A small voltage on one terminal controls whether current can flow between two others. A modern processor contains tens of billions of them, each switching on and off billions of times per second.\n\nTransistors are made from semiconductors, most often silicon, a material whose ability to conduct can be precisely controlled.",
+      "imagine": "Picture a garden hose with a tap. The water is the current; the tap decides whether it flows. A transistor is a tap operated not by a hand but by a voltage, and it is so small that billions fit on your fingernail.",
+      "howItWorks": [
+        "Silicon is extracted from quartz (silicon dioxide). Heating quartz with carbon in an electric arc furnace gives metallurgical-grade silicon about 98–99% pure.",
+        "Chemical purification turns it into electronic-grade silicon, around 99.9999999% pure or better (one stray atom per billion).",
+        "A single, flawless crystal is pulled slowly from molten silicon (the Czochralski process) and sliced into thin wafers.",
+        "Doping adds tiny amounts of other elements. Phosphorus, with five outer electrons, adds spare electrons (n-type). Boron, with three, leaves gaps called holes (p-type).",
+        "In a MOSFET, the most common transistor, a voltage on the gate (separated by a thin insulating layer) attracts charge carriers to form a conducting channel between source and drain. Remove the voltage and the channel disappears.",
+        "Photolithography uses light shone through patterned masks to print transistors and wiring layer by layer onto the wafer, which is then cut into chips."
+      ],
+      "whyItWorks": "Silicon has four outer electrons and bonds to four neighbours in a crystal, leaving few electrons free to carry current. Its conductivity therefore lies between that of metals and insulators, hence “semiconductor”.\n\nA phosphorus atom fits into the crystal but has one electron left over, which can roam. A boron atom is one electron short, leaving a hole that neighbouring electrons can hop into, so the hole effectively moves like a positive charge. By placing n-type and p-type regions side by side and controlling them with electric fields, engineers decide exactly where and when current can flow.\n\nOn and off map neatly onto 1 and 0. Combining transistors makes logic gates (AND, OR, NOT), and combining gates makes adders, memory and entire processors.",
+      "formulas": [
+        {
+          "id": "moores-law",
+          "name": "Moore's law (empirical trend)",
+          "expression": "N(t) ≈ N₀ × 2^(t ÷ 2)",
+          "variables": [
+            { "symbol": "N₀", "meaning": "transistor count at the start" },
+            { "symbol": "t", "meaning": "elapsed time", "unit": "years" }
+          ],
+          "notes": "An observation by Gordon Moore (1965, revised 1975), not a law of physics. The pace has slowed in recent years."
+        }
+      ],
+      "equations": ["SiO₂ + 2C → Si + 2CO"],
+      "examples": [
+        { "title": "The first transistor", "body": "John Bardeen, Walter Brattain and William Shockley demonstrated the first working transistor at Bell Labs in 1947, replacing bulky, power-hungry vacuum tubes. They shared the 1956 Nobel Prize in Physics." },
+        { "title": "Your phone", "body": "A smartphone processor contains billions of transistors, plus separate chips for memory, radio, power management and camera sensors, all built on silicon." },
+        { "title": "Solar cells", "body": "A solar cell is a large p–n junction. Light frees electrons near the junction, and the built-in electric field pushes them through an external circuit as current." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Chips are made directly from beach sand.", "fact": "The starting material is high-purity quartz, which then goes through several energy-intensive purification steps. Ordinary sand is too impure." },
+        { "myth": "Adding impurities makes silicon worse.", "fact": "Carefully controlled impurities (doping) are exactly what make silicon useful. Uncontrolled impurities are the problem." },
+        { "myth": "A “3 nm chip” has transistors 3 nanometres wide.", "fact": "Modern process names are marketing labels for a technology generation; no single feature necessarily measures 3 nm." }
+      ],
+      "questions": [
+        { "id": "tech-transistors:q1", "type": "mcq", "prompt": "Which dopant makes n-type silicon?", "options": ["Boron (3 outer electrons)", "Phosphorus (5 outer electrons)", "Carbon (4 outer electrons)", "Helium (2 outer electrons)"], "answer": 1, "explanation": "Phosphorus has one more outer electron than silicon, supplying free electrons (negative carriers).", "difficulty": 1 },
+        { "id": "tech-transistors:q2", "type": "truefalse", "prompt": "In digital circuits, transistors act mainly as switches representing 1s and 0s.", "answer": true, "explanation": "A transistor is either conducting or not, which maps to binary 1 and 0.", "difficulty": 1 },
+        { "id": "tech-transistors:q3", "type": "numeric", "prompt": "If a chip design doubles its transistor count every 2 years, starting from 1 billion, how many billion transistors will it have after 10 years?", "answer": 32, "unit": "billion", "explanation": "10 years = 5 doublings: 2⁵ = 32, so 32 billion.", "difficulty": 2 },
+        { "id": "tech-transistors:q4", "type": "mcq", "prompt": "Why is silicon called a semiconductor?", "options": ["It conducts only half the time", "Its conductivity lies between metals and insulators and can be controlled", "It is half metal and half plastic", "It only conducts in sunlight"], "answer": 1, "explanation": "Pure silicon conducts poorly, but doping and electric fields can change its conductivity enormously.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-atoms-elements", "type": "prerequisite", "note": "Valence electrons explain doping." },
+        { "id": "cs-binary", "type": "leads-to" },
+        { "id": "phys-ohms-law", "type": "prerequisite" },
+        { "id": "eng-electric-motor", "type": "related" }
+      ],
+      "advanced": "Band theory explains semiconductors. In a crystal, electron energies form bands. Metals have a partly filled band, so electrons move freely. Insulators have a full band separated from the next empty band by a large gap. Semiconductors have a small gap (about 1.1 eV for silicon), so some electrons are thermally excited across it, and doping adds levels just inside the gap that make conduction easy to control.\n\nAt the smallest scales, transistors face quantum effects: electrons can tunnel through insulating layers only a few atoms thick, leaking current. Engineers responded with new materials (high-κ dielectrics), three-dimensional fin-shaped transistors (FinFETs) and now gate-all-around designs where the gate wraps the channel completely. The most advanced lithography uses extreme ultraviolet light with a wavelength of 13.5 nm.",
+      "revision": [
+        "Quartz → metallurgical Si → ultra-pure Si → single crystal → wafers.",
+        "Semiconductor: conductivity between metal and insulator, controllable.",
+        "n-type (phosphorus, extra electrons); p-type (boron, holes).",
+        "MOSFET: gate voltage creates a conducting channel.",
+        "On/off = 1/0; transistors → gates → processors.",
+        "Moore's law is a trend, not a physical law."
+      ],
+      "sources": [
+        { "title": "OpenStax University Physics Vol. 3, Ch. 9: Condensed Matter Physics (semiconductors)", "url": "https://openstax.org/details/books/university-physics-volume-3", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "cs-binary",
+      "subjectId": "computing",
+      "title": "Binary: How Computers Count",
+      "summary": "Why computers use only 0 and 1, how to convert between binary, decimal and hexadecimal in your head, and what bits and bytes really measure.",
+      "level": "foundation",
+      "minutes": 10,
+      "tags": ["binary", "bits", "bytes", "hexadecimal", "number systems", "computing", "base 2"],
+      "aliases": ["base 2", "binary numbers", "hex", "how computers count"],
+      "whatIsIt": "Binary is a number system with only two digits, 0 and 1. Each binary digit is a bit. Computers store and process everything, numbers, text, images, sound and video, as long patterns of bits.\n\nOur everyday decimal system uses ten digits, with place values that are powers of 10. Binary works the same way with powers of 2: 1, 2, 4, 8, 16, 32 and so on.",
+      "imagine": "Imagine a row of light switches, each labelled with a value: 8, 4, 2, 1. Flip on the switches for 8 and 2 and you have represented 10. Any whole number can be shown by choosing which switches are on. That is binary.",
+      "howItWorks": [
+        "Each position is worth twice the one to its right: …, 128, 64, 32, 16, 8, 4, 2, 1.",
+        "Binary to decimal: add the place values where there is a 1. 1011 = 8 + 0 + 2 + 1 = 11.",
+        "Decimal to binary: subtract the largest power of 2 that fits, mark a 1 there, and repeat. 25 = 16 + 8 + 1 = 11001.",
+        "8 bits make a byte, which can hold 2⁸ = 256 different values (0 to 255).",
+        "Hexadecimal (base 16) is a shorthand: each hex digit (0–9, A–F) stands for exactly four bits. 1111 1111 = FF = 255.",
+        "Text is stored using codes such as ASCII and Unicode: the capital letter A is 65, which is 01000001."
+      ],
+      "whyItWorks": "Electronic circuits are most reliable when they only have to distinguish two states: a transistor on or off, a voltage high or low, a magnetic region pointing one way or the other. With just two states, small amounts of electrical noise do not cause errors, because a value only needs to be clearly closer to “high” or to “low”. Trying to distinguish ten voltage levels reliably would be far harder and more error-prone.\n\nPlace value works in any base. In base b, a digit in position k (counting from 0 on the right) is worth bᵏ. Decimal is base 10 because humans have ten fingers; computers use base 2 because circuits have two reliable states.",
+      "formulas": [
+        {
+          "id": "place-value",
+          "name": "Value of a binary number",
+          "expression": "value = Σ dₖ × 2ᵏ",
+          "variables": [
+            { "symbol": "dₖ", "meaning": "the digit (0 or 1) at position k" },
+            { "symbol": "k", "meaning": "position, counting from 0 at the right" }
+          ],
+          "example": "110101 = 32 + 16 + 4 + 1 = 53."
+        },
+        {
+          "id": "combinations",
+          "name": "Number of values with n bits",
+          "expression": "values = 2ⁿ (from 0 to 2ⁿ − 1)",
+          "variables": [{ "symbol": "n", "meaning": "number of bits" }],
+          "example": "8 bits → 256 values; 32 bits → about 4.3 billion."
+        }
+      ],
+      "examples": [
+        { "title": "Colours on a screen", "body": "Each pixel's colour is often stored as three bytes: red, green and blue, each 0–255. That gives 256³ ≈ 16.7 million colours. In web design they are written in hex: #FF0000 is pure red." },
+        { "title": "Internet addresses", "body": "An IPv4 address like 192.168.1.1 is 32 bits written as four bytes in decimal, which allows about 4.3 billion addresses. That ran out, which is why IPv6 uses 128 bits." },
+        { "title": "File sizes", "body": "A kilobyte is officially 1000 bytes, while a kibibyte is 1024 (2¹⁰). The difference explains why a “1 TB” drive shows less space in some operating systems." }
+      ],
+      "shortcuts": [
+        {
+          "id": "double-and-add",
+          "name": "Double and add (binary to decimal)",
+          "normal": "Write the place values above each digit and add the ones marked 1.",
+          "shortcut": "Read left to right. Start at 0. For each digit, double your running total and add the digit. 1101: 0→1→3→6→13.",
+          "why": "This is Horner's method: each doubling shifts earlier digits one place left, which multiplies them by 2.",
+          "validWhen": "Converting any binary number, especially long ones, without writing place values.",
+          "notWhen": "Converting decimal to binary; use repeated division by 2 instead (the remainders, read upwards, are the bits).",
+          "examples": ["1011 → 1, 2, 5, 11", "11111 → 1, 3, 7, 15, 31", "100000 → 1, 2, 4, 8, 16, 32"]
+        },
+        {
+          "id": "hex-nibbles",
+          "name": "Binary ↔ hex by groups of four",
+          "normal": "Convert binary to decimal, then decimal to hex.",
+          "shortcut": "Split the binary into groups of four from the right and convert each group to one hex digit (1010 = A, 1111 = F).",
+          "why": "16 = 2⁴, so every hex digit corresponds to exactly four bits.",
+          "validWhen": "Any conversion between binary and hexadecimal.",
+          "notWhen": "Converting to decimal, where the bases do not align.",
+          "examples": ["1101 0110 → D6", "0011 1111 → 3F", "FF → 1111 1111 → 255"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Binary 10 means ten.", "fact": "Binary 10 means one two and zero ones: decimal 2. The same digits mean different values in different bases." },
+        { "myth": "Computers are fundamentally limited by using only 0 and 1.", "fact": "Any information that can be represented at all can be represented in binary, given enough bits. Two symbols are enough." }
+      ],
+      "questions": [
+        { "id": "cs-binary:q1", "type": "numeric", "prompt": "Convert binary 1011 to decimal.", "answer": 11, "explanation": "8 + 0 + 2 + 1 = 11.", "difficulty": 1 },
+        { "id": "cs-binary:q2", "type": "mcq", "prompt": "What is decimal 25 in binary?", "options": ["11001", "10101", "11010", "10011"], "answer": 0, "explanation": "25 = 16 + 8 + 1 → 11001.", "difficulty": 1 },
+        { "id": "cs-binary:q3", "type": "numeric", "prompt": "How many different values can be stored in one byte (8 bits)?", "answer": 256, "explanation": "2⁸ = 256 values, from 0 to 255.", "difficulty": 1 },
+        { "id": "cs-binary:q4", "type": "numeric", "prompt": "What is hexadecimal FF in decimal?", "answer": 255, "explanation": "F = 15. FF = 15 × 16 + 15 = 255.", "difficulty": 2 },
+        { "id": "cs-binary:q5", "type": "numeric", "prompt": "Using double-and-add, convert binary 110110 to decimal.", "answer": 54, "explanation": "0 → 1 → 3 → 6 → 13 → 27 → 54.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "tech-transistors", "type": "prerequisite", "note": "Transistors physically store and switch bits." },
+        { "id": "arith-divisibility", "type": "related" },
+        { "id": "finance-compound-interest", "type": "related", "note": "Powers of two are exponential growth." }
+      ],
+      "advanced": "Negative numbers are stored using two's complement: to negate, invert every bit and add 1. In 8 bits, −1 is 11111111. This lets the same adder circuit handle subtraction, and gives a range of −128 to 127.\n\nFractions use floating-point formats (IEEE 754), essentially scientific notation in base 2. Because many decimal fractions such as 0.1 have no exact binary representation (just as 1/3 has none in decimal), computers store close approximations. That is why 0.1 + 0.2 evaluates to 0.30000000000000004 in many programming languages, and why careful software compares decimals with a small tolerance.",
+      "revision": [
+        "Binary place values: 1, 2, 4, 8, 16, 32, 64, 128.",
+        "1 byte = 8 bits = 256 values.",
+        "Binary → decimal: double and add.",
+        "Decimal → binary: subtract powers of 2 (or divide by 2).",
+        "One hex digit = four bits.",
+        "Computers use two states because they are robust to noise."
+      ],
+      "sources": [
+        { "title": "OpenStax Introduction to Computer Science", "url": "https://openstax.org/details/books/introduction-computer-science", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

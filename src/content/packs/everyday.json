@@ -1,0 +1,209 @@
+{
+  "packId": "core-everyday",
+  "version": 1,
+  "title": "Everyday Science",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "every-sky-blue",
+      "subjectId": "everyday",
+      "title": "Why Is the Sky Blue (and Sunsets Red)?",
+      "summary": "Air molecules scatter short wavelengths of sunlight far more than long ones. That one fact explains blue skies, red sunsets and white clouds.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": ["sky", "blue", "rayleigh scattering", "light", "sunset", "colour", "atmosphere", "everyday"],
+      "aliases": ["why is the sky blue", "rayleigh", "sunset colours", "why are clouds white"],
+      "safety": "Never look directly at the Sun, even at sunset when it seems dim.",
+      "whatIsIt": "Sunlight looks white but contains all the colours of the rainbow, each with a different wavelength: violet and blue are short (around 400–490 nm), red is long (around 620–750 nm). As sunlight passes through the atmosphere, nitrogen and oxygen molecules scatter some of it in all directions. Short wavelengths are scattered much more strongly than long ones. So when you look at any patch of sky away from the Sun, you see mostly scattered blue light.",
+      "imagine": "Imagine rolling balls of different sizes across a field of small posts. Tiny balls bounce off posts constantly and end up going every which way; big balls mostly roll straight through. Blue light behaves like the small balls among air molecules, bouncing all over the sky, while red light mostly passes straight through.",
+      "howItWorks": [
+        "Sunlight enters the atmosphere containing all visible wavelengths.",
+        "Air molecules are much smaller than the wavelength of light. Light's oscillating electric field makes their electrons vibrate, and they re-radiate light in all directions: scattering.",
+        "The strength of this Rayleigh scattering is proportional to 1/λ⁴. Halve the wavelength and scattering increases sixteenfold.",
+        "Blue light (about 450 nm) is scattered roughly 5–6 times more than red (about 700 nm).",
+        "Light scattered towards you from all over the sky is therefore dominated by blue.",
+        "At sunrise and sunset, sunlight crosses far more atmosphere to reach you. Most blue is scattered out along the way, leaving the direct light rich in orange and red."
+      ],
+      "whyItWorks": "Small particles scatter in a way that depends steeply on wavelength because the re-radiated power from a vibrating charge rises with the fourth power of its frequency. Lord Rayleigh worked this out in 1871.\n\nIf violet is scattered even more than blue, why isn't the sky violet? Three reasons combine: sunlight contains less violet than blue to begin with, some violet is absorbed high in the atmosphere, and our eyes are much less sensitive to violet. The mix of scattered wavelengths, as our cones respond to it, looks sky-blue.",
+      "formulas": [
+        {
+          "id": "rayleigh",
+          "name": "Rayleigh scattering intensity",
+          "expression": "I ∝ 1 ÷ λ⁴",
+          "variables": [
+            { "symbol": "I", "meaning": "intensity of scattered light (relative)" },
+            { "symbol": "λ", "meaning": "wavelength of light", "unit": "nm" }
+          ],
+          "notes": "Valid for particles much smaller than the wavelength, such as gas molecules.",
+          "example": "Blue 450 nm vs red 700 nm: (700/450)⁴ ≈ 5.9 times more scattering for blue."
+        }
+      ],
+      "examples": [
+        { "title": "White clouds", "body": "Cloud droplets are much larger than light's wavelength, so they scatter all colours about equally (Mie scattering). Equal mixing of all colours looks white; thick clouds look grey because less light gets through." },
+        { "title": "Black sky on the Moon", "body": "The Moon has no atmosphere to scatter sunlight, so its sky is black even in full daylight." },
+        { "title": "Mars", "body": "Fine reddish dust makes the Martian daytime sky a butterscotch colour, while its sunsets look bluish, because the dust scatters blue light forward around the Sun." },
+        { "title": "Hazy, white skies", "body": "Pollution and humidity add larger particles that scatter all colours, washing the blue out towards white." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "The sky is blue because it reflects the ocean.", "fact": "The sky is blue over deserts too. The ocean looks blue partly because it reflects the sky and partly because water absorbs red light." },
+        { "myth": "Air is blue in colour.", "fact": "Air is transparent. The blue comes from scattering, which you only notice across many kilometres of atmosphere." },
+        { "myth": "Sunsets are red because the Sun cools down in the evening.", "fact": "The Sun is unchanged; its light just passes through more air, losing its blue on the way." }
+      ],
+      "questions": [
+        { "id": "every-sky-blue:q1", "type": "numeric", "prompt": "Rayleigh scattering is proportional to 1/λ⁴. How many times more strongly is 400 nm light scattered than 800 nm light?", "answer": 16, "explanation": "(800/400)⁴ = 2⁴ = 16.", "difficulty": 2 },
+        { "id": "every-sky-blue:q2", "type": "mcq", "prompt": "Why are sunsets often red or orange?", "options": ["The Sun is cooler at sunset", "Sunlight passes through more air, so most blue light is scattered away", "Dust is red", "The ocean reflects red light"], "answer": 1, "explanation": "Near the horizon the light path is much longer, so blue is removed and the remaining direct light is reddish.", "difficulty": 1 },
+        { "id": "every-sky-blue:q3", "type": "mcq", "prompt": "Why are clouds white rather than blue?", "options": ["Water droplets are much larger than light's wavelength and scatter all colours similarly", "Clouds are made of ice only", "Clouds reflect snow", "Clouds are hot"], "answer": 0, "explanation": "Large droplets cause Mie scattering, which is nearly the same for all visible wavelengths.", "difficulty": 2 },
+        { "id": "every-sky-blue:q4", "type": "truefalse", "prompt": "The sky on the Moon is blue during the lunar day.", "answer": false, "explanation": "With no atmosphere, there is nothing to scatter sunlight, so the sky is black.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "anat-eye", "type": "related", "note": "Perceived colour depends on our cones." },
+        { "id": "space-stars", "type": "related" },
+        { "id": "every-ice-floats", "type": "related" }
+      ],
+      "advanced": "Scattered skylight is partly polarised, most strongly at 90° from the Sun. Bees and some birds use this pattern to navigate, and photographers use polarising filters to darken blue skies. Viking navigators may have used calcite crystals to locate the Sun through cloud this way, though the evidence is debated.\n\nRayleigh scattering also explains why distant mountains look bluish (aerial perspective) and why fibre-optic communication uses infrared light around 1550 nm: longer wavelengths scatter far less in glass, letting signals travel tens of kilometres between amplifiers.",
+      "revision": [
+        "Sunlight contains all colours; blue has a shorter wavelength than red.",
+        "Air molecules scatter light ∝ 1/λ⁴ (Rayleigh).",
+        "Blue is scattered ~5–6× more than red → blue sky.",
+        "Long path at sunset removes blue → red sunsets.",
+        "Large droplets scatter all colours → white clouds.",
+        "Not violet: less violet in sunlight, some absorbed, eyes less sensitive."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 27.8: Polarization (including scattering)", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "every-ice-floats",
+      "subjectId": "everyday",
+      "title": "Why Does Ice Float?",
+      "summary": "Almost every substance is denser as a solid than as a liquid. Water is a rare exception, and life on Earth depends on it.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": ["ice", "water", "density", "hydrogen bonding", "freezing", "anomalous expansion", "everyday"],
+      "aliases": ["why ice floats", "density of ice", "anomalous expansion of water", "burst pipes"],
+      "whatIsIt": "Ice floats on water because it is less dense: about 0.917 g/cm³ compared with about 1.000 g/cm³ for liquid water. When water freezes, it expands by about 9%.\n\nThis is unusual. For most substances, such as wax, metals or carbon dioxide, the solid is denser than the liquid and sinks in it.",
+      "imagine": "Picture a crowd milling around in a hall, packed closely but moving freely. Now ask everyone to hold hands with exactly four neighbours at arm's length. The crowd forms an orderly network but takes up more room. Liquid water is the milling crowd; ice is the hand-holding network.",
+      "howItWorks": [
+        "A water molecule (H₂O) is bent, with a slightly negative oxygen end and slightly positive hydrogen ends.",
+        "The positive hydrogen of one molecule is attracted to the negative oxygen of another: a hydrogen bond.",
+        "In liquid water, hydrogen bonds constantly form and break, letting molecules pack fairly closely.",
+        "As water freezes, each molecule locks into four hydrogen bonds arranged tetrahedrally, forming an open hexagonal lattice with lots of empty space.",
+        "That open structure makes ice less dense than liquid water, so it floats.",
+        "Liquid water is densest at about 4 °C. Below that, small ice-like clusters begin forming and the water expands slightly as it approaches freezing."
+      ],
+      "whyItWorks": "Density is mass divided by volume. Freezing doesn't change the mass, but the hydrogen-bonded crystal holds molecules farther apart on average than the jostling liquid does, so the volume rises and the density falls.\n\nThe 4 °C maximum explains how lakes freeze. In winter, surface water cools, becomes denser and sinks, until the whole lake reaches about 4 °C. Further cooling makes the surface water lighter, so it stays on top and eventually freezes, forming an insulating lid. The water below stays liquid at around 4 °C, allowing fish and other life to survive the winter.",
+      "formulas": [
+        {
+          "id": "density",
+          "name": "Density",
+          "expression": "ρ = m ÷ V",
+          "variables": [
+            { "symbol": "ρ", "meaning": "density", "unit": "g/cm³ or kg/m³" },
+            { "symbol": "m", "meaning": "mass", "unit": "g or kg" },
+            { "symbol": "V", "meaning": "volume", "unit": "cm³ or m³" }
+          ],
+          "example": "100 g of water (100 cm³) freezes into 100 ÷ 0.917 ≈ 109 cm³ of ice."
+        }
+      ],
+      "examples": [
+        { "title": "Burst pipes", "body": "Water that freezes inside a closed pipe expands with enormous force and can split metal. In cold climates, pipes are insulated or drained in winter." },
+        { "title": "Weathering rocks", "body": "Water seeps into cracks, freezes, expands and widens them. Repeated freeze–thaw cycles break mountains into boulders and gravel." },
+        { "title": "Icebergs", "body": "Because ice is only about 10% less dense than seawater, roughly 90% of an iceberg lies hidden below the surface." },
+        { "title": "Frozen bottles", "body": "A full glass bottle of water left in the freezer can shatter. Leave room for expansion." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Ice floats because it contains trapped air bubbles.", "fact": "Even perfectly clear, bubble-free ice floats. The low density comes from the molecular lattice." },
+        { "myth": "Water is densest at 0 °C, right before it freezes.", "fact": "It is densest at about 4 °C. It expands slightly as it cools from 4 °C to 0 °C." },
+        { "myth": "Melting floating sea ice raises sea level substantially.", "fact": "Floating ice already displaces its own weight of water, so its melting barely changes sea level. Melting land ice, such as glaciers and ice sheets, does raise sea level." }
+      ],
+      "questions": [
+        { "id": "every-ice-floats:q1", "type": "numeric", "prompt": "100 cm³ of liquid water (100 g) freezes. Using ice density 0.917 g/cm³, what volume of ice forms, to the nearest cm³?", "answer": 109, "tolerance": 0.6, "unit": "cm³", "explanation": "V = m/ρ = 100 / 0.917 ≈ 109 cm³, about 9% more.", "difficulty": 2 },
+        { "id": "every-ice-floats:q2", "type": "truefalse", "prompt": "Liquid water is densest at 0 °C.", "answer": false, "explanation": "It is densest at about 4 °C.", "difficulty": 1 },
+        { "id": "every-ice-floats:q3", "type": "mcq", "prompt": "What gives ice its low density?", "options": ["Trapped air", "An open lattice held by hydrogen bonds", "Ice molecules are lighter", "Salt impurities"], "answer": 1, "explanation": "Each molecule forms four hydrogen bonds in a tetrahedral arrangement, creating a spacious hexagonal structure.", "difficulty": 1 },
+        { "id": "every-ice-floats:q4", "type": "mcq", "prompt": "Why do lakes freeze from the top down?", "options": ["The top is closer to the cold air and water below 4 °C is less dense, so it stays on top", "Ice forms at the bottom and floats up", "Fish keep the bottom warm", "Sunlight heats the bottom"], "answer": 0, "explanation": "Water colder than 4 °C is less dense and stays at the surface, where it freezes, insulating the water beneath.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "phys-buoyancy", "type": "prerequisite" },
+        { "id": "chem-atoms-elements", "type": "related" },
+        { "id": "every-soap", "type": "related", "note": "Water's polarity also explains why oil and water don't mix." }
+      ],
+      "advanced": "Water has many anomalies linked to hydrogen bonding: an unusually high boiling point for so small a molecule, a very high heat capacity (which moderates coastal climates), high surface tension, and the density maximum. Under high pressure water forms many other crystalline ices, nearly 20 identified phases, most of them denser than liquid water.\n\nPressure lowers water's melting point slightly, because the liquid occupies less volume. However, the old explanation that ice skating works because blade pressure melts the ice is now considered inadequate; the pressure effect is too small at typical temperatures. Current research points to a naturally thin, mobile surface layer on ice and frictional heating.",
+      "revision": [
+        "Ice (0.917 g/cm³) is less dense than water (1.000 g/cm³).",
+        "Water expands ~9% on freezing.",
+        "Cause: hydrogen bonds lock molecules into an open hexagonal lattice.",
+        "Liquid water is densest at ~4 °C.",
+        "Lakes freeze top-down, insulating life below.",
+        "Freezing expansion bursts pipes and breaks rocks."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 10.1 and 10.4: Intermolecular Forces and Phase Diagrams", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "every-soap",
+      "subjectId": "everyday",
+      "title": "How Soap Removes Grease and Germs",
+      "summary": "One end loves water, the other loves oil. Soap molecules trap grease in tiny spheres so water can rinse it away.",
+      "level": "foundation",
+      "minutes": 10,
+      "tags": ["soap", "detergent", "micelle", "surfactant", "saponification", "hygiene", "hard water", "everyday"],
+      "aliases": ["why soap works", "detergents", "handwashing", "saponification"],
+      "safety": "Soap-making uses sodium hydroxide (lye), which causes severe chemical burns and blindness. Do not attempt it without proper training, eye protection, gloves and adult supervision.",
+      "whatIsIt": "Water alone cannot wash away grease because oil and water don't mix. Soap molecules bridge the gap. Each has a long oily tail that dissolves in grease and a charged head that dissolves in water. Molecules that behave this way are called surfactants.\n\nSoap is made by reacting fats or oils with a strong base, a process called saponification that people have used for thousands of years.",
+      "imagine": "Picture thousands of tiny tadpoles whose tails hate water and whose heads love it. Drop them on a blob of grease in water and they bury their tails in the grease, heads facing out, until the blob is wrapped in a coat of heads. Now the coated blob can float away in the water like a little ball.",
+      "howItWorks": [
+        "Water molecules are polar and cling to each other. Oil molecules are non-polar, so water pushes them out and they clump together.",
+        "A soap molecule (for example, sodium stearate) has a long non-polar hydrocarbon tail and a polar, charged head.",
+        "In water, soap tails dig into grease while heads stay in the water.",
+        "Scrubbing breaks the grease into small droplets, each surrounded by soap molecules: micelles.",
+        "Micelles have water-loving surfaces, so they stay suspended and rinse away.",
+        "Soap also lowers water's surface tension, helping it wet surfaces and reach into crevices."
+      ],
+      "whyItWorks": "“Like dissolves like.” Polar substances mix with polar ones and non-polar with non-polar. A molecule that is polar at one end and non-polar at the other can sit at the boundary between oil and water, lowering the energy cost of that boundary and letting the two mix in the form of tiny dispersed droplets (an emulsion).\n\nAgainst germs, soap works in two ways. It lifts microbes and the oils they stick to off the skin so they can be rinsed away. And for viruses with a fatty outer envelope, such as influenza viruses and coronaviruses, soap molecules can pry apart that envelope, inactivating the virus. That is why public-health agencies recommend scrubbing with soap for at least 20 seconds.",
+      "formulas": [],
+      "equations": [
+        "C₅₇H₁₁₀O₆ + 3NaOH → C₃H₈O₃ + 3C₁₇H₃₅COONa",
+        "2C₁₇H₃₅COONa + Ca²⁺ → (C₁₇H₃₅COO)₂Ca + 2Na⁺"
+      ],
+      "examples": [
+        { "title": "Hard water scum", "body": "Hard water contains dissolved calcium and magnesium ions. They react with soap to form insoluble scum (the second equation), wasting soap and leaving rings on tubs. Synthetic detergents are designed so their calcium salts stay dissolved, which is why they work well in hard water." },
+        { "title": "Washing dishes", "body": "Hot water helps by softening fats, and dish detergents contain surfactants tuned for food grease." },
+        { "title": "Handwashing and public health", "body": "In the 1840s Ignaz Semmelweis showed that handwashing by doctors dramatically reduced deaths from childbed fever, decades before germ theory was accepted." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Soap kills all germs on contact.", "fact": "Plain soap mainly removes microbes mechanically and disrupts enveloped viruses. Scrubbing and rinsing matter as much as the soap." },
+        { "myth": "Antibacterial soap is always better.", "fact": "For everyday home use, health authorities have found no good evidence that antibacterial soaps beat plain soap and water." },
+        { "myth": "More foam means better cleaning.", "fact": "Foam is mostly a sign of surfactant; many effective cleaners are deliberately low-foaming, such as dishwasher detergents." }
+      ],
+      "questions": [
+        { "id": "every-soap:q1", "type": "mcq", "prompt": "Which part of a soap molecule dissolves in grease?", "options": ["The charged head", "The long hydrocarbon tail", "The sodium ion", "None of it"], "answer": 1, "explanation": "The non-polar tail dissolves in non-polar grease; the charged head stays in water.", "difficulty": 1 },
+        { "id": "every-soap:q2", "type": "mcq", "prompt": "What is a micelle?", "options": ["A soap bubble", "A cluster of soap molecules surrounding a droplet of grease", "A type of germ", "A hard-water mineral"], "answer": 1, "explanation": "Tails point inward into the grease, heads outward into the water, so the droplet can be rinsed away.", "difficulty": 1 },
+        { "id": "every-soap:q3", "type": "truefalse", "prompt": "Soap forms scum in hard water because calcium ions make an insoluble salt with it.", "answer": true, "explanation": "Calcium stearate is insoluble and precipitates as scum.", "difficulty": 2 },
+        { "id": "every-soap:q4", "type": "mcq", "prompt": "Soap is made by reacting fats with:", "options": ["A strong acid", "A strong base such as sodium hydroxide", "Salt water", "Sugar"], "answer": 1, "explanation": "Saponification: fat + strong base → glycerol + soap.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-acids-bases", "type": "prerequisite" },
+        { "id": "bio-cell", "type": "related", "note": "Cell membranes are made of similar two-faced molecules." },
+        { "id": "every-ice-floats", "type": "related" },
+        { "id": "surv-water-safe", "type": "related", "note": "Hygiene and safe water work together against disease." }
+      ],
+      "advanced": "Above a certain concentration, the critical micelle concentration, added surfactant forms micelles rather than spreading at the surface. Detergent formulators tune surfactant structure to lower this concentration and to handle different soils.\n\nCell membranes are built from phospholipids, which are also amphiphilic, so they spontaneously form bilayers in water. Soap can insert into these bilayers and destabilise them, which is the same reason it disrupts enveloped viruses and why concentrated surfactants irritate skin and eyes.",
+      "revision": [
+        "Oil and water don't mix: polar vs non-polar.",
+        "Soap molecules: non-polar tail + polar head (surfactant).",
+        "Tails grab grease; heads face water → micelles.",
+        "Soap disrupts fatty envelopes of some viruses; scrub for 20 s.",
+        "Saponification: fat + strong base → glycerol + soap.",
+        "Hard water (Ca²⁺, Mg²⁺) makes scum; detergents avoid it."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 11: Solutions and Colloids", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

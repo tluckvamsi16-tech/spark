@@ -1,0 +1,1647 @@
+{
+  "arith-percentages": [
+    {
+      "visual": "percentGrid",
+      "params": {
+        "value": 25,
+        "label": "= 1/4"
+      },
+      "caption": "Per cent means “out of 100”. Shade 25 of 100 squares and you have shaded a quarter.",
+      "kai": "Every percentage is just a fraction wearing a disguise!"
+    },
+    {
+      "visual": "percentGrid",
+      "params": {
+        "value": 12.5,
+        "label": "= 1/8"
+      },
+      "caption": "12.5% is one eighth. So 12.5% of 640 is just 640 ÷ 8 = 80."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "x% of y = y% of x",
+        "vars": "8% of 50=50% of 8 = 4;4% of 75=75% of 4 = 3"
+      },
+      "caption": "Swap trick: both sides equal x × y ÷ 100, so pick whichever is easier.",
+      "kai": "Lazy? No. Efficient!"
+    },
+    {
+      "visual": "percentBars",
+      "params": {
+        "a": 20,
+        "b": -20
+      },
+      "caption": "Up 20%, then down 20% does NOT bring you back. The fall is taken from a bigger number.",
+      "kai": "Let's test it: ₹100 → ₹120 → ₹96."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "net = a + b + ab/100",
+        "vars": "a=first change in %;b=second change in %"
+      },
+      "caption": "Two changes in a row combine with this formula. +20 then −20 gives −4%."
+    }
+  ],
+  "arith-fast-squares": [
+    {
+      "visual": "squareSplit",
+      "step": 0,
+      "params": {
+        "n": 3
+      },
+      "caption": "What is 35 × 35? Picture it as a square garden 35 m on each side.",
+      "kai": "Don't multiply. Cut!"
+    },
+    {
+      "visual": "squareSplit",
+      "step": 1,
+      "params": {
+        "n": 3
+      },
+      "caption": "Move one 5 m strip to the side: you get a 30 × 40 rectangle plus a 5 × 5 corner."
+    },
+    {
+      "visual": "squareSplit",
+      "step": 2,
+      "params": {
+        "n": 3
+      },
+      "caption": "30 × 40 = 1200, plus 25. So 35² = 1225. In general: n × (n+1), then write 25."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "near 100: (n + d) | d²",
+        "vars": "97²=97 − 3 = 94, then 3² = 09 → 9409;104²=104 + 4 = 108, then 16 → 10816"
+      },
+      "caption": "Near 100? Add the distance d to the number, then write d² as two digits.",
+      "kai": "Watch the zero in 09. It's the classic trap."
+    }
+  ],
+  "arith-divisibility": [
+    {
+      "visual": "digitSum",
+      "params": {
+        "num": "4572",
+        "div": 9
+      },
+      "caption": "Add the digits. If the total is a multiple of 9, so is the number.",
+      "kai": "Four digits, three seconds. Science!"
+    },
+    {
+      "visual": "digitSum",
+      "params": {
+        "num": "1236",
+        "div": 9
+      },
+      "caption": "1 + 2 + 3 + 6 = 12. Not a multiple of 9, but it is a multiple of 3, so 1236 ÷ 3 works."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "10 = 9 + 1",
+        "vars": "10=leaves remainder 1 when divided by 9;100=also leaves 1 (99 + 1);so=each digit just counts once"
+      },
+      "caption": "Why it works: every power of 10 is one more than a multiple of 9."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "9163 → 3 − 6 + 1 − 9",
+        "vars": "11=alternate + and − from the right;−11=a multiple of 11 → divisible ✓"
+      },
+      "caption": "For 11, alternate plus and minus from the right. 10 is one LESS than 11, so signs flip."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "4 → last 2 digits · 8 → last 3",
+        "vars": "3716=16 ÷ 4 works → divisible by 4;5016=016 ÷ 8 works → divisible by 8"
+      },
+      "caption": "100 is divisible by 4 and 1000 by 8, so only the ending matters."
+    }
+  ],
+  "arith-speed-distance": [
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "distance = speed × time",
+        "vars": "km/h → m/s=multiply by 5/18;72 km/h=20 m/s"
+      },
+      "caption": "One rule runs every travel problem. Keep the units matching.",
+      "kai": "Units first, maths second. Always."
+    },
+    {
+      "visual": "trains",
+      "params": {
+        "mode": "opposite"
+      },
+      "caption": "Coming towards each other, the gap closes at the SUM of the speeds."
+    },
+    {
+      "visual": "trains",
+      "params": {
+        "mode": "same"
+      },
+      "caption": "Same direction, the gap closes at the DIFFERENCE. That's why overtaking takes so long."
+    },
+    {
+      "visual": "trains",
+      "params": {
+        "mode": "platform"
+      },
+      "caption": "To clear a platform, a train travels its own length PLUS the platform's.",
+      "kai": "Front meets platform, back leaves platform. Count both."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "avg = 2ab ÷ (a + b)",
+        "vars": "40 & 60 km/h=48 km/h, not 50;why=more time is spent at the slower speed"
+      },
+      "caption": "Equal distances at two speeds? The average is lower than you'd think."
+    }
+  ],
+  "finance-compound-interest": [
+    {
+      "visual": "growth",
+      "step": 0,
+      "params": {
+        "rate": 10,
+        "years": 10
+      },
+      "caption": "Simple interest adds the same amount every year. Compound interest earns interest on its interest.",
+      "kai": "Money that makes baby money. Then the babies grow up!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "A = P (1 + r/100)ᵗ",
+        "vars": "P=starting amount;r=rate per year (%);t=years"
+      },
+      "caption": "Each year multiplies by the same factor. ₹10 000 at 10% for 2 years → ₹12 100."
+    },
+    {
+      "visual": "growth",
+      "step": 1,
+      "params": {
+        "rate": 8,
+        "years": 12
+      },
+      "caption": "Rule of 72: divide 72 by the rate to estimate the doubling time. At 8%, about 9 years."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "CI − SI = P (r/100)²",
+        "vars": "₹15 000 at 4%=15 000 × 0.0016 = ₹24;valid for=2 years, compounded yearly"
+      },
+      "caption": "Exam shortcut for the gap between compound and simple interest over two years."
+    },
+    {
+      "visual": "growth",
+      "step": 1,
+      "params": {
+        "rate": 36,
+        "years": 4
+      },
+      "caption": "Debt compounds too. A card at 3% a month (~36% a year) roughly doubles in about 2 years.",
+      "kai": "Compounding is a superpower. Make sure it works for you, not against you."
+    }
+  ],
+  "geo-pythagoras": [
+    {
+      "visual": "pythagoras",
+      "step": 0,
+      "caption": "A right triangle: two short sides (a, b) and the longest side c, opposite the right angle.",
+      "kai": "Ancient builders used this. So will we!"
+    },
+    {
+      "visual": "pythagoras",
+      "step": 1,
+      "caption": "Build a square on each side. Count the little squares: 9, 16 and 25."
+    },
+    {
+      "visual": "pythagoras",
+      "step": 2,
+      "caption": "The two small squares exactly fill the big one. That's the theorem: a² + b² = c²."
+    },
+    {
+      "visual": "pythagoras",
+      "step": 3,
+      "caption": "Walk 3 blocks east and 4 north: the straight-line distance is 5.",
+      "kai": "Let's test it on a map: it always works!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "3-4-5 · 5-12-13 · 8-15-17",
+        "vars": "×k=multiples work too: 6-8-10, 9-12-15;check=only for right-angled triangles"
+      },
+      "caption": "Memorise the common triples and spot multiples to solve exam problems in seconds."
+    }
+  ],
+  "geo-triangle-angles": [
+    {
+      "visual": "angleSum",
+      "step": 0,
+      "caption": "Every triangle has three corners. What do their angles add up to?",
+      "kai": "Hypothesis: always the same. Let's test it."
+    },
+    {
+      "visual": "angleSum",
+      "step": 1,
+      "caption": "Slide the three corners together: they always make a straight line, 180°."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "exterior = sum of opposite two",
+        "vars": "40° + 75°=exterior angle 115°;why=both equal 180° minus the neighbour"
+      },
+      "caption": "Extend one side: the outside angle equals the two inside angles opposite it."
+    },
+    {
+      "visual": "angleSum",
+      "step": 2,
+      "caption": "Any polygon splits into (n − 2) triangles, so its angles add to (n − 2) × 180°."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "exterior angles total 360°",
+        "vars": "regular polygon=each exterior = 360° ÷ n;24° each=360 ÷ 24 = 15 sides"
+      },
+      "caption": "Walk around any shape and you turn one full circle."
+    }
+  ],
+  "trig-standard-values": [
+    {
+      "visual": "unitCircle",
+      "step": 0,
+      "caption": "Spin a radius of length 1. Its height is sin θ; its width is cos θ.",
+      "kai": "Trig is just measuring shadows of a spinning stick!"
+    },
+    {
+      "visual": "unitCircle",
+      "step": 1,
+      "params": {
+        "deg": 30
+      },
+      "caption": "At 30°, the height is exactly half: sin 30° = ½."
+    },
+    {
+      "visual": "unitCircle",
+      "step": 1,
+      "params": {
+        "deg": 45
+      },
+      "caption": "At 45°, height and width are equal: both √2/2 ≈ 0.707."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "sin: √0/2 √1/2 √2/2 √3/2 √4/2",
+        "vars": "angles=0°, 30°, 45°, 60°, 90°;cos=the same list, backwards;tan=sin ÷ cos"
+      },
+      "caption": "The whole table in one pattern. Reverse it for cosine."
+    },
+    {
+      "visual": "unitCircle",
+      "step": 2,
+      "caption": "Trace the height over time and you get a sine wave: the shape of sound, light and AC power."
+    }
+  ],
+  "trig-heights-distances": [
+    {
+      "visual": "elevation",
+      "step": 0,
+      "params": {
+        "deg": 45,
+        "d": 20
+      },
+      "caption": "Look up at the top: the tilt of your eyes is the angle of elevation.",
+      "kai": "Measure a building without climbing it? Yes!"
+    },
+    {
+      "visual": "elevation",
+      "step": 1,
+      "params": {
+        "deg": 45,
+        "d": 20
+      },
+      "caption": "At 45°, the height equals the distance. Here: 20 m."
+    },
+    {
+      "visual": "elevation",
+      "step": 1,
+      "params": {
+        "deg": 60,
+        "d": 10
+      },
+      "caption": "At 60°, height = distance × √3. From 10 m away: about 17.32 m."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "30° → 60° walk of s:  h = (√3/2)·s",
+        "vars": "walk of 40 m=h ≈ 34.64 m;remember=add your eye height"
+      },
+      "caption": "Can't reach the base? Measure the angle from two spots and walk between them."
+    }
+  ],
+  "reason-syllogisms": [
+    {
+      "visual": "venn",
+      "params": {
+        "mode": "allIn",
+        "a": "Pens",
+        "b": "Tools"
+      },
+      "caption": "“All pens are tools”: the pen circle sits entirely inside the tool circle.",
+      "kai": "Draw it, don't guess it!"
+    },
+    {
+      "visual": "venn",
+      "params": {
+        "mode": "overlap",
+        "a": "Books",
+        "b": "Novels"
+      },
+      "caption": "“Some” means at least one, possibly all. The circles must overlap somewhere."
+    },
+    {
+      "visual": "venn",
+      "params": {
+        "mode": "separate",
+        "a": "Tools",
+        "b": "Toys"
+      },
+      "caption": "“No tools are toys”: the circles never touch. So no pen is a toy either."
+    },
+    {
+      "visual": "venn",
+      "params": {
+        "mode": "counter",
+        "a": "Roses",
+        "b": "Flowers",
+        "c": "Fade fast"
+      },
+      "caption": "All roses are flowers; some flowers fade fast. Do some roses fade fast? Find one picture where they don't.",
+      "kai": "One counterexample is enough to break a conclusion."
+    }
+  ],
+  "reason-number-series": [
+    {
+      "visual": "series",
+      "step": 0,
+      "params": {
+        "nums": "2,6,12,20,30",
+        "answer": 42
+      },
+      "caption": "What comes next? Don't stare: follow a checklist.",
+      "kai": "Every pattern leaves fingerprints."
+    },
+    {
+      "visual": "series",
+      "step": 1,
+      "params": {
+        "nums": "2,6,12,20,30",
+        "answer": 42,
+        "note": "differences: 4, 6, 8, 10 → next is 12"
+      },
+      "caption": "Step 1: look at the differences. Here they climb by 2 each time."
+    },
+    {
+      "visual": "series",
+      "step": 2,
+      "params": {
+        "nums": "2,6,12,20,30",
+        "answer": 42,
+        "note": "30 + 12 = 42 (also n × (n+1))"
+      },
+      "caption": "So the next difference is 12, and the answer is 42."
+    },
+    {
+      "visual": "series",
+      "step": 2,
+      "params": {
+        "nums": "4,9,19,39,79",
+        "answer": 159,
+        "note": "differences double → rule: ×2 + 1"
+      },
+      "caption": "Differences doubling? Check ratios instead: each term is ×2 + 1."
+    },
+    {
+      "visual": "series",
+      "step": 2,
+      "params": {
+        "nums": "1,1,2,3,5,8",
+        "answer": 13,
+        "note": "Fibonacci: add the previous two"
+      },
+      "caption": "Still stuck? Try adding the two previous terms: Fibonacci."
+    }
+  ],
+  "reason-direction-sense": [
+    {
+      "visual": "walk",
+      "params": {
+        "path": "N3,E4",
+        "x0": 90,
+        "y0": 175,
+        "unit": 24
+      },
+      "caption": "Walk 3 km north, then 4 km east. How far are you from the start?",
+      "kai": "Spot the hidden right triangle!"
+    },
+    {
+      "visual": "walk",
+      "params": {
+        "path": "E6,N8,W6",
+        "x0": 80,
+        "y0": 190,
+        "unit": 18
+      },
+      "caption": "East and west cancel out. Only the 8 km north remains."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Right turn = clockwise 90°",
+        "vars": "facing S + left=now facing E;R +1, L −1=total mod 4 gives the final turn"
+      },
+      "caption": "Turns are relative to where you're facing, not to the map."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "morning shadow → west",
+        "vars": "evening=shadow points east;why=shadows point away from the sun"
+      },
+      "caption": "The sun rises in the east, so morning shadows fall towards the west."
+    }
+  ],
+  "phys-newtons-laws": [
+    {
+      "visual": "newton",
+      "step": 0,
+      "caption": "First law: with no force acting, a moving object just keeps going. Friction is what stops things.",
+      "kai": "Galileo figured this out with rolling balls!"
+    },
+    {
+      "visual": "newton",
+      "step": 1,
+      "caption": "Second law: the same push gives a light cart far more acceleration than a heavy one."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "F = m × a",
+        "vars": "F=net force (newtons);m=mass (kg);a=acceleration (m/s²)"
+      },
+      "caption": "1200 kg car accelerating at 2.5 m/s² needs 3000 N of net force."
+    },
+    {
+      "visual": "newton",
+      "step": 2,
+      "caption": "Third law: the rocket pushes gas down, the gas pushes the rocket up. No air needed.",
+      "kai": "Equal and opposite, on DIFFERENT objects. That's the key."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "W = m × g",
+        "vars": "g=9.8 m/s² on Earth, 1.6 on the Moon;60 kg=588 N on Earth"
+      },
+      "caption": "Mass stays the same everywhere. Weight is the pull of gravity on that mass."
+    }
+  ],
+  "phys-buoyancy": [
+    {
+      "visual": "buoyancy",
+      "step": 0,
+      "caption": "A steel block sinks, yet a steel ship floats. What's going on?",
+      "kai": "Same material, different shape. Let's find out why!"
+    },
+    {
+      "visual": "buoyancy",
+      "step": 2,
+      "caption": "Water pressure grows with depth, so water pushes harder on the bottom than the top."
+    },
+    {
+      "visual": "buoyancy",
+      "step": 1,
+      "caption": "That push equals the weight of water the hull moves aside. The ship sinks until they balance."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "F = ρ × V × g",
+        "vars": "ρ=fluid density (water 1000 kg/m³);V=volume of water displaced;g=9.8 m/s²"
+      },
+      "caption": "Archimedes' principle: 0.002 m³ under water gets 19.6 N of upthrust."
+    },
+    {
+      "visual": "buoyancy",
+      "step": 3,
+      "caption": "Submarines flood or empty their tanks to sink or rise.",
+      "kai": "Change your average density, change your fate."
+    }
+  ],
+  "phys-ohms-law": [
+    {
+      "visual": "circuit",
+      "params": {
+        "v": 12,
+        "r": 4
+      },
+      "caption": "Voltage pushes charge round the loop; resistance holds it back. 12 V across 4 Ω drives 3 A.",
+      "kai": "Think water pressure pushing through a narrow pipe."
+    },
+    {
+      "visual": "circuit",
+      "params": {
+        "v": 12,
+        "r": 12
+      },
+      "caption": "Triple the resistance and the current falls to a third. The bulb dims."
+    },
+    {
+      "visual": "circuit",
+      "params": {
+        "v": 24,
+        "r": 4
+      },
+      "caption": "Double the voltage and the current doubles. Power goes up four times."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "V = IR  ·  P = VI",
+        "vars": "2300 W kettle=2300 ÷ 230 = 10 A;1 kWh=1000 W for one hour"
+      },
+      "caption": "Use these to work out what your appliances draw and what they cost to run."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Series: R₁ + R₂",
+        "vars": "parallel=1/R = 1/R₁ + 1/R₂;two 6 Ω in parallel=3 Ω"
+      },
+      "caption": "Resistors in a line add up. Side by side, they give the current more paths.",
+      "kai": "Mains electricity can kill. Experiment only with batteries!"
+    }
+  ],
+  "phys-pressure": [
+    {
+      "visual": "pressure",
+      "step": 0,
+      "caption": "Same push, different area. A palm spreads force out; a pin concentrates it.",
+      "kai": "Pressure is force with a focus problem."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "P = F ÷ A",
+        "vars": "600 N on 0.03 m²=20 000 Pa;Pa=newtons per square metre"
+      },
+      "caption": "Pressure is force divided by area."
+    },
+    {
+      "visual": "pressure",
+      "step": 1,
+      "caption": "In water, pressure rises with depth. Every 10 m adds about one atmosphere."
+    },
+    {
+      "visual": "pressure",
+      "step": 2,
+      "caption": "A pressure cooker traps steam. At about 2 atmospheres, water boils near 120 °C, so food cooks faster.",
+      "kai": "Hotter water, faster chemistry. Dinner sooner!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "F₂ = F₁ × A₂ ÷ A₁",
+        "vars": "hydraulic jack=100 N becomes 5000 N;price=the small piston moves 50× farther"
+      },
+      "caption": "Hydraulics multiply force, which is how car brakes and jacks work."
+    }
+  ],
+  "chem-atoms-elements": [
+    {
+      "visual": "atom",
+      "params": {
+        "el": "H"
+      },
+      "caption": "Hydrogen: one proton in the centre, one electron around it. The simplest atom.",
+      "kai": "Everything around you is built from about 100 kinds of these!"
+    },
+    {
+      "visual": "atom",
+      "params": {
+        "el": "C"
+      },
+      "caption": "Carbon has 6 protons. That number, the atomic number, decides which element it is."
+    },
+    {
+      "visual": "atom",
+      "params": {
+        "el": "Na"
+      },
+      "caption": "Electrons fill shells: 2, then 8, then 8. Sodium has 2, 8, 1: one lonely outer electron."
+    },
+    {
+      "visual": "atom",
+      "step": 1,
+      "caption": "Sodium hands its spare electron to chlorine. Now they're charged ions and stick together: salt!",
+      "kai": "A violent metal plus a poisonous gas makes table salt. Chemistry is wild."
+    },
+    {
+      "visual": "atom",
+      "params": {
+        "el": "Ne"
+      },
+      "caption": "Neon's outer shell is full, so it barely reacts. Columns of the periodic table share outer-shell patterns."
+    }
+  ],
+  "chem-balancing-equations": [
+    {
+      "visual": "molecules",
+      "params": {
+        "reaction": "water"
+      },
+      "caption": "Hydrogen burns with oxygen to make water. Watch the atoms: none appear or vanish.",
+      "kai": "Atoms are like LEGO: rebuilt, never destroyed."
+    },
+    {
+      "visual": "molecules",
+      "params": {
+        "reaction": "methane"
+      },
+      "caption": "Cooking gas (methane) burning: CH₄ + 2O₂ → CO₂ + 2H₂O. Count each atom on both sides."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "change coefficients, not subscripts",
+        "vars": "2H₂O=two water molecules ✓;H₂O₂=hydrogen peroxide ✗"
+      },
+      "caption": "Changing the small numbers changes the substance itself."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "CₓHᵧ + (x + y/4) O₂",
+        "vars": "propane C₃H₈=3 + 2 = 5 O₂;products=x CO₂ + y/2 H₂O"
+      },
+      "caption": "Shortcut for burning any hydrocarbon completely."
+    }
+  ],
+  "chem-acids-bases": [
+    {
+      "visual": "phScale",
+      "step": 0,
+      "caption": "The pH scale runs from 0 to 14. Below 7 is acidic, 7 is neutral, above 7 is basic.",
+      "kai": "Your kitchen is a chemistry lab!"
+    },
+    {
+      "visual": "phScale",
+      "step": 2,
+      "caption": "Each step down means 10 times more acidic. pH 3 has 100× the H⁺ of pH 5."
+    },
+    {
+      "visual": "phScale",
+      "step": 1,
+      "caption": "Acid meets base: H⁺ and OH⁻ pair up into water. That's neutralisation."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "acid + carbonate → salt + water + CO₂",
+        "vars": "vinegar + baking soda=fizz of CO₂;antacids=bases that calm stomach acid"
+      },
+      "caption": "That's why vinegar fizzes on baking soda, and how cakes rise.",
+      "kai": "Never mix bleach with other cleaners. Toxic gas!"
+    }
+  ],
+  "chem-rusting": [
+    {
+      "visual": "rust",
+      "step": 0,
+      "caption": "A drop of water on iron becomes a tiny battery. Iron gives up electrons and turns into rust.",
+      "kai": "Rust is iron going back to being rock."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "4Fe + 3O₂ + 6H₂O → 4Fe(OH)₃",
+        "vars": "needs=oxygen AND water;salt=speeds it up"
+      },
+      "caption": "No water or no oxygen, no rust. Salty water makes it faster."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "OIL RIG",
+        "vars": "Oxidation=Is Loss of electrons;Reduction=Is Gain of electrons"
+      },
+      "caption": "Rusting is oxidation. Every oxidation is paired with a reduction."
+    },
+    {
+      "visual": "rust",
+      "step": 1,
+      "caption": "Coat steel with zinc. Zinc is more reactive, so it corrodes first and protects the iron.",
+      "kai": "A metal bodyguard!"
+    }
+  ],
+  "bio-cell": [
+    {
+      "visual": "cell",
+      "step": 0,
+      "caption": "A cell is life's smallest working unit. You're made of about 30 trillion of them.",
+      "kai": "Each cell is a tiny walled city!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "DNA → RNA → protein",
+        "vars": "nucleus=stores the instructions;ribosomes=build proteins;mitochondria=make energy (ATP)"
+      },
+      "caption": "The nucleus keeps the plans, ribosomes build, mitochondria power it all."
+    },
+    {
+      "visual": "cell",
+      "step": 1,
+      "caption": "Plant cells add a stiff wall, green chloroplasts and a big water-filled vacuole."
+    },
+    {
+      "visual": "cell",
+      "step": 2,
+      "caption": "Why so small? As a cell grows, its volume outgrows its surface, and the surface is where food gets in.",
+      "kai": "That's why elephants have more cells, not bigger ones."
+    }
+  ],
+  "bio-photosynthesis": [
+    {
+      "visual": "photosynthesis",
+      "caption": "Leaves take in CO₂ from air and water from the roots, then use sunlight to build sugar.",
+      "kai": "Plants literally make food out of air and light!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+        "vars": "light=the energy source;chlorophyll=the light catcher"
+      },
+      "caption": "The oxygen comes from splitting water, not from CO₂."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
+        "vars": "respiration=happens in every living cell;mitochondria=where it happens"
+      },
+      "caption": "Respiration runs it backwards to release the energy. Plants do both."
+    },
+    {
+      "visual": "photosynthesis",
+      "caption": "Most of a tree's mass came from the air as carbon dioxide, not from the soil.",
+      "kai": "A 300-year-old experiment proved the soil barely changed!"
+    }
+  ],
+  "anat-heart": [
+    {
+      "visual": "heart",
+      "caption": "Your heart is two pumps side by side. Oxygen-poor blood (drawn blue) goes right → lungs; oxygen-rich blood (red) goes left → body.",
+      "kai": "About 100 000 beats a day, without a break!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Tricuspid · Pulmonary · Mitral · Aortic",
+        "vars": "memory=“Try Pulling My Aorta”;lub-dub=the sound of valves snapping shut"
+      },
+      "caption": "Four one-way valves keep blood flowing in the right direction."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "output = stroke volume × rate",
+        "vars": "70 mL × 70 beats=about 4.9 L per minute;adult blood=about 5 L total"
+      },
+      "caption": "At rest your heart pumps your entire blood supply roughly every minute."
+    },
+    {
+      "visual": "heart",
+      "caption": "Arteries carry blood AWAY from the heart, even the pulmonary artery, which carries O₂-poor blood.",
+      "kai": "And blood is never blue. Veins just look that way through skin."
+    }
+  ],
+  "anat-lungs": [
+    {
+      "visual": "lungs",
+      "step": 0,
+      "caption": "The diaphragm pulls down, the chest grows, pressure inside drops, and air rushes in.",
+      "kai": "Your lungs don't suck air. The atmosphere pushes it in!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "P₁V₁ = P₂V₂",
+        "vars": "bigger volume=lower pressure;Boyle's law=works for any trapped gas"
+      },
+      "caption": "Breathing is pressure physics."
+    },
+    {
+      "visual": "lungs",
+      "step": 1,
+      "caption": "In millions of tiny air sacs, oxygen slips into the blood and CO₂ slips out."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "rate × tidal volume",
+        "vars": "15 × 0.5 L=7.5 L of air per minute;exhaled air=still ~16% oxygen"
+      },
+      "caption": "That leftover oxygen is why rescue breaths can help someone.",
+      "kai": "Your urge to breathe is driven by CO₂, not by low oxygen."
+    }
+  ],
+  "anat-skeleton": [
+    {
+      "visual": "lever",
+      "step": 0,
+      "caption": "Your forearm is a lever. The elbow is the pivot; the biceps pulls just 5 cm from it.",
+      "kai": "Your body is a machine. Literally!"
+    },
+    {
+      "visual": "lever",
+      "step": 1,
+      "caption": "To hold 50 N in your hand, the biceps pulls with 350 N. You trade force for speed and reach."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "bone = mineral + collagen",
+        "vars": "mineral=hard, like concrete;collagen=tough, like steel bars"
+      },
+      "caption": "Bone is a living composite, a bit like reinforced concrete."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "206 bones in adults",
+        "vars": "babies=about 270–300, which fuse;joints=hinge, ball-and-socket, pivot…"
+      },
+      "caption": "Bones constantly rebuild themselves and grow stronger with exercise.",
+      "kai": "Astronauts lose bone in space. Gravity is your gym!"
+    }
+  ],
+  "anat-eye": [
+    {
+      "visual": "eye",
+      "step": 0,
+      "caption": "The cornea and lens bend light so it focuses sharply on the retina at the back.",
+      "kai": "Your eye is a camera made of jelly!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "rods · cones",
+        "vars": "rods (~120 million)=dim light, no colour;cones (~6 million)=colour and detail"
+      },
+      "caption": "The retina turns light into nerve signals. The image is upside down; the brain flips it."
+    },
+    {
+      "visual": "eye",
+      "step": 1,
+      "caption": "Short sight: the eyeball is a bit too long, so distant things focus before reaching the retina."
+    },
+    {
+      "visual": "eye",
+      "step": 2,
+      "caption": "A concave (minus) lens spreads the light slightly, moving the focus back onto the retina.",
+      "kai": "Never look straight at the Sun. Ever."
+    }
+  ],
+  "space-orbits": [
+    {
+      "visual": "orbit",
+      "step": 0,
+      "caption": "Throw something faster and it lands farther away. Each path is curved by gravity.",
+      "kai": "Newton imagined a cannon on a giant mountain…"
+    },
+    {
+      "visual": "orbit",
+      "step": 1,
+      "caption": "Fast enough, and the ground curves away as fast as you fall. You're in orbit: falling forever."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "v = √(GM ÷ r)",
+        "vars": "Space Station=~400 km up, ~7.7 km/s;one lap=about 92 minutes"
+      },
+      "caption": "Lower orbits must go faster. A satellite's own mass doesn't matter."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "F = GMm ÷ r²",
+        "vars": "2× farther=¼ of the pull;geostationary=35 786 km, one lap per day"
+      },
+      "caption": "Astronauts float because they're falling with the station, not because gravity is gone.",
+      "kai": "GPS even needs Einstein's relativity to stay accurate!"
+    }
+  ],
+  "space-stars": [
+    {
+      "visual": "fusion",
+      "step": 0,
+      "caption": "A star is a balance: gravity squeezes in, hot gas pushes out.",
+      "kai": "The Sun is a fusion reactor 109 Earths wide!"
+    },
+    {
+      "visual": "fusion",
+      "step": 1,
+      "caption": "In the core, four hydrogen nuclei fuse into one helium nucleus."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "E = m c²",
+        "vars": "0.7%=of the mass becomes energy;the Sun=turns ~4 million tonnes into energy each second"
+      },
+      "caption": "A tiny bit of missing mass becomes a huge amount of energy."
+    },
+    {
+      "visual": "fusion",
+      "step": 0,
+      "caption": "Stars also forged carbon, oxygen and iron. The atoms in your body were made in stars.",
+      "kai": "You are literally made of star stuff."
+    }
+  ],
+  "eng-electric-motor": [
+    {
+      "visual": "motor",
+      "caption": "A wire carrying current in a magnetic field gets pushed. Bend it into a loop and it spins.",
+      "kai": "Fans, pumps, trains: all run on this one effect!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "F = B × I × L",
+        "vars": "B=magnetic field (tesla);I=current (A);L=length of wire in the field"
+      },
+      "caption": "More current or a stronger magnet means more force."
+    },
+    {
+      "visual": "motor",
+      "caption": "The commutator flips the current every half-turn so the push always keeps it turning the same way."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "motor ⇄ generator",
+        "vars": "spin it=it makes electricity;EVs=recharge while braking"
+      },
+      "caption": "Run a motor backwards and it becomes a generator.",
+      "kai": "Faraday discovered that in 1831!"
+    }
+  ],
+  "tech-transistors": [
+    {
+      "visual": "transistor",
+      "step": 0,
+      "caption": "A transistor is a switch with no moving parts. With the gate off, no current flows: a 0.",
+      "kai": "Your phone has billions of these!"
+    },
+    {
+      "visual": "transistor",
+      "step": 1,
+      "caption": "Put a voltage on the gate: a channel forms, electrons flow, and the output becomes 1."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "quartz → silicon → wafer",
+        "vars": "purity=99.9999999%;doping=phosphorus (n) or boron (p)"
+      },
+      "caption": "Chips start as quartz, purified to one stray atom per billion, then precisely 'doped'."
+    },
+    {
+      "visual": "transistor",
+      "step": 2,
+      "caption": "Switching billions of times a second, on and off become the 1s and 0s of computing."
+    }
+  ],
+  "cs-binary": [
+    {
+      "visual": "binary",
+      "params": {
+        "num": 11
+      },
+      "caption": "Each switch has a value: 128, 64 … 2, 1. Turn on 8, 2 and 1 to make 11.",
+      "kai": "Computers count with light switches!"
+    },
+    {
+      "visual": "binary",
+      "params": {
+        "num": 25
+      },
+      "caption": "25 = 16 + 8 + 1 → 00011001."
+    },
+    {
+      "visual": "binary",
+      "params": {
+        "num": 255
+      },
+      "caption": "All eight on = 255. One byte holds 256 values (0 to 255)."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "1101 → 1, 3, 6, 13",
+        "vars": "double and add=fast binary → decimal;hex=one digit per 4 bits: FF = 255"
+      },
+      "caption": "Read left to right: double your total and add each digit.",
+      "kai": "Two states are easy to tell apart, even with electrical noise."
+    }
+  ],
+  "every-sky-blue": [
+    {
+      "visual": "sky",
+      "step": 0,
+      "caption": "Air molecules scatter blue light much more than red, so blue reaches your eyes from every direction.",
+      "kai": "The sky is blue on Earth, black on the Moon!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "scattering ∝ 1 ÷ λ⁴",
+        "vars": "blue 450 nm vs red 700 nm=about 6× more scattering;λ=wavelength"
+      },
+      "caption": "Halve the wavelength and scattering goes up 16 times."
+    },
+    {
+      "visual": "sky",
+      "step": 1,
+      "caption": "At sunset, light crosses far more air. The blue gets scattered away and the reds remain."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Why not violet?",
+        "vars": "1=sunlight has less violet;2=some is absorbed high up;3=our eyes are less sensitive to it"
+      },
+      "caption": "Three reasons together make the sky look blue rather than violet."
+    }
+  ],
+  "every-ice-floats": [
+    {
+      "visual": "ice",
+      "step": 0,
+      "caption": "In liquid water, molecules tumble around, packed closely together.",
+      "kai": "Water breaks the rules. Good thing too!"
+    },
+    {
+      "visual": "ice",
+      "step": 1,
+      "caption": "When water freezes, hydrogen bonds lock it into an open lattice with more space inside."
+    },
+    {
+      "visual": "ice",
+      "step": 2,
+      "caption": "So ice is less dense than water, and floats with about 90% below the surface."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "densest at 4 °C",
+        "vars": "lakes=freeze from the top down;pipes=burst as water expands ~9%"
+      },
+      "caption": "Lakes freeze on top, insulating the water beneath so fish survive winter."
+    }
+  ],
+  "every-soap": [
+    {
+      "visual": "soap",
+      "step": 0,
+      "caption": "A soap molecule has a water-loving head and an oil-loving tail.",
+      "kai": "Two-faced? In chemistry, that's a superpower!"
+    },
+    {
+      "visual": "soap",
+      "step": 1,
+      "caption": "The tails dig into grease while the heads stay in the water."
+    },
+    {
+      "visual": "soap",
+      "step": 2,
+      "caption": "The grease ends up trapped inside a ball called a micelle, and rinses away."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "scrub ≥ 20 seconds",
+        "vars": "lifts germs=off your skin;breaks=the fatty coat of some viruses"
+      },
+      "caption": "That's why handwashing with soap is one of the best health inventions ever.",
+      "kai": "Making soap uses lye, which burns. Leave that to trained people."
+    }
+  ],
+  "mfg-cement-concrete": [
+    {
+      "visual": "cement",
+      "step": 0,
+      "caption": "It starts with limestone and clay, crushed into a fine powder.",
+      "kai": "From rock to skyscraper. Let's follow the journey!"
+    },
+    {
+      "visual": "cement",
+      "step": 1,
+      "caption": "A rotating kiln heats it to about 1450 °C. Limestone releases CO₂ and forms clinker."
+    },
+    {
+      "visual": "cement",
+      "step": 2,
+      "caption": "Ground with a little gypsum, it becomes cement. Mix it with water, sand and gravel: concrete."
+    },
+    {
+      "visual": "cement",
+      "step": 3,
+      "caption": "Concrete hardens by a chemical reaction with water, not by drying. Keep it moist while it cures."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "strong squeezed, weak stretched",
+        "vars": "steel bars=take the stretching → RCC;climate=cement causes ~7–8% of CO₂"
+      },
+      "caption": "Steel reinforcement handles tension, which concrete alone can't.",
+      "kai": "Wet cement burns skin. Gloves on!"
+    }
+  ],
+  "mfg-iron-steel": [
+    {
+      "visual": "furnace",
+      "step": 0,
+      "caption": "Ore, coke and limestone go in the top; hot air blasts in at the bottom.",
+      "kai": "A blast furnace runs day and night for years!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+        "vars": "CO=steals oxygen from the ore;limestone=removes sand as slag"
+      },
+      "caption": "Carbon monoxide pulls oxygen away from iron ore, leaving molten iron."
+    },
+    {
+      "visual": "furnace",
+      "step": 1,
+      "caption": "That iron has ~4% carbon and is brittle. Blowing in oxygen burns carbon off: steel."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O",
+        "vars": "green steel=hydrogen instead of carbon;recycling=steel can be remelted repeatedly"
+      },
+      "caption": "New plants are testing hydrogen, which leaves water instead of CO₂."
+    }
+  ],
+  "sci-scientific-method": [
+    {
+      "visual": "methodCycle",
+      "caption": "Observe, question, guess, test, analyse, conclude, then do it again.",
+      "kai": "Let's test it! (My favourite three words.)"
+    },
+    {
+      "visual": "methodCycle",
+      "params": {
+        "focus": 3
+      },
+      "caption": "A fair test changes ONE thing, measures the effect, and keeps everything else the same."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "C = d × 360° ÷ θ",
+        "vars": "θ of 7.2°=1/50 of a circle;800 km × 50=40 000 km"
+      },
+      "caption": "Around 240 BCE, Eratosthenes measured Earth using shadows and geometry."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "correlation ≠ causation",
+        "vars": "ice cream & drownings=both rise in hot weather;hidden cause=a confounding variable"
+      },
+      "caption": "Two things happening together doesn't mean one causes the other.",
+      "kai": "If an idea can't be tested, it isn't science yet."
+    }
+  ],
+  "mind-memory-spacing": [
+    {
+      "visual": "forgetting",
+      "step": 0,
+      "caption": "Without review, memory fades fast at first, then slowly.",
+      "kai": "Your brain deletes what it thinks you don't need!"
+    },
+    {
+      "visual": "forgetting",
+      "step": 1,
+      "caption": "Review just as you start to forget, and each memory lasts longer than the last."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "test yourself > reread",
+        "vars": "retrieval=pulling it from memory strengthens it;spacing=spread sessions over days"
+      },
+      "caption": "The two best study methods: recall from memory and space it out."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "1 day → 6 days → ×2.5",
+        "vars": "correct=wait longer next time;wrong=back in 10 minutes"
+      },
+      "caption": "Spark's revision tab does this for you automatically.",
+      "kai": "Sleep locks in what you learned. All-nighters backfire."
+    }
+  ],
+  "surv-water-safe": [
+    {
+      "visual": "water",
+      "step": 0,
+      "caption": "Let muddy water stand. Heavy particles sink, and you pour off the clearer water.",
+      "kai": "Clean water saved more lives than almost any invention."
+    },
+    {
+      "visual": "water",
+      "step": 1,
+      "caption": "Filters of cloth, sand and gravel catch particles, but many germs slip through."
+    },
+    {
+      "visual": "water",
+      "step": 2,
+      "caption": "Boiling kills germs: a rolling boil for at least 1 minute (3 above about 2000 m)."
+    },
+    {
+      "visual": "water",
+      "step": 3,
+      "caption": "No fuel? Clear PET bottles in full sun for 6 hours use UV light to disinfect."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "clear ≠ safe",
+        "vars": "boiling=does NOT remove arsenic or salt;distillation=does"
+      },
+      "caption": "Germs and chemicals are invisible. Only some methods remove chemicals.",
+      "kai": "In an emergency, follow your local health authority."
+    }
+  ],
+  "psych-neurons": [
+    {
+      "visual": "neuron",
+      "step": 0,
+      "caption": "A neuron collects signals with its branches and fires an electrical pulse down its axon.",
+      "kai": "You have about 86 billion of these. Busy!"
+    },
+    {
+      "visual": "neuron",
+      "step": 1,
+      "caption": "At the end, chemicals called neurotransmitters cross a tiny gap to the next neuron."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "all-or-nothing",
+        "vars": "stronger stimulus=more pulses per second, not bigger ones;myelin=insulation that speeds signals"
+      },
+      "caption": "A neuron either fires fully or not at all. Intensity is coded by how often it fires."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "fire together, wire together",
+        "vars": "practice=strengthens connections;learning=physically changes your brain"
+      },
+      "caption": "Every time you practise, the connections you use get stronger.",
+      "kai": "That's why repetition works. You're rewiring yourself!"
+    }
+  ],
+  "psych-biases": [
+    {
+      "visual": "bias",
+      "step": 0,
+      "caption": "We notice evidence that agrees with us and filter out what doesn't. That's confirmation bias.",
+      "kai": "Even scientists fall for this. That's why we test!"
+    },
+    {
+      "visual": "bias",
+      "step": 1,
+      "caption": "In a classic 1974 study, a random spinning wheel changed people's guesses. That's anchoring."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "fast thinking vs slow thinking",
+        "vars": "fast=automatic, quick, error-prone;slow=effortful, careful, logical"
+      },
+      "caption": "Biases are shortcuts of fast thinking. Slowing down helps catch them."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "how to fight bias",
+        "vars": "1=ask what would prove me wrong;2=look for the base rate;3=consider the opposite"
+      },
+      "caption": "You can't switch biases off, but habits can reduce their grip.",
+      "kai": "Try to prove yourself wrong. If you can't, you might be right!"
+    }
+  ],
+  "arith-ratio": [
+    {
+      "visual": "ratioBars",
+      "params": {
+        "a": 3,
+        "b": 5,
+        "total": 1200
+      },
+      "caption": "Share ₹1 200 in the ratio 3 : 5. Count the parts (8), find one part (₹150), then multiply.",
+      "kai": "Ratios are just parts of a whole. Count the parts first!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "a : b = c : d  ⇒  ad = bc",
+        "vars": "x : 15 and 4 : 12=12x = 60, so x = 5"
+      },
+      "caption": "A proportion says two ratios are equal. Cross-multiply to find the missing value."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "workers × days = constant",
+        "vars": "6 workers × 10 days=60 worker-days;15 workers=60 ÷ 15 = 4 days"
+      },
+      "caption": "Inverse proportion: double one, halve the other. Their product stays fixed."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "A:B = 2:3,  B:C = 4:5",
+        "vars": "make B equal=8 : 12 and 12 : 15;so=A : B : C = 8 : 12 : 15"
+      },
+      "caption": "To combine ratios, scale them so the shared term matches.",
+      "kai": "Concrete mixes like 1 : 2 : 4 are ratios too!"
+    }
+  ],
+  "arith-profit-loss": [
+    {
+      "visual": "profit",
+      "step": 0,
+      "params": {
+        "cp": 800,
+        "p": 25
+      },
+      "caption": "Bought for ₹800, sold for ₹1 000: profit ₹200. As a percentage of the COST, that is 25%.",
+      "kai": "Profit is measured against what YOU paid."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "profit % = (SP − CP) ÷ CP × 100",
+        "vars": "CP=cost price;SP=selling price"
+      },
+      "caption": "Profit and loss percentages always use the cost price as the base."
+    },
+    {
+      "visual": "profit",
+      "step": 1,
+      "params": {
+        "mp": 1500,
+        "d": 20,
+        "cp": 1000
+      },
+      "caption": "Mark it at ₹1 500, give 20% off (₹1 200), and still make 20% profit on a ₹1 000 cost."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "20% off, then 10% off = 28% off",
+        "vars": "rule=a + b − ab/100;50% + 20%=60%, not 70%"
+      },
+      "caption": "Successive discounts don't simply add up.",
+      "kai": "Shops know this trick. Now you do too!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "same price, +x% and −x%",
+        "vars": "result=always a loss of x²/100 %;10% each way=1% overall loss"
+      },
+      "caption": "Selling two items for the same price at x% profit and x% loss always loses money overall."
+    }
+  ],
+  "arith-time-work": [
+    {
+      "visual": "workTank",
+      "step": 0,
+      "params": {
+        "a": 10,
+        "b": 15
+      },
+      "caption": "A fills 1/10 of the tank a day, B fills 1/15. Together: 1/6 a day, so 6 days.",
+      "kai": "Rates add up. Times don't!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "together = ab ÷ (a + b)",
+        "vars": "10 and 15 days=150 ÷ 25 = 6 days;12 and 24 days=288 ÷ 36 = 8 days"
+      },
+      "caption": "The two-worker shortcut, straight from adding rates."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "LCM method: work = 30 units",
+        "vars": "A (10 days)=3 units per day;B (15 days)=2 units per day;together=30 ÷ 5 = 6 days"
+      },
+      "caption": "Pick the total work as the LCM of the times and the fractions disappear."
+    },
+    {
+      "visual": "workTank",
+      "step": 1,
+      "params": {
+        "a": 4,
+        "b": 12
+      },
+      "caption": "A leak works against the pipe: 1/4 − 1/12 = 1/6 per hour, so the tank fills in 6 hours.",
+      "kai": "If the leak is faster than the tap, the tank never fills!"
+    }
+  ],
+  "arith-averages-mixtures": [
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "average = sum ÷ count",
+        "vars": "4, 8, 12, 16, 20=60 ÷ 5 = 12;remove a value?=work with totals, not averages"
+      },
+      "caption": "An average levels everything out. Pour the glasses together, then share equally.",
+      "kai": "Averages are totals in disguise!"
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "(20×50 + 30×60) ÷ 50 = 56",
+        "vars": "why not 55?=the bigger group counts more;weighted average=weight each group by its size"
+      },
+      "caption": "Combining groups of different sizes needs a weighted average."
+    },
+    {
+      "visual": "mixture",
+      "step": 0,
+      "params": {
+        "c1": 40,
+        "c2": 70,
+        "m": 50
+      },
+      "caption": "Mix ₹40 rice with ₹70 rice to get ₹50 rice. You'll need more of the cheap one."
+    },
+    {
+      "visual": "mixture",
+      "step": 1,
+      "params": {
+        "c1": 40,
+        "c2": 70,
+        "m": 50
+      },
+      "caption": "The alligation cross: subtract diagonally. Cheap : dear = 20 : 10 = 2 : 1.",
+      "kai": "A balance of money in and money out, drawn as an X."
+    }
+  ],
+  "geo-circles": [
+    {
+      "visual": "circleTheorem",
+      "step": 0,
+      "caption": "Move point P around the circle: the angle at P stays fixed, and the centre angle is always double it.",
+      "kai": "Same view of the bridge from anywhere on the shore!"
+    },
+    {
+      "visual": "circleTheorem",
+      "step": 1,
+      "caption": "Draw a triangle on a diameter and the angle at the circle is always 90°: Thales' theorem."
+    },
+    {
+      "visual": "circleTheorem",
+      "step": 2,
+      "caption": "A tangent touches the circle at one point, at right angles to the radius there."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "cyclic quadrilateral: A + C = 180°",
+        "vars": "one angle 75°=opposite angle 105°;chord=2 × √(r² − d²)"
+      },
+      "caption": "Two more favourites: opposite angles of a cyclic quadrilateral, and chord length from the centre."
+    }
+  ],
+  "geo-mensuration": [
+    {
+      "visual": "mensuration",
+      "step": 0,
+      "caption": "Area counts unit squares. A 6 × 4 rectangle holds 24 squares: 24 cm².",
+      "kai": "Paint covers area. Sand fills volume."
+    },
+    {
+      "visual": "mensuration",
+      "step": 1,
+      "caption": "Slice a circle and rearrange the slices: they form a near-rectangle πr wide and r tall, so the area is πr²."
+    },
+    {
+      "visual": "mensuration",
+      "step": 2,
+      "caption": "Any prism or cylinder: volume = base area × height. A cone holds exactly one third of that."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "lengths × k → area × k², volume × k³",
+        "vars": "double a cube's side=8 × the volume;model at 1 : 10=1/1000 of the volume"
+      },
+      "caption": "Scaling up grows volume much faster than surface. That's why big animals need thick legs.",
+      "kai": "Galileo spotted this in 1638!"
+    }
+  ],
+  "reason-coding-decoding": [
+    {
+      "visual": "codeWheel",
+      "params": {
+        "word": "STONE",
+        "k": 1
+      },
+      "caption": "Slide the alphabet one place: every letter becomes the next one. STONE → TUPOF.",
+      "kai": "Julius Caesar used codes like this one!"
+    },
+    {
+      "visual": "codeWheel",
+      "params": {
+        "word": "SPARK",
+        "k": -2
+      },
+      "caption": "Codes can shift backwards too, and they wrap around: one before A is Z."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "E J O T Y = 5 10 15 20 25",
+        "vars": "R=T − 2 = 18;M=O − 2 = 13"
+      },
+      "caption": "Memorise five anchors and you'll find any letter's position in a blink."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "opposite letters add to 27",
+        "vars": "A ↔ Z=1 + 26;G ↔ T=7 + 20"
+      },
+      "caption": "Mirror codes swap each letter with its partner from the other end.",
+      "kai": "Count letters, then subtract. Code cracked!"
+    }
+  ],
+  "reason-blood-relations": [
+    {
+      "visual": "familyTree",
+      "step": 0,
+      "caption": "Your father's father: go up one level, then up again. Grandfather.",
+      "kai": "Draw the tree. Never juggle it in your head!"
+    },
+    {
+      "visual": "familyTree",
+      "step": 1,
+      "caption": "Your father's brother: up one level, then across. Uncle."
+    },
+    {
+      "visual": "familyTree",
+      "step": 2,
+      "caption": "Your uncle's son: up, across, then back down. Same level as you: cousin."
+    },
+    {
+      "visual": "formula",
+      "params": {
+        "expr": "start from the LAST name",
+        "vars": "father's sister's son=me → father → aunt → cousin;careful=“sister of Y” says nothing about Y's gender"
+      },
+      "caption": "Read “A's B's C” from the inside out, one step at a time."
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "packId": "core-physics",
+  "version": 1,
+  "title": "Core Physics",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "phys-newtons-laws",
+      "subjectId": "physics",
+      "title": "Newton's Three Laws of Motion",
+      "summary": "Why things keep moving, how force changes motion, and why every push comes with an equal push back.",
+      "level": "foundation",
+      "minutes": 13,
+      "tags": ["newton", "force", "motion", "inertia", "acceleration", "momentum", "physics"],
+      "aliases": ["newtons laws", "laws of motion", "f=ma", "inertia"],
+      "whatIsIt": "Newton's laws, published in 1687, describe how forces affect motion. First law: an object stays at rest or keeps moving in a straight line at constant speed unless a net force acts on it. Second law: net force equals mass times acceleration (F = ma). Third law: when one object pushes on another, the second pushes back on the first with a force equal in size and opposite in direction.\n\nThey explain everything from a rolling ball to a rocket launch, and they remain accurate for everyday speeds and sizes.",
+      "imagine": "Push an empty shopping trolley and a full one with the same effort. The empty one speeds up quickly; the full one barely gets going. That is the second law: the same force gives less acceleration to more mass. Now stand on a skateboard and push a wall: you roll backwards. The wall pushed you, which is the third law.",
+      "howItWorks": [
+        "Inertia (first law): matter resists changes in its motion. Without friction or air resistance, a sliding puck would never stop.",
+        "Net force: add all forces on an object, with direction. Balanced forces mean no acceleration, even if the object is moving.",
+        "Acceleration (second law): a = F_net ÷ m. Double the force, double the acceleration; double the mass, half the acceleration.",
+        "Weight is a force: W = m × g, where g ≈ 9.8 m/s² near Earth's surface.",
+        "Action–reaction pairs (third law) act on different objects, so they never cancel each other out."
+      ],
+      "whyItWorks": "Newton's laws are generalisations from careful observation, refined by Galileo's experiments with rolling balls and Newton's analysis of planetary orbits. They work because momentum (mass × velocity) is conserved in isolated systems. Force is the rate at which momentum changes: F = Δp/Δt, which reduces to F = ma when mass is constant.\n\nThe third law is a statement of momentum conservation: if A gives B some momentum, A must lose the same amount, which means equal and opposite forces during the interaction.",
+      "formulas": [
+        {
+          "id": "second-law",
+          "name": "Newton's second law",
+          "expression": "F_net = m × a",
+          "variables": [
+            { "symbol": "F_net", "meaning": "net (total) force", "unit": "N (newton)" },
+            { "symbol": "m", "meaning": "mass", "unit": "kg" },
+            { "symbol": "a", "meaning": "acceleration", "unit": "m/s²" }
+          ],
+          "notes": "1 N is the force that accelerates 1 kg at 1 m/s².",
+          "example": "A 1200 kg car accelerating at 2.5 m/s² needs a net force of 3000 N."
+        },
+        {
+          "id": "weight",
+          "name": "Weight",
+          "expression": "W = m × g",
+          "variables": [
+            { "symbol": "W", "meaning": "weight (gravitational force)", "unit": "N" },
+            { "symbol": "m", "meaning": "mass", "unit": "kg" },
+            { "symbol": "g", "meaning": "gravitational field strength, ≈ 9.8 on Earth, ≈ 1.6 on the Moon", "unit": "N/kg = m/s²" }
+          ]
+        },
+        {
+          "id": "momentum",
+          "name": "Momentum",
+          "expression": "p = m × v",
+          "variables": [
+            { "symbol": "p", "meaning": "momentum", "unit": "kg·m/s" },
+            { "symbol": "v", "meaning": "velocity", "unit": "m/s" }
+          ]
+        }
+      ],
+      "examples": [
+        { "title": "Seat belts", "body": "In a crash the car stops suddenly, but your body continues forward by inertia. The seat belt supplies the force to decelerate you over a longer distance than the dashboard would, reducing the force." },
+        { "title": "Rockets", "body": "A rocket pushes exhaust gas backwards at high speed; the gas pushes the rocket forwards. It needs no air to push against, which is why rockets work in space." },
+        { "title": "Walking", "body": "Your foot pushes backwards on the ground; friction from the ground pushes you forwards. On ice, with little friction, that forward push is missing." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "A moving object needs a force to keep it moving.", "fact": "It needs a force only to overcome friction or air resistance. With no net force, motion continues unchanged. This was Aristotle's view, overturned by Galileo and Newton." },
+        { "myth": "Heavier objects fall faster.", "fact": "Without air resistance, all objects fall with the same acceleration g. A heavier object has more weight but also more mass, and the two cancel in a = W/m. Apollo 15 astronaut David Scott showed a hammer and a feather landing together on the Moon." },
+        { "myth": "If action and reaction are equal and opposite, nothing could ever move.", "fact": "The pair acts on different objects. A horse pulls a cart and the cart pulls back on the horse, but the horse moves because the ground pushes it forward harder than the cart pulls it back." },
+        { "myth": "Mass and weight are the same thing.", "fact": "Mass is the amount of matter (kg) and is the same everywhere. Weight is the force of gravity on it (N) and changes from planet to planet." }
+      ],
+      "questions": [
+        { "id": "phys-newtons-laws:q1", "type": "numeric", "prompt": "What net force, in newtons, accelerates a 1200 kg car at 2.5 m/s²?", "answer": 3000, "unit": "N", "explanation": "F = ma = 1200 × 2.5 = 3000 N.", "difficulty": 1 },
+        { "id": "phys-newtons-laws:q2", "type": "numeric", "prompt": "What is the weight of a 60 kg person on Earth, using g = 9.8 m/s²? (in N)", "answer": 588, "unit": "N", "explanation": "W = mg = 60 × 9.8 = 588 N. Their mass is still 60 kg.", "difficulty": 1 },
+        { "id": "phys-newtons-laws:q3", "type": "truefalse", "prompt": "A rocket engine can produce thrust in the vacuum of space.", "answer": true, "explanation": "Thrust comes from pushing exhaust backwards (third law). No air is needed.", "difficulty": 1 },
+        { "id": "phys-newtons-laws:q4", "type": "mcq", "prompt": "A book rests on a table. Which force forms a Newton's-third-law pair with the book's weight (Earth pulling the book down)?", "options": ["The table pushing the book up", "The book pulling Earth up", "The book pushing the table down", "Air pressure on the book"], "answer": 1, "explanation": "Third-law pairs involve the same two objects and the same type of force. Earth pulls the book down by gravity; the book pulls Earth up by gravity. The table's push is a different interaction.", "difficulty": 3 },
+        { "id": "phys-newtons-laws:q5", "type": "mcq", "prompt": "A car moves at a steady 60 km/h on a straight road. The net force on it is:", "options": ["Forward, equal to the engine force", "Zero", "Backward, equal to friction", "Equal to its weight"], "answer": 1, "explanation": "Constant velocity means zero acceleration, so the net force is zero. The engine's driving force balances friction and air resistance.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "arith-speed-distance", "type": "prerequisite" },
+        { "id": "space-orbits", "type": "leads-to", "note": "Orbits are Newton's laws plus gravity." },
+        { "id": "phys-pressure", "type": "related" },
+        { "id": "eng-electric-motor", "type": "leads-to", "note": "Motors create force from electricity." }
+      ],
+      "advanced": "Newton's laws hold in inertial reference frames, frames that are not accelerating. In a turning car you feel pushed outward; that apparent “centrifugal force” arises because the car is an accelerating frame. Seen from the roadside, your body simply tries to continue straight while the car turns.\n\nAt speeds approaching the speed of light, Newton's laws give way to Einstein's special relativity, where momentum is γmv with γ = 1/√(1 − v²/c²). At atomic scales, quantum mechanics takes over. Newtonian mechanics remains the exact limit of both for everyday conditions, which is why engineers still design bridges, cars and aircraft with it.",
+      "revision": [
+        "1st: no net force → no change in velocity (inertia).",
+        "2nd: F_net = ma; 1 N = 1 kg·m/s².",
+        "3rd: forces come in equal, opposite pairs on DIFFERENT objects.",
+        "Weight W = mg; mass is in kg, weight in N.",
+        "Constant velocity means zero net force.",
+        "All objects fall at the same rate without air resistance."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 4: Dynamics: Force and Newton's Laws of Motion", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "phys-buoyancy",
+      "subjectId": "physics",
+      "title": "Buoyancy: Why Steel Ships Float",
+      "summary": "Archimedes' principle explains floating, sinking, ships, submarines and icebergs with one idea: displaced fluid pushes back.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["buoyancy", "archimedes", "density", "ships", "submarines", "floating", "fluids", "physics"],
+      "aliases": ["archimedes principle", "why ships float", "upthrust", "flotation"],
+      "whatIsIt": "Any object in a fluid (liquid or gas) feels an upward force called buoyancy, or upthrust. Archimedes' principle states that this force equals the weight of the fluid the object displaces (pushes out of the way).\n\nIf the buoyant force can match the object's weight before it is fully submerged, the object floats. If not, it sinks.",
+      "imagine": "Step into a full bathtub: water spills over the edge. That spilled water is what your submerged body displaced. The water around you pushes up with a force equal to the weight of the spilled water, which is why you feel lighter in the bath.",
+      "howItWorks": [
+        "Water pressure increases with depth, so the water pushes harder on the bottom of a submerged object than on its top.",
+        "That pressure difference adds up to an upward force: buoyancy.",
+        "Buoyant force = density of fluid × volume displaced × g.",
+        "An object floats when it sinks just far enough to displace its own weight of fluid.",
+        "A steel ship floats because its hull encloses a huge volume of air. Its average density (steel plus air inside) is less than water's, so it displaces its own weight before the deck goes under."
+      ],
+      "whyItWorks": "Imagine a block of water inside the sea, the same shape as your object. It neither rises nor sinks, so the surrounding water must push up on it with a force equal to its weight. Now replace that water with your object. The surrounding water cannot tell the difference: it pushes up with exactly the same force. That is Archimedes' principle, and it follows directly from how pressure increases with depth (P = ρgh).\n\nFloating depends on average density, not on what material the object is made of. Solid steel (about 7 850 kg/m³) sinks in water (1 000 kg/m³), but a steel bowl full of air can have an average density far below water's.",
+      "formulas": [
+        {
+          "id": "archimedes",
+          "name": "Archimedes' principle",
+          "expression": "F_b = ρ_fluid × V_displaced × g",
+          "variables": [
+            { "symbol": "F_b", "meaning": "buoyant force", "unit": "N" },
+            { "symbol": "ρ_fluid", "meaning": "density of the fluid (fresh water ≈ 1000, seawater ≈ 1025)", "unit": "kg/m³" },
+            { "symbol": "V_displaced", "meaning": "volume of fluid pushed aside", "unit": "m³" },
+            { "symbol": "g", "meaning": "≈ 9.8", "unit": "m/s²" }
+          ],
+          "example": "A 0.002 m³ stone fully under water: F_b = 1000 × 0.002 × 9.8 = 19.6 N."
+        },
+        {
+          "id": "fraction-submerged",
+          "name": "Fraction submerged when floating",
+          "expression": "fraction under = ρ_object ÷ ρ_fluid",
+          "variables": [
+            { "symbol": "ρ_object", "meaning": "average density of the floating object", "unit": "kg/m³" },
+            { "symbol": "ρ_fluid", "meaning": "density of the fluid", "unit": "kg/m³" }
+          ],
+          "notes": "Valid only for floating objects (ρ_object < ρ_fluid).",
+          "example": "Wood of density 600 kg/m³ floats 60% submerged in fresh water."
+        }
+      ],
+      "examples": [
+        { "title": "Load lines on ships", "body": "Cargo ships carry a Plimsoll mark showing safe loading depths for different waters. Ships float higher in dense, cold seawater and lower in warm fresh water, so the limits differ." },
+        { "title": "Submarines", "body": "Ballast tanks are flooded with seawater to increase average density and dive, and blown out with compressed air to surface. Fine depth control uses smaller trim tanks." },
+        { "title": "Hot-air balloons", "body": "Air is a fluid too. Heated air is less dense than the cooler air around it, so the balloon displaces a weight of cold air greater than its own weight and rises." },
+        { "title": "Icebergs", "body": "Ice (about 917 kg/m³) in seawater (about 1025 kg/m³) floats roughly 89% submerged, which is why most of an iceberg is hidden." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Heavy things sink and light things float.", "fact": "Density decides, not weight. A 100 000-tonne ship floats; a 1-gram pebble sinks." },
+        { "myth": "Buoyancy only exists in water.", "fact": "Every fluid, including air, produces buoyancy. Air's is small because air is about 800 times less dense than water." },
+        { "myth": "A sinking object loses its buoyancy.", "fact": "A sinking object still experiences buoyancy equal to the weight of water it displaces; it is simply less than its weight." }
+      ],
+      "questions": [
+        { "id": "phys-buoyancy:q1", "type": "numeric", "prompt": "A stone of volume 0.002 m³ is fully submerged in fresh water (1000 kg/m³). What is the buoyant force on it, in N? (g = 9.8 m/s²)", "answer": 19.6, "tolerance": 0.01, "unit": "N", "explanation": "F_b = 1000 × 0.002 × 9.8 = 19.6 N.", "difficulty": 1 },
+        { "id": "phys-buoyancy:q2", "type": "numeric", "prompt": "A block of wood with density 750 kg/m³ floats in fresh water. What percentage of its volume is below the surface?", "answer": 75, "unit": "%", "explanation": "Fraction submerged = 750 ÷ 1000 = 0.75 = 75%.", "difficulty": 2 },
+        { "id": "phys-buoyancy:q3", "type": "truefalse", "prompt": "A ship sailing from a river into the sea will float slightly higher in the water.", "answer": true, "explanation": "Seawater is denser, so the ship needs to displace a smaller volume to support the same weight.", "difficulty": 2 },
+        { "id": "phys-buoyancy:q4", "type": "mcq", "prompt": "Why does a steel ship float even though steel is denser than water?", "options": ["Steel becomes lighter in water", "The hull's shape makes the ship's average density less than water's", "Engines keep it up", "Salt in seawater holds it up"], "answer": 1, "explanation": "The hull encloses a large volume of air, so the ship displaces its own weight of water before it is fully submerged.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "phys-pressure", "type": "prerequisite", "note": "Buoyancy is caused by pressure increasing with depth." },
+        { "id": "every-ice-floats", "type": "leads-to" },
+        { "id": "phys-newtons-laws", "type": "related" }
+      ],
+      "advanced": "Floating is not the whole story for ships: they must also be stable. The buoyant force acts at the centre of buoyancy, the centre of the displaced water. When a ship rolls, this point shifts sideways. A line up through the new centre of buoyancy crosses the ship's centreline at the metacentre. If the metacentre is above the ship's centre of gravity, the tilted ship experiences a righting torque; if below, it capsizes. Naval architects call this distance the metacentric height.\n\nWide hulls have high metacentres and resist rolling, but too much stability makes a ship snap back violently in waves, uncomfortable for crew and hard on cargo.",
+      "revision": [
+        "Buoyancy = weight of fluid displaced (Archimedes).",
+        "F_b = ρ_fluid × V × g.",
+        "Floats if average density < fluid density.",
+        "Fraction submerged = ρ_object/ρ_fluid.",
+        "Ships float higher in seawater than in fresh water.",
+        "Submarines dive and surface by changing their average density."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 11.7: Archimedes' Principle", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "phys-ohms-law",
+      "subjectId": "physics",
+      "title": "Ohm's Law and Electrical Power",
+      "summary": "Voltage, current and resistance explained with water pipes, plus how to work out what your appliances draw and cost.",
+      "level": "foundation",
+      "minutes": 13,
+      "tags": ["ohm's law", "voltage", "current", "resistance", "power", "circuits", "electricity", "physics"],
+      "aliases": ["ohms law", "v=ir", "electric circuits", "watts"],
+      "safety": "Household mains electricity (230 V in India) can kill. Never open plugged-in appliances or experiment with mains wiring. Use only low-voltage batteries for experiments.",
+      "whatIsIt": "Electric current (I) is the flow of electric charge, measured in amperes (A). Voltage (V) is the energy given to each unit of charge, the “push”, measured in volts. Resistance (R) is how strongly a component opposes current, measured in ohms (Ω).\n\nOhm's law states that for many conductors at constant temperature, current is proportional to voltage: V = I × R.",
+      "imagine": "Think of water in pipes. Voltage is like the pressure from a water tank on the roof. Current is how much water flows per second. Resistance is how narrow the pipe is. Higher pressure pushes more water; a narrower pipe lets less through. The analogy is imperfect, but it captures the relationship.",
+      "howItWorks": [
+        "A battery or power supply creates a voltage between its terminals.",
+        "Connect a closed loop (circuit) and charge flows from one terminal through the components and back.",
+        "Each component's resistance limits the current: I = V ÷ R.",
+        "Electrical power, the rate of energy transfer, is P = V × I. Combining with Ohm's law gives P = I²R = V²/R.",
+        "Energy used = power × time. Electricity bills count kilowatt-hours: 1 kWh = 1000 W for one hour."
+      ],
+      "whyItWorks": "In a metal, some electrons are free to move. An applied voltage creates an electric field that pushes them along, but they constantly collide with vibrating atoms. These collisions limit their average drift speed, which is proportional to the field. Since current depends on drift speed and the field depends on voltage, current is proportional to voltage. The collisions transfer energy to the atoms, which is why wires and heating elements get hot.\n\nOhm's law is therefore not a fundamental law of nature but a description of how many materials behave under ordinary conditions.",
+      "formulas": [
+        {
+          "id": "ohms-law",
+          "name": "Ohm's law",
+          "expression": "V = I × R",
+          "variables": [
+            { "symbol": "V", "meaning": "voltage (potential difference)", "unit": "V" },
+            { "symbol": "I", "meaning": "current", "unit": "A" },
+            { "symbol": "R", "meaning": "resistance", "unit": "Ω" }
+          ],
+          "example": "12 V across 4 Ω: I = 12 ÷ 4 = 3 A."
+        },
+        {
+          "id": "power",
+          "name": "Electrical power",
+          "expression": "P = V × I = I²R = V²/R",
+          "variables": [
+            { "symbol": "P", "meaning": "power", "unit": "W (watt)" },
+            { "symbol": "V", "meaning": "voltage", "unit": "V" },
+            { "symbol": "I", "meaning": "current", "unit": "A" }
+          ],
+          "example": "A 2300 W kettle on 230 V draws I = 2300 ÷ 230 = 10 A."
+        },
+        {
+          "id": "resistors",
+          "name": "Combining resistors",
+          "expression": "Series: R = R₁ + R₂ + …   Parallel: 1/R = 1/R₁ + 1/R₂ + …",
+          "variables": [{ "symbol": "R₁, R₂", "meaning": "individual resistances", "unit": "Ω" }],
+          "notes": "Two equal resistors in parallel give half the resistance of one.",
+          "example": "6 Ω and 3 Ω in parallel: 1/R = 1/6 + 1/3 = 1/2 → R = 2 Ω."
+        }
+      ],
+      "examples": [
+        { "title": "Fuses and circuit breakers", "body": "A fault that lowers resistance makes current surge (I = V/R). A fuse wire melts, or a breaker trips, when current exceeds its rating, cutting the circuit before wires overheat." },
+        { "title": "Your electricity bill", "body": "A 1.5 kW air conditioner running 8 hours uses 12 kWh. At ₹7 per unit, that costs about ₹84 a day." },
+        { "title": "Why power lines use high voltage", "body": "For the same power, higher voltage means lower current, and line losses (I²R) fall with the square of current. Doubling the voltage cuts losses to a quarter." }
+      ],
+      "shortcuts": [
+        {
+          "id": "vir-triangle",
+          "name": "The V-I-R triangle",
+          "normal": "Rearrange V = IR algebraically each time.",
+          "shortcut": "Draw a triangle with V on top and I and R below. Cover the quantity you want: V = I × R, I = V/R, R = V/I. The same works for P on top of V and I.",
+          "why": "It is just a visual memory of the three arrangements of one equation.",
+          "validWhen": "Ohmic components at constant temperature, or any situation where you know two of the three values at the same moment.",
+          "notWhen": "Components whose resistance changes with current, such as LEDs and diodes. Their current is not proportional to voltage.",
+          "examples": ["V = 9, R = 450 → I = 0.02 A", "P = 60, V = 230 → I ≈ 0.26 A", "V = 5, I = 0.5 → R = 10 Ω"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Current gets used up as it goes round a circuit.", "fact": "Current is the same everywhere in a series loop. What is used is energy: each unit of charge gives up energy in the components and is re-energised by the battery." },
+        { "myth": "Electrons race through the wire at the speed of light.", "fact": "Electrons drift slowly, typically well under a millimetre per second. What travels fast is the electric field, so a lamp lights almost instantly." },
+        { "myth": "Ohm's law applies to everything electrical.", "fact": "A filament bulb's resistance rises as it heats up, and diodes conduct in one direction only. These are non-ohmic." },
+        { "myth": "High voltage alone is what makes electricity dangerous.", "fact": "Harm comes from current through the body, which depends on voltage and the body's resistance. Mains voltage can drive a lethal current through skin; a 9 V battery normally cannot." }
+      ],
+      "questions": [
+        { "id": "phys-ohms-law:q1", "type": "numeric", "prompt": "A 12 V battery is connected across a 4 Ω resistor. What current flows, in A?", "answer": 3, "unit": "A", "explanation": "I = V/R = 12/4 = 3 A.", "difficulty": 1 },
+        { "id": "phys-ohms-law:q2", "type": "numeric", "prompt": "Two 6 Ω resistors are connected in parallel. What is their combined resistance, in Ω?", "answer": 3, "unit": "Ω", "explanation": "1/R = 1/6 + 1/6 = 1/3, so R = 3 Ω.", "difficulty": 2 },
+        { "id": "phys-ohms-law:q3", "type": "numeric", "prompt": "A 2300 W heater runs on 230 V mains. What current does it draw, in A?", "answer": 10, "unit": "A", "explanation": "I = P/V = 2300/230 = 10 A.", "difficulty": 1 },
+        { "id": "phys-ohms-law:q4", "type": "numeric", "prompt": "A 1000 W iron is used for 3 hours. How many kilowatt-hours (units) of energy does it use?", "answer": 3, "unit": "kWh", "explanation": "1 kW × 3 h = 3 kWh.", "difficulty": 1 },
+        { "id": "phys-ohms-law:q5", "type": "truefalse", "prompt": "In a simple series circuit with two bulbs, the current through the second bulb is smaller than through the first.", "answer": false, "explanation": "Current is the same at every point in a series loop. Energy, not charge, is transferred in each bulb.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "eng-electric-motor", "type": "leads-to" },
+        { "id": "tech-transistors", "type": "leads-to", "note": "Transistors control current with a small voltage." },
+        { "id": "chem-atoms-elements", "type": "related", "note": "Free electrons in metals come from atomic structure." }
+      ],
+      "advanced": "Resistance depends on the material and shape: R = ρL/A, where ρ is resistivity, L the length and A the cross-sectional area. Copper's resistivity is about 1.7 × 10⁻⁸ Ω·m, which is why it is used for wiring; nichrome's is about 60 times higher, which is why it is used in heating elements.\n\nMains electricity is alternating current (50 Hz in India). Its voltage is quoted as the root-mean-square value: 230 V RMS means the peak is about 325 V. RMS values make P = VI work for AC as it does for DC with resistive loads.\n\nSome materials cooled below a critical temperature become superconductors with exactly zero resistance. MRI scanners use superconducting coils to carry very large currents with no heating.",
+      "revision": [
+        "V = IR (ohmic conductors).",
+        "P = VI = I²R = V²/R.",
+        "Energy (kWh) = power (kW) × time (h).",
+        "Series resistances add; parallel: 1/R = Σ 1/Rᵢ.",
+        "Current is the same everywhere in a series loop.",
+        "High-voltage transmission cuts I²R losses."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 20: Electric Current, Resistance, and Ohm's Law", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "phys-pressure",
+      "subjectId": "physics",
+      "title": "Pressure: From Sharp Knives to Pressure Cookers",
+      "summary": "Why force spread over area matters, how pressure rises with depth, how hydraulics multiply force, and why pressure cookers cook faster.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["pressure", "hydraulics", "pascal", "atmospheric pressure", "boiling point", "pressure cooker", "physics"],
+      "aliases": ["pascal's principle", "hydrostatic pressure", "why pressure cookers cook faster"],
+      "safety": "Pressure cookers are safe only when their safety valve, vent and gasket are clean and working. Never force open a cooker that is still under pressure.",
+      "whatIsIt": "Pressure is force divided by the area it acts on: P = F/A. Its unit is the pascal (Pa), one newton per square metre. The same force can produce a tiny or an enormous pressure depending on how concentrated it is.\n\nFluids (liquids and gases) also exert pressure, in all directions. The air above us presses on everything at about 101 000 Pa at sea level.",
+      "imagine": "Press your palm on a balloon and nothing happens. Press a pin into it with the same force and it bursts. The force is the same; the pin's tiny tip concentrates it into a huge pressure.",
+      "howItWorks": [
+        "Solids: pressure = force ÷ contact area. Sharp edges and points have small areas, so they create high pressure.",
+        "Liquids: pressure increases with depth because of the weight of liquid above: P = ρgh. Every 10 m of water adds about 1 atmosphere.",
+        "Pascal's principle: pressure applied to an enclosed liquid is transmitted equally throughout it. A small force on a small piston creates a large force on a large piston.",
+        "Gases: air pressure comes from countless molecules colliding with surfaces. It decreases with altitude because there is less air above.",
+        "Boiling: water boils when its vapour pressure equals the surrounding pressure. Raise the surrounding pressure and water must get hotter before it boils."
+      ],
+      "whyItWorks": "In a pressure cooker, steam is trapped, raising the pressure inside to roughly twice atmospheric pressure (about 1 bar above it). At that pressure water does not boil until about 120 °C instead of 100 °C. Cooking reactions such as softening starch and breaking down proteins speed up strongly with temperature, so food cooks in a fraction of the time.\n\nThe reverse happens at altitude: lower air pressure lets water boil below 100 °C. Near the summit of Mount Everest it boils at around 70 °C, too cool to cook rice or lentils properly without a pressure cooker.",
+      "formulas": [
+        {
+          "id": "pressure",
+          "name": "Pressure",
+          "expression": "P = F ÷ A",
+          "variables": [
+            { "symbol": "P", "meaning": "pressure", "unit": "Pa = N/m²" },
+            { "symbol": "F", "meaning": "force perpendicular to the surface", "unit": "N" },
+            { "symbol": "A", "meaning": "area", "unit": "m²" }
+          ],
+          "example": "A 600 N person on shoes with total area 0.03 m² exerts 20 000 Pa."
+        },
+        {
+          "id": "hydrostatic",
+          "name": "Pressure at depth in a liquid",
+          "expression": "P = ρ × g × h",
+          "variables": [
+            { "symbol": "ρ", "meaning": "liquid density", "unit": "kg/m³" },
+            { "symbol": "g", "meaning": "≈ 9.8", "unit": "m/s²" },
+            { "symbol": "h", "meaning": "depth below the surface", "unit": "m" }
+          ],
+          "notes": "This is the extra pressure due to the liquid; add atmospheric pressure for the total.",
+          "example": "At 5 m in fresh water: 1000 × 9.8 × 5 = 49 000 Pa extra."
+        },
+        {
+          "id": "hydraulic",
+          "name": "Hydraulic force multiplication",
+          "expression": "F₂ = F₁ × (A₂ ÷ A₁)",
+          "variables": [
+            { "symbol": "F₁, A₁", "meaning": "force and area at the small piston" },
+            { "symbol": "F₂, A₂", "meaning": "force and area at the large piston" }
+          ],
+          "notes": "The small piston must move farther: energy is conserved, so force is traded for distance.",
+          "example": "100 N on 0.01 m² lifts 100 × 50 = 5000 N on 0.5 m²."
+        }
+      ],
+      "examples": [
+        { "title": "Car brakes and jacks", "body": "Pressing the brake pedal pushes fluid through narrow pipes to wider pistons at each wheel, multiplying your foot's force to clamp the brake pads." },
+        { "title": "Dams", "body": "Dams are built much thicker at the bottom because water pressure grows with depth." },
+        { "title": "Snowshoes and tank tracks", "body": "Spreading weight over a large area lowers the pressure, so the wearer or vehicle does not sink into soft ground." },
+        { "title": "Ears on a flight", "body": "Cabin pressure falls as a plane climbs; air trapped in your middle ear pushes outward until swallowing equalises it." }
+      ],
+      "shortcuts": [
+        {
+          "id": "ten-metres",
+          "name": "10 metres of water ≈ 1 atmosphere",
+          "normal": "Compute ρgh for each depth.",
+          "shortcut": "Every 10 m of fresh water adds about 1 atmosphere (about 100 kPa).",
+          "why": "1000 × 9.8 × 10 = 98 000 Pa, close to 1 atm = 101 325 Pa.",
+          "validWhen": "Quick estimates for divers, tanks and wells.",
+          "notWhen": "Precise engineering work, or liquids other than water (mercury is 13.6 times denser).",
+          "examples": ["At 30 m depth a diver experiences about 4 atm total (1 from air + 3 from water)", "A 20 m water tower provides about 2 atm of extra pressure at ground level"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Pressure cookers work by trapping heat.", "fact": "They work by raising pressure, which raises the boiling point so the water and food get hotter than 100 °C." },
+        { "myth": "Water at the bottom of a wide tank is under more pressure than at the bottom of a narrow tube of the same depth.", "fact": "Pressure depends only on depth and density, not on the container's shape or the total amount of water." },
+        { "myth": "Suction pulls things.", "fact": "A suction cup holds because air pressure outside pushes it against the surface, where the pressure inside has been reduced." }
+      ],
+      "questions": [
+        { "id": "phys-pressure:q1", "type": "numeric", "prompt": "A 600 N person stands on shoes with a total contact area of 0.03 m². What pressure do they exert, in Pa?", "answer": 20000, "unit": "Pa", "explanation": "P = F/A = 600/0.03 = 20 000 Pa.", "difficulty": 1 },
+        { "id": "phys-pressure:q2", "type": "numeric", "prompt": "What is the extra pressure due to water at a depth of 5 m in fresh water (ρ = 1000 kg/m³, g = 9.8 m/s²), in Pa?", "answer": 49000, "unit": "Pa", "explanation": "P = ρgh = 1000 × 9.8 × 5 = 49 000 Pa.", "difficulty": 1 },
+        { "id": "phys-pressure:q3", "type": "numeric", "prompt": "In a hydraulic lift, a 100 N force acts on a piston of area 0.01 m². What force acts on a piston of area 0.5 m², in N?", "answer": 5000, "unit": "N", "explanation": "F₂ = 100 × (0.5/0.01) = 100 × 50 = 5000 N.", "difficulty": 2 },
+        { "id": "phys-pressure:q4", "type": "mcq", "prompt": "Why does food cook faster in a pressure cooker?", "options": ["Steam is hotter than water at the same temperature", "Higher pressure raises water's boiling point above 100 °C", "Pressure crushes the food", "Less heat escapes through the lid"], "answer": 1, "explanation": "At about 2 atmospheres, water boils around 120 °C, and cooking reactions run much faster at higher temperatures.", "difficulty": 1 },
+        { "id": "phys-pressure:q5", "type": "truefalse", "prompt": "Water boils at a lower temperature on a high mountain than at sea level.", "answer": true, "explanation": "Air pressure is lower at altitude, so water's vapour pressure reaches it at a lower temperature.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "phys-buoyancy", "type": "leads-to", "note": "Pressure difference with depth causes buoyancy." },
+        { "id": "phys-newtons-laws", "type": "prerequisite" },
+        { "id": "anat-heart", "type": "applies-in", "note": "Blood pressure is fluid pressure driven by the heart." }
+      ],
+      "advanced": "Bernoulli's principle extends pressure to moving fluids: along a streamline, P + ½ρv² + ρgh is constant. Where a fluid speeds up, its pressure drops. This explains how carburettors and atomisers draw fluid into a fast airstream and contributes to aerodynamic lift, though wing lift is best explained by the wing turning airflow downward, which requires a pressure difference.\n\nThe relationship between boiling point and pressure is described by the Clausius–Clapeyron equation. Over modest ranges, water's boiling point rises by roughly 3 °C for every 10 kPa of added pressure near 1 atmosphere.",
+      "revision": [
+        "P = F/A; small area → high pressure.",
+        "Liquid pressure: P = ρgh; independent of container shape.",
+        "10 m of water ≈ 1 atm extra.",
+        "Pascal: pressure transmits equally; hydraulics multiply force.",
+        "Higher pressure → higher boiling point (pressure cooker ~120 °C).",
+        "Lower pressure at altitude → lower boiling point."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 11: Fluid Statics", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

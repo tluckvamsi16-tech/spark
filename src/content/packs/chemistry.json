@@ -1,0 +1,329 @@
+{
+  "packId": "core-chemistry",
+  "version": 1,
+  "title": "Core Chemistry",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "chem-atoms-elements",
+      "subjectId": "chemistry",
+      "title": "Atoms, Elements and the Periodic Table",
+      "summary": "What atoms are made of, what makes one element different from another, and why the periodic table is arranged the way it is.",
+      "level": "foundation",
+      "minutes": 13,
+      "tags": ["atom", "element", "proton", "neutron", "electron", "periodic table", "isotope", "chemistry"],
+      "aliases": ["atomic structure", "periodic table", "atomic number"],
+      "whatIsIt": "Everything around you is made of atoms. An atom has a tiny, dense nucleus of protons (positive charge) and neutrons (no charge), surrounded by much lighter electrons (negative charge).\n\nAn element is a substance made of atoms with the same number of protons. That number, the atomic number, is the element's identity: every atom with 6 protons is carbon, every atom with 79 is gold. There are 118 known elements, arranged in the periodic table.",
+      "imagine": "If an atom were enlarged to the size of a cricket stadium, its nucleus would be about the size of a small marble at the centre spot, and almost all of the atom's mass would be in that marble. The electrons would occupy the rest of the stadium, which is mostly empty space.",
+      "howItWorks": [
+        "Protons and neutrons each have a mass of about 1 atomic mass unit; an electron is about 1/1836 of that.",
+        "Atomic number (Z) = number of protons. In a neutral atom it also equals the number of electrons.",
+        "Mass number (A) = protons + neutrons. Neutrons = A − Z.",
+        "Isotopes are atoms of the same element with different numbers of neutrons, such as carbon-12 and carbon-14.",
+        "Electrons occupy shells. In the simple shell model for the first 20 elements, shells hold 2, then 8, then 8 electrons.",
+        "The outermost (valence) electrons decide how an element reacts. Elements in the same column (group) have the same number of valence electrons, so they behave similarly."
+      ],
+      "whyItWorks": "Chemistry is mostly about electrons. The nucleus sets how many electrons a neutral atom has, and the arrangement of those electrons sets how the atom bonds.\n\nAtoms are most stable with a full outer shell, like the noble gases (helium, neon, argon), which barely react. Sodium (2, 8, 1) easily loses one electron; chlorine (2, 8, 7) easily gains one. When they meet, sodium gives an electron to chlorine, forming Na⁺ and Cl⁻ ions that attract each other: table salt.\n\nMendeleev arranged the known elements by atomic mass and chemical behaviour in 1869, leaving gaps for undiscovered elements and predicting their properties. When gallium and germanium were found matching his predictions, the table's logic was confirmed. Today it is ordered by atomic number.",
+      "formulas": [
+        {
+          "id": "neutrons",
+          "name": "Counting particles",
+          "expression": "neutrons = A − Z",
+          "variables": [
+            { "symbol": "A", "meaning": "mass number (protons + neutrons)" },
+            { "symbol": "Z", "meaning": "atomic number (protons)" }
+          ],
+          "example": "Uranium-238 (Z = 92) has 238 − 92 = 146 neutrons."
+        }
+      ],
+      "equations": ["2Na + Cl₂ → 2NaCl"],
+      "examples": [
+        { "title": "Carbon dating", "body": "Living things take in carbon, including a small fraction of radioactive carbon-14. After death, carbon-14 decays with a half-life of about 5 730 years, so the remaining amount reveals the age of once-living material up to roughly 50 000 years old." },
+        { "title": "Why sodium is stored in oil", "body": "Sodium's single outer electron is so easily lost that the metal reacts vigorously with water and with moisture in air. Laboratories store it under oil." },
+        { "title": "Neon signs", "body": "Neon's full outer shell makes it unreactive, so it can be sealed in glass tubes. An electric current excites its electrons, which emit red-orange light as they fall back." }
+      ],
+      "shortcuts": [
+        {
+          "id": "group-valence",
+          "name": "Reading valence from the table",
+          "normal": "Write out the full electron arrangement to find the outer electrons.",
+          "shortcut": "For main-group elements: groups 1 and 2 have 1 and 2 valence electrons; groups 13 to 18 have 3 to 8 (subtract 10). The period number gives the number of occupied shells.",
+          "why": "The table is built so that each column shares an outer-electron pattern and each row adds a new shell.",
+          "validWhen": "Main-group elements (groups 1, 2 and 13–18).",
+          "notWhen": "Transition metals (groups 3–12), whose inner d-electrons also take part in bonding.",
+          "examples": ["Magnesium: group 2, period 3 → 2, 8, 2", "Phosphorus: group 15 → 5 valence electrons", "Argon: group 18 → full outer shell"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Electrons orbit the nucleus like planets around the Sun.", "fact": "That Bohr picture is a useful simplification. Quantum mechanics describes electrons as clouds of probability called orbitals, without fixed paths." },
+        { "myth": "Atoms of an element are all identical.", "fact": "Isotopes of the same element have different numbers of neutrons, and hence different masses, though their chemistry is nearly identical." },
+        { "myth": "The atomic mass on the table is the mass number.", "fact": "The listed atomic mass is an average over naturally occurring isotopes, which is why chlorine shows about 35.45, not a whole number." }
+      ],
+      "questions": [
+        { "id": "chem-atoms-elements:q1", "type": "numeric", "prompt": "An oxygen atom has atomic number 8 and mass number 16. How many neutrons does it have?", "answer": 8, "explanation": "Neutrons = 16 − 8 = 8.", "difficulty": 1 },
+        { "id": "chem-atoms-elements:q2", "type": "mcq", "prompt": "What is the shell arrangement of magnesium (atomic number 12)?", "options": ["2, 8, 2", "2, 10", "2, 2, 8", "8, 4"], "answer": 0, "explanation": "Fill 2, then 8, then the remaining 2.", "difficulty": 1 },
+        { "id": "chem-atoms-elements:q3", "type": "mcq", "prompt": "Isotopes of an element differ in their number of:", "options": ["Protons", "Electrons", "Neutrons", "Shells"], "answer": 2, "explanation": "Same element means same protons; isotopes differ only in neutrons.", "difficulty": 1 },
+        { "id": "chem-atoms-elements:q4", "type": "mcq", "prompt": "An element has the arrangement 2, 8, 7. Which group is it in, and how does it tend to react?", "options": ["Group 7/17; gains one electron", "Group 2; loses two electrons", "Group 18; does not react", "Group 1; loses one electron"], "answer": 0, "explanation": "Seven valence electrons: a halogen (chlorine). It gains one electron to complete its shell.", "difficulty": 2 },
+        { "id": "chem-atoms-elements:q5", "type": "numeric", "prompt": "How many chemical elements are currently recognised and named on the periodic table?", "answer": 118, "explanation": "Elements 1 (hydrogen) to 118 (oganesson) have all been confirmed and named.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-balancing-equations", "type": "leads-to" },
+        { "id": "tech-transistors", "type": "applies-in", "note": "Doping silicon relies on valence electrons." },
+        { "id": "space-stars", "type": "related", "note": "Most elements were forged in stars." },
+        { "id": "phys-ohms-law", "type": "related" }
+      ],
+      "advanced": "The shell model gives way to quantum orbitals: s, p, d and f subshells holding 2, 6, 10 and 14 electrons. The order in which they fill (1s, 2s, 2p, 3s, 3p, 4s, 3d…) explains the shape of the periodic table: the two-column s-block on the left, the six-column p-block on the right, the ten-column d-block (transition metals) in between, and the f-block (lanthanides and actinides) usually printed below.\n\nAcross a period, atoms get smaller as increasing nuclear charge pulls electrons in more strongly; down a group they get larger as shells are added. These trends explain why reactivity increases down group 1 (caesium is far more violent with water than lithium) but decreases down group 17.",
+      "revision": [
+        "Nucleus: protons (+) and neutrons (0); electrons (−) outside.",
+        "Atomic number = protons = identity of the element.",
+        "Mass number = protons + neutrons.",
+        "Isotopes: same protons, different neutrons.",
+        "Shells (simple model): 2, 8, 8.",
+        "Same group → same valence electrons → similar chemistry."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 2 and 6: Atoms, Molecules, Ions and Electronic Structure", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "chem-balancing-equations",
+      "subjectId": "chemistry",
+      "title": "Balancing Chemical Equations",
+      "summary": "Atoms are never created or destroyed in a reaction. Balancing equations is how we keep the books.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["chemical equations", "balancing", "conservation of mass", "combustion", "stoichiometry", "chemistry"],
+      "aliases": ["balance equations", "balancing equations", "chemical reactions"],
+      "whatIsIt": "A chemical equation describes a reaction: reactants on the left, products on the right, an arrow between. A balanced equation has the same number of atoms of each element on both sides, because atoms are only rearranged in chemical reactions, never created or destroyed.\n\nBalancing is done with coefficients (the big numbers in front of formulas), never by changing the small subscript numbers inside a formula.",
+      "imagine": "Think of a reaction as taking apart some LEGO models and building new ones from exactly the same bricks. You can build two copies of a model if you have the bricks, but you cannot change what a model is made of, and at the end every brick must be accounted for.",
+      "howItWorks": [
+        "Write correct formulas for every reactant and product.",
+        "Count the atoms of each element on each side.",
+        "Balance elements that appear in only one substance on each side first; leave hydrogen and oxygen, which often appear in several, until last.",
+        "Adjust coefficients only. Changing H₂O to H₂O₂ would turn water into hydrogen peroxide.",
+        "If you end up with a half (such as 3½ O₂), multiply every coefficient by 2.",
+        "Check: every element, and the total charge if ions are present, must match."
+      ],
+      "whyItWorks": "In 1789 Antoine Lavoisier showed by careful weighing that mass is conserved in chemical reactions, even when gases are produced or absorbed. The reason is that chemical reactions only break and form bonds between atoms; nuclei are untouched, so the number of each kind of atom stays the same.\n\nA balanced equation also gives the ratio in which substances react. CH₄ + 2O₂ → CO₂ + 2H₂O says one molecule of methane needs two of oxygen, which is the basis for calculating quantities in industry and the lab.",
+      "formulas": [
+        {
+          "id": "hydrocarbon-combustion",
+          "name": "Complete combustion of a hydrocarbon",
+          "expression": "CₓHᵧ + (x + y/4) O₂ → x CO₂ + (y/2) H₂O",
+          "variables": [
+            { "symbol": "x", "meaning": "number of carbon atoms in the fuel" },
+            { "symbol": "y", "meaning": "number of hydrogen atoms in the fuel" }
+          ],
+          "notes": "If the result has fractions, multiply all coefficients by 2 (or 4).",
+          "example": "Propane C₃H₈: x + y/4 = 3 + 2 = 5 → C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+        }
+      ],
+      "equations": [
+        "CH₄ + 2O₂ → CO₂ + 2H₂O",
+        "2H₂ + O₂ → 2H₂O",
+        "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+        "N₂ + 3H₂ ⇌ 2NH₃",
+        "4Al + 3O₂ → 2Al₂O₃",
+        "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+      ],
+      "examples": [
+        { "title": "Cooking gas", "body": "LPG is mostly propane and butane. The balanced equation shows that each propane molecule needs five oxygen molecules. A blocked air supply gives incomplete combustion, producing poisonous carbon monoxide; this is why gas appliances need ventilation." },
+        { "title": "Fertiliser", "body": "The Haber–Bosch process makes ammonia: N₂ + 3H₂ ⇌ 2NH₃. Fertilisers made from this ammonia help feed a large share of the world's population." },
+        { "title": "Your own cells", "body": "Cellular respiration burns glucose without flames: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, releasing energy in small, controlled steps." }
+      ],
+      "shortcuts": [
+        {
+          "id": "combustion-formula",
+          "name": "Hydrocarbon combustion in one step",
+          "normal": "Balance C, then H, then O by trial and error.",
+          "shortcut": "For CₓHᵧ, oxygen needed = x + y/4; products are x CO₂ and y/2 H₂O.",
+          "why": "Each carbon needs one O₂ to become CO₂; every four hydrogens need one O₂ to become two H₂O.",
+          "validWhen": "Complete combustion of compounds containing only carbon and hydrogen.",
+          "notWhen": "The fuel contains oxygen (ethanol, glucose): use x + y/4 − z/2 for CₓHᵧO_z. Or combustion is incomplete, producing CO or soot.",
+          "examples": ["Butane C₄H₁₀: 4 + 2.5 = 6.5 → double: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O", "Ethane C₂H₆: 2 + 1.5 = 3.5 → 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O", "Ethanol C₂H₆O: 2 + 1.5 − 0.5 = 3"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "You can balance an equation by changing subscripts.", "fact": "Subscripts define the substance. Changing CO₂ to CO turns carbon dioxide into carbon monoxide." },
+        { "myth": "Mass disappears when something burns.", "fact": "The products (mostly gases) carry the mass away. Burning steel wool in open air leaves a heavier solid, because oxygen joins the iron; in a sealed container the total mass stays exactly the same." },
+        { "myth": "Coefficients must always be the smallest possible numbers to be correct.", "fact": "Any consistent multiple is balanced. Chemists conventionally use the smallest whole numbers." }
+      ],
+      "questions": [
+        { "id": "chem-balancing-equations:q1", "type": "numeric", "prompt": "In the balanced equation for complete combustion of propane, C₃H₈ + ?O₂ → 3CO₂ + 4H₂O, what is the coefficient of O₂?", "answer": 5, "explanation": "Oxygen atoms on the right: 6 (in CO₂) + 4 (in H₂O) = 10, so 5 O₂.", "difficulty": 1 },
+        { "id": "chem-balancing-equations:q2", "type": "numeric", "prompt": "Balance: ?Al + ?O₂ → ?Al₂O₃ using the smallest whole numbers. What is the coefficient of Al?", "answer": 4, "explanation": "4Al + 3O₂ → 2Al₂O₃. Oxygen: 6 = 6; aluminium: 4 = 4.", "difficulty": 2 },
+        { "id": "chem-balancing-equations:q3", "type": "mcq", "prompt": "Why can't you balance H₂ + O₂ → H₂O by writing H₂O₂ on the right?", "options": ["H₂O₂ is a different substance (hydrogen peroxide)", "Subscripts must be even", "It would be unbalanced", "Oxygen cannot appear twice"], "answer": 0, "explanation": "Changing subscripts changes the chemical identity. The correct balanced equation is 2H₂ + O₂ → 2H₂O.", "difficulty": 1 },
+        { "id": "chem-balancing-equations:q4", "type": "numeric", "prompt": "In N₂ + 3H₂ ⇌ ?NH₃, what coefficient balances ammonia?", "answer": 2, "explanation": "2 nitrogen atoms and 6 hydrogen atoms on the left make 2 NH₃.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-atoms-elements", "type": "prerequisite" },
+        { "id": "chem-acids-bases", "type": "leads-to" },
+        { "id": "bio-photosynthesis", "type": "applies-in" },
+        { "id": "mfg-iron-steel", "type": "applies-in" }
+      ],
+      "advanced": "Balancing is a system of linear equations: one unknown per coefficient and one equation per element (plus one for charge). For complicated reactions, especially redox reactions in acidic or basic solution, chemists balance half-equations for oxidation and reduction separately and then combine them so that electrons lost equal electrons gained.\n\nBalanced equations are the starting point for stoichiometry: converting between masses using the mole. One mole contains 6.022 × 10²³ particles (Avogadro's number), and the molar mass in grams equals the formula mass. From CH₄ + 2O₂ → CO₂ + 2H₂O, 16 g of methane needs 64 g of oxygen and produces 44 g of CO₂ and 36 g of water: 80 g in, 80 g out.",
+      "revision": [
+        "Atoms are conserved; equations must balance.",
+        "Change coefficients, never subscripts.",
+        "Balance single-appearance elements first; H and O last.",
+        "Clear halves by doubling everything.",
+        "CₓHᵧ needs (x + y/4) O₂ for complete combustion.",
+        "Mass in = mass out."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 4: Stoichiometry of Chemical Reactions", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "chem-acids-bases",
+      "subjectId": "chemistry",
+      "title": "Acids, Bases and the pH Scale",
+      "summary": "What makes lemons sour and soap slippery, why pH is a logarithmic scale, and how neutralisation works in your stomach and your kitchen.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["acid", "base", "alkali", "ph", "neutralisation", "indicator", "salts", "chemistry"],
+      "aliases": ["ph scale", "acids and bases", "neutralization", "alkalis"],
+      "safety": "Strong acids and bases, including drain cleaners and toilet cleaners, cause severe burns and eye damage. Never mix cleaning products: bleach mixed with acids releases toxic chlorine gas, and bleach mixed with ammonia releases toxic chloramines.",
+      "whatIsIt": "An acid is a substance that releases hydrogen ions (H⁺) in water, or more generally donates protons. A base accepts protons; bases that dissolve in water and release hydroxide ions (OH⁻) are called alkalis.\n\nThe pH scale measures how acidic or basic a solution is. At 25 °C, pH 7 is neutral, below 7 is acidic and above 7 is basic. Lemon juice is around pH 2, pure water 7, baking soda solution around 8, and household bleach around 12–13.",
+      "imagine": "Picture a crowd where some people carry a red badge (H⁺) and some carry a blue badge (OH⁻). Whenever a red and a blue meet, they pair up and both badges disappear into a neutral water molecule. An acidic crowd has spare red badges; a basic crowd has spare blue ones. Neutralisation is the pairing-up.",
+      "howItWorks": [
+        "Acids in water release H⁺ (which attaches to water to form H₃O⁺). Strong acids such as HCl release almost all their hydrogen; weak acids such as vinegar's acetic acid release only a little.",
+        "pH = −log₁₀[H⁺], where [H⁺] is concentration in moles per litre. Each pH step is a factor of 10.",
+        "Neutralisation: acid + base → salt + water. The H⁺ and OH⁻ combine into H₂O.",
+        "Carbonates and bicarbonates react with acids to give a salt, water and carbon dioxide gas, which is why baking soda fizzes with vinegar.",
+        "Indicators are dyes that change colour with pH. Litmus turns red in acid and blue in base; red-cabbage juice shows a whole rainbow."
+      ],
+      "whyItWorks": "Water itself splits very slightly into H⁺ and OH⁻. In pure water at 25 °C each is present at 10⁻⁷ mol/L, which is why neutral pH is 7. Adding an acid raises [H⁺]; adding a base raises [OH⁻] and, because their product stays fixed at 10⁻¹⁴, lowers [H⁺].\n\nA logarithmic scale is used because hydrogen-ion concentrations span more than 14 powers of ten. pH compresses that enormous range into convenient numbers.",
+      "formulas": [
+        {
+          "id": "ph",
+          "name": "pH",
+          "expression": "pH = −log₁₀[H⁺]",
+          "variables": [{ "symbol": "[H⁺]", "meaning": "hydrogen-ion concentration", "unit": "mol/L" }],
+          "notes": "At 25 °C: pH + pOH = 14.",
+          "example": "[H⁺] = 0.001 mol/L = 10⁻³ → pH 3."
+        }
+      ],
+      "equations": [
+        "HCl + NaOH → NaCl + H₂O",
+        "NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂",
+        "Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O",
+        "CO₂ + H₂O ⇌ H₂CO₃",
+        "H⁺ + OH⁻ → H₂O"
+      ],
+      "examples": [
+        { "title": "Stomach and antacids", "body": "Your stomach makes hydrochloric acid (pH about 1.5–3.5) to digest food and kill microbes. Antacids contain bases such as magnesium hydroxide or calcium carbonate that neutralise excess acid." },
+        { "title": "Blood pH", "body": "Blood is kept between about pH 7.35 and 7.45 by chemical buffers and by breathing out CO₂. Small departures from this range are medical emergencies." },
+        { "title": "Ocean acidification", "body": "Seawater absorbs CO₂, forming carbonic acid. Average surface-ocean pH has fallen from about 8.2 to about 8.1 since the industrial era, roughly a 25–30% increase in [H⁺], which makes it harder for corals and shellfish to build carbonate shells." },
+        { "title": "Kitchen chemistry", "body": "Baking powder contains baking soda plus a dry acid. When wet and heated they react, releasing CO₂ bubbles that make cakes rise." }
+      ],
+      "shortcuts": [
+        {
+          "id": "ph-factor",
+          "name": "Comparing pH values",
+          "normal": "Convert each pH to [H⁺] and divide.",
+          "shortcut": "A difference of n pH units means a factor of 10ⁿ in hydrogen-ion concentration.",
+          "why": "pH is a base-10 logarithm, so subtracting pH values divides concentrations.",
+          "validWhen": "Comparing hydrogen-ion concentrations of two solutions.",
+          "notWhen": "You need to compare how much base is needed to neutralise a weak versus a strong acid; that depends on total acid present, not just pH.",
+          "examples": ["pH 3 vs pH 5 → 100 times more H⁺", "pH 2 vs pH 6 → 10 000 times", "pH 8.2 → 8.1 → 10^0.1 ≈ 1.26 times (26% more)"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "All acids are dangerous and corrosive.", "fact": "Many acids are weak and edible: citric acid in lemons, acetic acid in vinegar, lactic acid in curd. Concentration and strength both matter." },
+        { "myth": "Strong acid means concentrated acid.", "fact": "Strength is how completely an acid releases H⁺; concentration is how much is dissolved. Dilute hydrochloric acid is still a strong acid." },
+        { "myth": "pH 7 is always neutral.", "fact": "Neutral pH is exactly 7 only at 25 °C. At body temperature, neutral water is about pH 6.8, because water ionises more when warmer." }
+      ],
+      "questions": [
+        { "id": "chem-acids-bases:q1", "type": "numeric", "prompt": "A solution at pH 3 has how many times the hydrogen-ion concentration of a solution at pH 5?", "answer": 100, "explanation": "Two pH units = 10² = 100 times.", "difficulty": 1 },
+        { "id": "chem-acids-bases:q2", "type": "mcq", "prompt": "What are the products when hydrochloric acid neutralises sodium hydroxide?", "options": ["Sodium chloride and water", "Hydrogen and oxygen", "Sodium and chlorine", "Carbon dioxide and water"], "answer": 0, "explanation": "HCl + NaOH → NaCl + H₂O: acid + base → salt + water.", "difficulty": 1 },
+        { "id": "chem-acids-bases:q3", "type": "truefalse", "prompt": "A solution of baking soda in water is acidic.", "answer": false, "explanation": "Sodium bicarbonate solution is mildly basic, around pH 8.", "difficulty": 1 },
+        { "id": "chem-acids-bases:q4", "type": "numeric", "prompt": "What is the pH of a solution with [H⁺] = 0.0001 mol/L?", "answer": 4, "explanation": "0.0001 = 10⁻⁴, so pH = 4.", "difficulty": 2 },
+        { "id": "chem-acids-bases:q5", "type": "mcq", "prompt": "Which gas fizzes out when vinegar is poured on baking soda?", "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Chlorine"], "answer": 2, "explanation": "Acids react with bicarbonates to form a salt, water and CO₂.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-balancing-equations", "type": "prerequisite" },
+        { "id": "every-soap", "type": "leads-to", "note": "Soap is made by reacting fat with a strong base." },
+        { "id": "chem-rusting", "type": "related" },
+        { "id": "mfg-cement-concrete", "type": "related", "note": "Fresh concrete is strongly alkaline." }
+      ],
+      "advanced": "The Brønsted–Lowry definition (1923) describes acids as proton donors and bases as proton acceptors, which covers reactions outside water. When an acid donates a proton, what remains is its conjugate base: acetic acid CH₃COOH gives acetate CH₃COO⁻. The Lewis definition goes further: a base donates an electron pair and an acid accepts one.\n\nBuffers resist pH change. A mixture of a weak acid and its conjugate base absorbs added H⁺ or OH⁻. The Henderson–Hasselbalch equation, pH = pKa + log([A⁻]/[HA]), shows that a buffer works best near the acid's pKa. Blood's main buffer is the carbonic acid–bicarbonate system, linked to breathing.",
+      "revision": [
+        "Acids release H⁺; bases accept H⁺ (alkalis release OH⁻).",
+        "pH = −log[H⁺]; 7 neutral at 25 °C.",
+        "Each pH unit = ×10 in [H⁺].",
+        "Acid + base → salt + water.",
+        "Acid + carbonate → salt + water + CO₂.",
+        "Strong ≠ concentrated. Never mix bleach with other cleaners."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 14: Acid-Base Equilibria", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "chem-rusting",
+      "subjectId": "chemistry",
+      "title": "Rusting: Oxidation in Slow Motion",
+      "summary": "Rust is iron returning to the oxide it was mined from. Learn the electrochemistry behind it and how paint, zinc and chromium stop it.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["rust", "corrosion", "oxidation", "reduction", "redox", "galvanising", "stainless steel", "chemistry"],
+      "aliases": ["why does rust form", "corrosion", "redox", "oxidation reduction"],
+      "whatIsIt": "Rusting is the corrosion of iron and steel. Iron reacts with oxygen and water to form hydrated iron(III) oxide, the flaky reddish-brown solid we call rust.\n\nIt is an example of oxidation, a reaction in which a substance loses electrons. Every oxidation is paired with a reduction, in which something else gains those electrons. Together they are called redox reactions.",
+      "imagine": "Steel is iron that humans forced out of its comfortable oxide form using a blast furnace and a lot of energy. Rusting is the iron slowly drifting back to where it was. Protecting steel is like holding a ball halfway up a hill: you have to keep doing something, or it rolls back down.",
+      "howItWorks": [
+        "Rusting needs both oxygen and water. Iron in dry air, or in water with no dissolved oxygen, barely rusts.",
+        "At one spot on the metal (the anode), iron atoms lose electrons and become Fe²⁺ ions.",
+        "The electrons travel through the metal to another spot (the cathode), where oxygen and water take them up to form hydroxide ions.",
+        "Fe²⁺ and OH⁻ meet in the water film, forming iron hydroxides that oxidise further into hydrated iron(III) oxide: rust.",
+        "Salt dissolved in the water carries ions more easily and speeds up the process, which is why coastal and winter-road cars rust faster.",
+        "Rust is porous and flakes off, exposing fresh iron underneath, so rusting continues until the metal is eaten through."
+      ],
+      "whyItWorks": "Iron is more stable bonded to oxygen than as a pure metal: in nature it is found as oxides such as haematite, Fe₂O₃. Rusting releases the energy that was put in during smelting.\n\nThe process is electrochemical: a tiny battery forms on the metal surface, with the water film acting as the electrolyte. Anything that interrupts the circuit (keeping water or oxygen away) or that supplies electrons from somewhere else (a more reactive metal) slows or stops rusting. Remember OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain.",
+      "formulas": [],
+      "equations": [
+        "Fe → Fe²⁺ + 2e⁻",
+        "O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+        "Fe²⁺ + 2OH⁻ → Fe(OH)₂",
+        "4Fe + 3O₂ + 6H₂O → 4Fe(OH)₃",
+        "Zn → Zn²⁺ + 2e⁻"
+      ],
+      "examples": [
+        { "title": "Galvanised roofing and buckets", "body": "Steel coated with zinc stays protected even when scratched. Zinc is more reactive than iron, so it corrodes first and supplies electrons to the iron. This is called sacrificial protection." },
+        { "title": "Stainless steel", "body": "Adding at least about 10.5% chromium makes steel stainless. Chromium forms an invisible, tightly bonded oxide layer that reseals itself if scratched." },
+        { "title": "Cracked concrete", "body": "Rust takes up several times more volume than the iron it came from. When reinforcing bars rust inside concrete, the expansion cracks and breaks off the concrete around them." },
+        { "title": "Ships and pipelines", "body": "Blocks of zinc or magnesium bolted to ship hulls and buried pipelines corrode in place of the steel; they are replaced periodically." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Rust is a kind of dirt or stain on the surface.", "fact": "Rust is the metal itself, chemically converted. Every flake removed takes some of the original iron with it." },
+        { "myth": "All metals rust.", "fact": "Strictly, only iron and its alloys rust. Other metals corrode differently: aluminium forms a thin protective oxide; copper develops a green patina; gold barely reacts at all." },
+        { "myth": "Oxidation always involves oxygen.", "fact": "Oxidation means loss of electrons. Sodium is oxidised when it reacts with chlorine, with no oxygen involved." }
+      ],
+      "questions": [
+        { "id": "chem-rusting:q1", "type": "mcq", "prompt": "Which two substances must be present for iron to rust?", "options": ["Oxygen and water", "Carbon dioxide and water", "Salt and oxygen", "Hydrogen and oxygen"], "answer": 0, "explanation": "Rusting needs both oxygen and water. Salt speeds it up but is not required.", "difficulty": 1 },
+        { "id": "chem-rusting:q2", "type": "mcq", "prompt": "Why does galvanised (zinc-coated) steel resist rusting even where it is scratched?", "options": ["Zinc is less reactive than iron", "Zinc is more reactive, so it corrodes instead and gives electrons to the iron", "Zinc repels water", "Zinc absorbs oxygen from the air permanently"], "answer": 1, "explanation": "Zinc acts as a sacrificial anode, corroding in place of the iron.", "difficulty": 2 },
+        { "id": "chem-rusting:q3", "type": "truefalse", "prompt": "Salt water makes iron rust faster than pure water.", "answer": true, "explanation": "Dissolved ions make water a better electrolyte, so the electrochemical cell on the iron's surface works faster.", "difficulty": 1 },
+        { "id": "chem-rusting:q4", "type": "mcq", "prompt": "In the reaction Fe → Fe²⁺ + 2e⁻, iron is:", "options": ["Reduced", "Oxidised", "Neutralised", "Unchanged"], "answer": 1, "explanation": "Iron loses electrons, so it is oxidised (OIL RIG).", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "mfg-iron-steel", "type": "related", "note": "Smelting reverses rusting by removing oxygen from iron ore." },
+        { "id": "chem-acids-bases", "type": "related" },
+        { "id": "mfg-cement-concrete", "type": "applies-in", "note": "Rebar corrosion is a major cause of concrete decay." },
+        { "id": "chem-atoms-elements", "type": "prerequisite" }
+      ],
+      "advanced": "The reactivity series (or, quantitatively, standard electrode potentials) ranks metals by how readily they lose electrons. Magnesium (−2.37 V) and zinc (−0.76 V) sit below iron (−0.44 V), so they protect it. Copper (+0.34 V) sits above, so a copper fitting touching steel pipe in wet conditions makes the steel corrode faster: galvanic corrosion.\n\nImpressed-current cathodic protection uses an external power supply to push electrons into large steel structures such as offshore platforms and pipelines, holding them at a potential where iron cannot oxidise.\n\nTry this safely at home: put one iron nail in a dry, sealed jar with silica-gel sachets; one in water that was boiled (to remove oxygen) with a layer of cooking oil on top; and one in ordinary tap water. After a week, only the nail exposed to both air and water rusts significantly.",
+      "revision": [
+        "Rust = hydrated iron(III) oxide; needs oxygen AND water.",
+        "Rusting is electrochemical: anode (Fe → Fe²⁺) and cathode (O₂ + H₂O → OH⁻).",
+        "Salt speeds it up.",
+        "OIL RIG: oxidation is loss, reduction is gain of electrons.",
+        "Protection: barriers (paint, oil), sacrificial zinc, stainless chromium oxide layer.",
+        "Rust expands and flakes, exposing fresh metal."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 17.6: Corrosion", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "packId": "core-math",
+  "version": 1,
+  "title": "Core Arithmetic and Money Maths",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "arith-percentages",
+      "subjectId": "arithmetic",
+      "title": "Percentages and Fraction Equivalents",
+      "summary": "Why “per cent” means “out of 100”, and how fraction equivalents turn percentage problems into one-step mental sums.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": ["percent", "percentage", "fractions", "discount", "profit", "aptitude"],
+      "aliases": ["percentages", "percantage", "%"],
+      "whatIsIt": "A percentage is a fraction with 100 as its denominator. “Per cent” comes from the Latin per centum, “for each hundred”. So 35% means 35 out of every 100, which is 35/100 or 0.35.\n\nPercentages let us compare quantities of different sizes on one scale. Scoring 42 out of 60 and 55 out of 80 is hard to compare until you see they are 70% and 68.75%.",
+      "imagine": "Picture a 10 × 10 grid of 100 squares. Shading 25 squares shades a quarter of the grid: 25%. Shading 12 and a half squares shades one eighth: 12.5%. Every percentage is just a way of saying how much of that grid is shaded, whatever the real-world quantity is.",
+      "howItWorks": [
+        "To find p% of a number N, multiply N by p/100. Example: 15% of 240 = 240 × 15/100 = 36.",
+        "To express A as a percentage of B, divide and multiply by 100: (A ÷ B) × 100. Example: 18 out of 24 = 0.75 × 100 = 75%.",
+        "Percentage change = (new − old) ÷ old × 100. Always divide by the original value.",
+        "For mental speed, replace common percentages by fractions: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 10% = 1/10.",
+        "Build other percentages from easy ones: 15% = 10% + 5% (half of 10%). 35% = 25% + 10%."
+      ],
+      "whyItWorks": "Because a percentage is a fraction, every percentage rule is a fraction rule in disguise. 12.5% equals 12.5/100, and multiplying top and bottom by 8 gives 100/800 = 1/8. Fraction equivalents work because they are exactly equal, not approximations.\n\nThe rule “x% of y = y% of x” works because x/100 × y and y/100 × x are both xy/100. Multiplication does not care about order.",
+      "formulas": [
+        {
+          "id": "percent-of",
+          "name": "Percentage of a quantity",
+          "expression": "p% of N = N × p ÷ 100",
+          "variables": [
+            { "symbol": "p", "meaning": "the percentage" },
+            { "symbol": "N", "meaning": "the whole quantity" }
+          ],
+          "example": "12.5% of 640 = 640 ÷ 8 = 80."
+        },
+        {
+          "id": "percent-change",
+          "name": "Percentage change",
+          "expression": "% change = (new − old) ÷ old × 100",
+          "variables": [
+            { "symbol": "old", "meaning": "the original value" },
+            { "symbol": "new", "meaning": "the changed value" }
+          ],
+          "notes": "A negative result is a decrease.",
+          "example": "Price rises from ₹400 to ₹460: (60 ÷ 400) × 100 = 15% increase."
+        },
+        {
+          "id": "successive-change",
+          "name": "Two successive changes",
+          "expression": "net % = a + b + (a × b) ÷ 100",
+          "variables": [
+            { "symbol": "a", "meaning": "first change in % (negative for a decrease)" },
+            { "symbol": "b", "meaning": "second change in %" }
+          ],
+          "example": "+20% then −20%: 20 − 20 + (20 × −20)/100 = −4%, a net 4% decrease."
+        }
+      ],
+      "examples": [
+        { "title": "Shopping discounts", "body": "A “40% off, then extra 10% off” sale is not 50% off. Using the successive-change formula: −40 − 10 + 400/100 = −46%. The shop gives 46% off in total." },
+        { "title": "Exam marks", "body": "Converting raw marks to percentages lets you compare papers with different totals and track improvement fairly." },
+        { "title": "Nutrition labels", "body": "“% daily value” tells you what fraction of a reference daily intake one serving provides." }
+      ],
+      "shortcuts": [
+        {
+          "id": "fraction-table",
+          "name": "Fraction equivalents table",
+          "normal": "Multiply by the percentage and divide by 100: 37.5% of 168 = 168 × 37.5 ÷ 100 = 63.",
+          "shortcut": "Learn the table: 1/2 = 50%, 1/3 ≈ 33.33%, 1/4 = 25%, 1/5 = 20%, 1/6 ≈ 16.67%, 1/8 = 12.5%, 1/9 ≈ 11.11%, 1/10 = 10%, 1/11 ≈ 9.09%, 1/12 ≈ 8.33%. Then 37.5% = 3/8, so 37.5% of 168 = 3 × 21 = 63.",
+          "why": "Each entry is an exact equality between a fraction and a percentage (the recurring ones are exact as fractions, rounded only when written as decimals).",
+          "validWhen": "The percentage is one of the table values or a simple multiple of one (37.5% = 3 × 12.5%).",
+          "notWhen": "The percentage is awkward, such as 23.7%. Then build it from 10%, 1% and 0.1% pieces, or calculate directly.",
+          "examples": ["16.67% of 42 min = 42 ÷ 6 = 7 min", "62.5% of 96 = 5/8 × 96 = 60", "33.33% of 81 = 27"]
+        },
+        {
+          "id": "swap-trick",
+          "name": "Swap the numbers",
+          "normal": "8% of 50 = 50 × 8 ÷ 100 = 4.",
+          "shortcut": "x% of y equals y% of x. So 8% of 50 = 50% of 8 = 4.",
+          "why": "Both are equal to x × y ÷ 100, and multiplication is commutative.",
+          "validWhen": "One of the two numbers is a friendlier percentage than the other.",
+          "notWhen": "Neither swap is easier. The result is the same either way, so there is no risk, only no gain.",
+          "examples": ["4% of 75 = 75% of 4 = 3", "18% of 50 = 50% of 18 = 9", "12% of 25 = 25% of 12 = 3"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "A 50% rise followed by a 50% fall gets you back where you started.", "fact": "₹100 rises to ₹150, then falls 50% to ₹75. The fall is calculated on a larger base. Net change: 50 − 50 − 25 = −25%." },
+        { "myth": "Going from 4% to 6% is a 2% increase.", "fact": "It is an increase of 2 percentage points, but a 50% relative increase (2 ÷ 4). News reports often blur this distinction." },
+        { "myth": "Percentages can never exceed 100%.", "fact": "A part cannot exceed its whole, but a change can. A price that triples has risen by 200%." }
+      ],
+      "questions": [
+        { "id": "arith-percentages:q1", "type": "numeric", "prompt": "What is 12.5% of 480?", "answer": 60, "explanation": "12.5% = 1/8, and 480 ÷ 8 = 60.", "difficulty": 1 },
+        { "id": "arith-percentages:q2", "type": "mcq", "prompt": "A price rises by 20% and then falls by 20%. What is the overall change?", "options": ["No change", "4% decrease", "4% increase", "2% decrease"], "answer": 1, "explanation": "Net = 20 − 20 + (20 × −20)/100 = −4%. The 20% fall applies to a larger amount than the 20% rise did.", "difficulty": 2 },
+        { "id": "arith-percentages:q3", "type": "numeric", "prompt": "A shirt's price drops from ₹800 to ₹680. What is the percentage decrease?", "answer": 15, "unit": "%", "explanation": "Change = 120. 120 ÷ 800 × 100 = 15%.", "difficulty": 1 },
+        { "id": "arith-percentages:q4", "type": "numeric", "prompt": "Use the swap trick: what is 36% of 25?", "answer": 9, "explanation": "36% of 25 = 25% of 36 = 36 ÷ 4 = 9.", "difficulty": 1 },
+        { "id": "arith-percentages:q5", "type": "truefalse", "prompt": "An interest rate moving from 5% to 6% is a 1% increase in the rate.", "answer": false, "explanation": "It is a 1 percentage-point rise, which is a 20% relative increase (1 ÷ 5).", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "finance-compound-interest", "type": "leads-to", "note": "Interest is repeated percentage growth." },
+        { "id": "arith-fast-squares", "type": "related" },
+        { "id": "arith-speed-distance", "type": "related" }
+      ],
+      "advanced": "Percentage change is not symmetric: a rise of r% must be undone by a fall of 100r/(100 + r)%. A 25% rise needs a 20% fall to reverse it. For this reason analysts often use logarithmic returns, ln(new/old), which do add up over successive periods and are symmetric for rises and falls.\n\nWhen a quantity changes by many small percentages in a row, the net change is the product of the growth factors (1 + a/100)(1 + b/100)…, not the sum. The successive-change formula is exactly this product for two steps.",
+      "revision": [
+        "p% = p/100. 35% = 0.35.",
+        "Percentage change divides by the ORIGINAL value.",
+        "12.5% = 1/8, 20% = 1/5, 25% = 1/4, 16.67% = 1/6.",
+        "x% of y = y% of x.",
+        "Successive changes: a + b + ab/100.",
+        "Percentage points are not the same as per cent."
+      ],
+      "sources": [
+        { "title": "OpenStax Prealgebra 2e, Ch. 6: Percents", "url": "https://openstax.org/details/books/prealgebra-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "arith-fast-squares",
+      "subjectId": "arithmetic",
+      "title": "Fast Squaring: Numbers Ending in 5 and Near 100",
+      "summary": "Two classic mental-maths methods, why the algebra guarantees they work, and where they stop working.",
+      "level": "foundation",
+      "minutes": 10,
+      "tags": ["vedic maths", "squares", "mental maths", "multiplication", "algebra"],
+      "aliases": ["vedic", "squaring", "square numbers"],
+      "whatIsIt": "Squaring a number means multiplying it by itself: 35² = 35 × 35. Long multiplication works, but two families of numbers have shortcuts so fast they can be done in your head in a second or two: numbers ending in 5, and numbers close to a power of ten such as 100.\n\nThese methods are often taught as “Vedic maths”. Whatever their name, they are applications of ordinary algebra, which is why they can be trusted.",
+      "imagine": "Think of a square garden 35 m on each side. Cut it into a 30 × 40 rectangle plus a small 5 × 5 corner piece, rearranging the strips. The rectangle is 1200 m² and the corner is 25 m²: 1225 m². The shortcut is that rearrangement, done with numbers instead of soil.",
+      "howItWorks": [
+        "Ending in 5: take the digits before the 5 (call it n). Multiply n by the next whole number, n + 1. Write 25 after the result. 65²: 6 × 7 = 42, then 25, giving 4225.",
+        "Near 100: find how far the number is from 100 (call it d, which can be negative). Add d to the number to get the hundreds part. Square d for the last two digits. 104²: 104 + 4 = 108, 4² = 16 → 10816.",
+        "Below 100 works the same way: 97² has d = −3. 97 − 3 = 94, (−3)² = 9 written as 09 → 9409.",
+        "If d² has three digits, carry the hundreds: 112² → 112 + 12 = 124, 12² = 144 → 124 hundreds + 144 = 12400 + 144 = 12544."
+      ],
+      "whyItWorks": "A number ending in 5 can be written 10n + 5. Squaring: (10n + 5)² = 100n² + 100n + 25 = 100·n(n + 1) + 25. So the hundreds part is n(n + 1) and the last two digits are always 25.\n\nA number near 100 can be written 100 + d. Squaring: (100 + d)² = 10000 + 200d + d² = 100·(100 + 2d) + d² = 100·((100 + d) + d) + d². That is “number plus d, in hundreds, then d²”.",
+      "formulas": [
+        {
+          "id": "square-5",
+          "name": "Square of a number ending in 5",
+          "expression": "(10n + 5)² = 100 × n(n + 1) + 25",
+          "variables": [{ "symbol": "n", "meaning": "the digits before the final 5 (e.g. 11 for 115)" }],
+          "example": "115²: n = 11, 11 × 12 = 132 → 13225."
+        },
+        {
+          "id": "square-near-base",
+          "name": "Square near a base",
+          "expression": "(B + d)² = (B + 2d) × B + d²",
+          "variables": [
+            { "symbol": "B", "meaning": "the base: 10, 100, 1000 …" },
+            { "symbol": "d", "meaning": "distance from the base (negative if below)" }
+          ],
+          "notes": "With B = 100, write d² as two digits; with B = 1000, as three digits.",
+          "example": "996²: d = −4. 996 − 4 = 992, (−4)² = 016 → 992016."
+        }
+      ],
+      "examples": [
+        { "title": "Area in your head", "body": "A 45 m square plot has area 4 × 5 = 20, then 25: 2025 m². Useful for quick estimates of land, flooring or tiling." },
+        { "title": "Competitive exams", "body": "Squares appear inside Pythagoras problems, compound-interest calculations and quadratic equations. Saving 20 seconds on each adds up over a timed paper." }
+      ],
+      "shortcuts": [
+        {
+          "id": "ends-in-5",
+          "name": "Squares ending in 5",
+          "normal": "Long multiplication: 85 × 85 = 85 × 80 + 85 × 5 = 6800 + 425 = 7225.",
+          "shortcut": "8 × 9 = 72, append 25 → 7225.",
+          "why": "(10n + 5)² = 100n(n + 1) + 25, proved by expanding the bracket.",
+          "validWhen": "Any whole number ending in 5, of any size (for 105, n = 10 → 10 × 11 = 110 → 11025).",
+          "notWhen": "The number does not end in 5. A related trick exists for multiplying two numbers with the same tens digit whose units add to 10 (e.g. 43 × 47 = 4 × 5 | 3 × 7 = 2021), but it is a different rule.",
+          "examples": ["25² = 2×3 | 25 = 625", "75² = 7×8 | 25 = 5625", "115² = 11×12 | 25 = 13225"]
+        },
+        {
+          "id": "near-100",
+          "name": "Squares near 100",
+          "normal": "93 × 93 by long multiplication = 8649.",
+          "shortcut": "d = −7. 93 − 7 = 86; (−7)² = 49 → 8649.",
+          "why": "(100 + d)² = 100(100 + 2d) + d², and 100 + 2d = (100 + d) + d.",
+          "validWhen": "The number is within about 15 of 100 (or of 1000, 10 000…), so d² stays small.",
+          "notWhen": "The number is far from the base. For 70², d = −30 and d² = 900 needs carrying; ordinary methods are just as fast.",
+          "examples": ["98² = 96 | 04 = 9604", "107² = 114 | 49 = 11449", "89² = 78 | 121 → 7800 + 121 = 7921"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Vedic maths shortcuts are a different kind of mathematics.", "fact": "They are ordinary algebraic identities applied cleverly. That is exactly why they always work within their stated limits." },
+        { "myth": "For 97², d² = 9, so the answer is 949.", "fact": "With base 100, d² must fill two digits: 09. The answer is 9409. Dropping the placeholder zero is the most common error." }
+      ],
+      "questions": [
+        { "id": "arith-fast-squares:q1", "type": "numeric", "prompt": "Calculate 55².", "answer": 3025, "explanation": "5 × 6 = 30, append 25 → 3025.", "difficulty": 1 },
+        { "id": "arith-fast-squares:q2", "type": "numeric", "prompt": "Calculate 96².", "answer": 9216, "explanation": "d = −4. 96 − 4 = 92; (−4)² = 16 → 9216.", "difficulty": 1 },
+        { "id": "arith-fast-squares:q3", "type": "numeric", "prompt": "Calculate 103².", "answer": 10609, "explanation": "d = 3. 103 + 3 = 106; 3² = 09 → 10609.", "difficulty": 1 },
+        { "id": "arith-fast-squares:q4", "type": "mcq", "prompt": "Why does every square of a number ending in 5 end in 25?", "options": ["Because 5 is odd", "Because (10n + 5)² = 100n(n+1) + 25, and the first part is a multiple of 100", "Because of a pattern that has simply been observed", "It only works for two-digit numbers"], "answer": 1, "explanation": "Expanding shows the square is a multiple of 100 plus 25, for every whole number n.", "difficulty": 2 },
+        { "id": "arith-fast-squares:q5", "type": "numeric", "prompt": "Calculate 125².", "answer": 15625, "explanation": "n = 12. 12 × 13 = 156, append 25 → 15625.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "arith-percentages", "type": "related" },
+        { "id": "geo-pythagoras", "type": "leads-to", "note": "Pythagoras problems are full of squares." },
+        { "id": "arith-divisibility", "type": "related" }
+      ],
+      "advanced": "Both methods are special cases of the identity a² = (a + d)(a − d) + d². Choose d so that a + d or a − d is a round number: 48² = 50 × 46 + 2² = 2300 + 4 = 2304. This general form works for any number and is the basis of many mental-multiplication systems.\n\nA related identity, (a + b)(a − b) = a² − b², gives products of numbers symmetric about a round number: 47 × 53 = 50² − 3² = 2491.",
+      "revision": [
+        "n5² = n(n+1) followed by 25.",
+        "(100 + d)² = (number + d) hundreds + d² (two digits).",
+        "Below 100, d is negative but d² is positive.",
+        "Write d² with a leading zero if needed: 97² = 9409.",
+        "General tool: a² = (a + d)(a − d) + d²."
+      ],
+      "sources": [
+        { "title": "OpenStax Elementary Algebra 2e, Ch. 6: Polynomials (special products)", "url": "https://openstax.org/details/books/elementary-algebra-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "arith-divisibility",
+      "subjectId": "arithmetic",
+      "title": "Divisibility Rules and Why They Work",
+      "summary": "Test divisibility by 2, 3, 4, 5, 6, 7, 8, 9 and 11 without dividing, and see the remainder arithmetic behind each rule.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": ["divisibility", "number theory", "remainders", "factors", "aptitude"],
+      "aliases": ["divisible", "divisibility tests", "modular arithmetic"],
+      "whatIsIt": "A number is divisible by another if division leaves no remainder. Divisibility rules are quick tests that answer “does 7 go into 3 192 exactly?” by looking at the digits instead of doing the division.\n\nThey are useful for simplifying fractions, factorising, checking answers and solving number puzzles.",
+      "imagine": "Imagine paying a bill with ₹10 notes when the shop counts in nines. Each ₹10 note is “one nine plus ₹1 left over”. So however many notes you have, what is left over depends only on how many notes and coins you have in total, the digit sum. That is the divisibility rule for 9.",
+      "howItWorks": [
+        "2: the last digit is even. 5: the last digit is 0 or 5. 10: the last digit is 0.",
+        "4: the last two digits form a number divisible by 4 (3 716 → 16, yes). 8: the last three digits are divisible by 8.",
+        "3: the digit sum is divisible by 3. 9: the digit sum is divisible by 9. (4 572: 4+5+7+2 = 18, so divisible by both.)",
+        "6: divisible by both 2 and 3.",
+        "11: alternately add and subtract digits from the right. If the result is 0 or a multiple of 11, it is divisible. 9 163: 3 − 6 + 1 − 9 = −11 → yes.",
+        "7: double the last digit and subtract it from the rest; repeat. 3 192 → 319 − 4 = 315 → 31 − 10 = 21 → divisible by 7."
+      ],
+      "whyItWorks": "Every rule comes from how powers of 10 behave when divided by the test number.\n\n10 leaves remainder 1 when divided by 3 or 9, and so do 100, 1000 and every power of ten. So a number like 4 572 = 4×1000 + 5×100 + 7×10 + 2 has the same remainder as 4 + 5 + 7 + 2.\n\n10 leaves remainder −1 (that is, 10 = 11 − 1) when divided by 11, so powers of ten alternate between +1 and −1. That is why the digits alternate in sign.\n\n100 is divisible by 4 and 1000 by 8, so only the last two or three digits can affect those remainders.\n\nFor 7: if n = 10a + b, then n − 21b = 10(a − 2b), and 21 is a multiple of 7, and 10 shares no factor with 7. So 7 divides n exactly when it divides a − 2b.",
+      "formulas": [
+        {
+          "id": "digit-sum-rule",
+          "name": "Remainder on division by 9",
+          "expression": "n ≡ (sum of digits of n)  (mod 9)",
+          "variables": [{ "symbol": "≡ (mod 9)", "meaning": "“has the same remainder when divided by 9”" }],
+          "notes": "The same holds for 3, since 3 divides 9."
+        }
+      ],
+      "examples": [
+        { "title": "Simplifying fractions", "body": "Is 291/417 in lowest terms? Digit sums 12 and 12 are both divisible by 3, so divide: 97/139." },
+        { "title": "Checking arithmetic (casting out nines)", "body": "To check 47 × 38 = 1786: digit sums reduce 47 → 2, 38 → 2, product 4. 1786 → 22 → 4. They match, so no error was detected. A mismatch proves an error, though a match cannot prove correctness." },
+        { "title": "ID numbers", "body": "Many identification numbers, including ISBNs, contain a check digit built on similar remainder arithmetic so that a single mistyped digit is detected." }
+      ],
+      "shortcuts": [
+        {
+          "id": "rule-3-9",
+          "name": "Digit-sum test for 3 and 9",
+          "normal": "Divide 78 543 by 9 using long division and check the remainder.",
+          "shortcut": "7 + 8 + 5 + 4 + 3 = 27, which is divisible by 9, so 78 543 is divisible by 9 (and by 3).",
+          "why": "Every power of 10 leaves remainder 1 on division by 9, so the number and its digit sum have the same remainder.",
+          "validWhen": "Testing for 3 or 9. You can also reduce the digit sum again (27 → 9).",
+          "notWhen": "Testing for other divisors such as 7 or 27; the digit sum says nothing reliable about them.",
+          "examples": ["1 236 → 12 → divisible by 3, not by 9", "999 999 → 54 → divisible by 9", "100 → 1 → neither"]
+        },
+        {
+          "id": "rule-11",
+          "name": "Alternating sum test for 11",
+          "normal": "Divide 918 082 by 11 with long division.",
+          "shortcut": "From the right: 2 − 8 + 0 − 8 + 1 − 9 = −22, a multiple of 11, so it is divisible.",
+          "why": "10 ≡ −1 (mod 11), so powers of ten alternate between +1 and −1 remainders.",
+          "validWhen": "Any whole number.",
+          "notWhen": "You need the actual quotient; the test only says yes or no (though the alternating sum does give the remainder).",
+          "examples": ["121 → 1 − 2 + 1 = 0 → yes", "1 001 → 1 − 0 + 0 − 1 = 0 → yes", "123 → 3 − 2 + 1 = 2 → no"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "If a number is divisible by 4 and by 6, it must be divisible by 24.", "fact": "Only when the two divisors share no common factor. 4 and 6 share 2. 12 is divisible by 4 and 6 but not by 24. The correct test for 24 is 3 and 8." },
+        { "myth": "A matching casting-out-nines check proves the answer is right.", "fact": "It catches many errors but not all. Swapping two digits (1786 vs 1876) keeps the same digit sum." }
+      ],
+      "questions": [
+        { "id": "arith-divisibility:q1", "type": "mcq", "prompt": "Which number is divisible by 9?", "options": ["4 518", "7 342", "1 001", "2 224"], "answer": 0, "explanation": "4 + 5 + 1 + 8 = 18, divisible by 9. The others have digit sums 16, 2 and 10.", "difficulty": 1 },
+        { "id": "arith-divisibility:q2", "type": "truefalse", "prompt": "5 016 is divisible by 8.", "answer": true, "explanation": "Check the last three digits: 016 = 16, which is divisible by 8.", "difficulty": 1 },
+        { "id": "arith-divisibility:q3", "type": "mcq", "prompt": "Which test correctly checks divisibility by 12?", "options": ["Divisible by 2 and 6", "Divisible by 3 and 4", "Digit sum divisible by 12", "Last two digits divisible by 12"], "answer": 1, "explanation": "12 = 3 × 4, and 3 and 4 share no common factor. 2 and 6 share a factor, so they are not enough (18 passes but is not divisible by 12).", "difficulty": 2 },
+        { "id": "arith-divisibility:q4", "type": "truefalse", "prompt": "9 163 is divisible by 11.", "answer": true, "explanation": "3 − 6 + 1 − 9 = −11, a multiple of 11. Indeed 9 163 = 11 × 833.", "difficulty": 2 },
+        { "id": "arith-divisibility:q5", "type": "numeric", "prompt": "What is the remainder when 7 345 is divided by 9?", "answer": 1, "explanation": "Digit sum 7 + 3 + 4 + 5 = 19 → 1 + 9 = 10 → 1. The remainder is 1.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "arith-fast-squares", "type": "related" },
+        { "id": "cs-binary", "type": "related", "note": "In base 2, the same ideas test divisibility by 2, 4, 8." },
+        { "id": "reason-number-series", "type": "applies-in" }
+      ],
+      "advanced": "All these rules are statements in modular arithmetic. Writing n = Σ dₖ·10ᵏ, the remainder of n modulo m is Σ dₖ·(10ᵏ mod m). For m = 9 every term 10ᵏ mod 9 is 1; for m = 11 it alternates ±1; for m = 7 the sequence is 1, 3, 2, 6, 4, 5 and then repeats, which is why no simple digit pattern exists for 7 and the subtract-twice rule is used instead.\n\nThe same reasoning in base b gives a digit-sum test for b − 1 and an alternating test for b + 1. In hexadecimal (base 16) the digit sum tests for 15, 5 and 3.",
+      "revision": [
+        "3 and 9: digit sum.",
+        "4: last two digits. 8: last three digits.",
+        "11: alternating sum from the right.",
+        "7: double the last digit and subtract; repeat.",
+        "Combine tests only with co-prime divisors: 12 = 3 × 4, 24 = 3 × 8.",
+        "Digit-sum rules work because 10 leaves remainder 1 on division by 9."
+      ],
+      "sources": [
+        { "title": "OpenStax Prealgebra 2e, Ch. 2.5: Prime Factorization and the Least Common Multiple", "url": "https://openstax.org/details/books/prealgebra-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "arith-speed-distance",
+      "subjectId": "arithmetic",
+      "title": "Speed, Time, Distance and Relative Speed",
+      "summary": "One relationship explains travel time, trains crossing platforms, overtaking, and why the average of two speeds is not their average.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["speed", "time", "distance", "trains", "relative speed", "average speed", "aptitude"],
+      "aliases": ["time speed distance", "tsd", "boats and streams"],
+      "whatIsIt": "Speed tells you how much distance is covered per unit of time. If speed is constant, distance = speed × time. Almost every travel problem in exams, from trains to boats to races, is this single relationship applied carefully.",
+      "imagine": "Two people walk towards each other along a corridor, each at 1 metre per second. From either person's point of view the other approaches at 2 metres per second. If they walk the same way, the gap between them does not change at all. Relative speed is about how fast the gap changes.",
+      "howItWorks": [
+        "Distance = speed × time. Rearranged: speed = distance ÷ time; time = distance ÷ speed.",
+        "Keep units consistent. To convert km/h to m/s, multiply by 5/18 (because 1 km/h = 1000 m ÷ 3600 s). To go back, multiply by 18/5.",
+        "Objects moving in opposite directions approach at the sum of their speeds; in the same direction, at the difference.",
+        "A train passing a pole travels its own length. A train passing a platform travels its length plus the platform's length.",
+        "Average speed is total distance ÷ total time, never the simple average of speeds unless the times are equal."
+      ],
+      "whyItWorks": "Speed is defined as the rate of change of position. Over an interval where the rate is constant, the change equals rate × duration, which is why d = s × t.\n\nRelative speed works because what matters for meeting or overtaking is the gap between the objects. The gap changes by the difference in how far each moves per second.\n\nFor equal distances at two speeds a and b, the time spent at the slower speed is longer, so the slower speed is weighted more heavily. The result is the harmonic mean 2ab/(a + b), which is always less than (a + b)/2 when a ≠ b.",
+      "formulas": [
+        {
+          "id": "sdt",
+          "name": "Speed, distance, time",
+          "expression": "d = s × t",
+          "variables": [
+            { "symbol": "d", "meaning": "distance", "unit": "m or km" },
+            { "symbol": "s", "meaning": "speed", "unit": "m/s or km/h" },
+            { "symbol": "t", "meaning": "time", "unit": "s or h" }
+          ],
+          "example": "At 60 km/h for 2.5 h you cover 150 km."
+        },
+        {
+          "id": "kmh-ms",
+          "name": "Unit conversion",
+          "expression": "v (m/s) = v (km/h) × 5/18",
+          "variables": [{ "symbol": "v", "meaning": "speed" }],
+          "example": "90 km/h × 5/18 = 25 m/s."
+        },
+        {
+          "id": "avg-speed",
+          "name": "Average speed over two equal distances",
+          "expression": "v_avg = 2ab ÷ (a + b)",
+          "variables": [
+            { "symbol": "a", "meaning": "speed for the first half of the distance" },
+            { "symbol": "b", "meaning": "speed for the second half" }
+          ],
+          "example": "To a town at 40 km/h and back at 60 km/h: 2 × 40 × 60 ÷ 100 = 48 km/h."
+        }
+      ],
+      "examples": [
+        { "title": "Railway timetables", "body": "Operators compute running times from distances between stations and permitted line speeds, then add dwell time at platforms." },
+        { "title": "Overtaking safety", "body": "Passing a 15 m truck when you are only 10 km/h faster takes a long time: the gap you must close (truck length plus safety margins) closes at just 10 km/h, about 2.8 m/s." },
+        { "title": "Boats and streams", "body": "A boat that does 12 km/h in still water in a 3 km/h current moves at 15 km/h downstream and 9 km/h upstream." }
+      ],
+      "shortcuts": [
+        {
+          "id": "train-platform",
+          "name": "Trains crossing platforms and each other",
+          "normal": "Track the front and back of the train separately and work out when each passes each end.",
+          "shortcut": "Total distance = sum of the lengths that must clear each other. Speed = relative speed. Time = distance ÷ speed.",
+          "why": "The crossing starts when the fronts meet and ends when the backs separate, so the front must travel the combined length relative to the other object.",
+          "validWhen": "Speeds are constant and lengths are known. For a pole or a person, use length 0.",
+          "notWhen": "The train is accelerating or braking; then speed is not constant and kinematics equations are needed.",
+          "examples": [
+            "200 m train at 72 km/h (20 m/s) crosses a 300 m platform: 500 ÷ 20 = 25 s",
+            "Trains of 120 m and 180 m at 50 and 40 km/h in opposite directions: 300 m at 90 km/h = 25 m/s → 12 s",
+            "Same trains, same direction: 300 m at 10 km/h ≈ 2.78 m/s → 108 s"
+          ]
+        },
+        {
+          "id": "harmonic-average",
+          "name": "Average of two speeds over equal distances",
+          "normal": "Choose a distance, compute both times, add, then divide total distance by total time.",
+          "shortcut": "2ab/(a + b).",
+          "why": "Let each half be D. Time = D/a + D/b. Average = 2D ÷ (D/a + D/b) = 2ab/(a + b). D cancels.",
+          "validWhen": "The two DISTANCES are equal.",
+          "notWhen": "The two TIMES are equal; then the plain average (a + b)/2 is correct.",
+          "examples": ["30 and 60 km/h → 40 km/h", "40 and 60 km/h → 48 km/h", "Equal 1-hour spells at 40 and 60 km/h → 50 km/h"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Driving to work at 40 km/h and home at 60 km/h averages 50 km/h.", "fact": "You spend more time at the slower speed, so the average is 48 km/h." },
+        { "myth": "Two trains approaching each other at 80 km/h each meet as if one were stationary and the other moved at 80 km/h.", "fact": "The gap closes at 160 km/h, the sum of the speeds." }
+      ],
+      "questions": [
+        { "id": "arith-speed-distance:q1", "type": "numeric", "prompt": "Convert 54 km/h to m/s.", "answer": 15, "unit": "m/s", "explanation": "54 × 5/18 = 15 m/s.", "difficulty": 1 },
+        { "id": "arith-speed-distance:q2", "type": "numeric", "prompt": "A 150 m train travels at 54 km/h. How many seconds does it take to cross a 300 m platform?", "answer": 30, "unit": "s", "explanation": "Distance = 150 + 300 = 450 m. Speed = 15 m/s. Time = 450 ÷ 15 = 30 s.", "difficulty": 2 },
+        { "id": "arith-speed-distance:q3", "type": "numeric", "prompt": "A cyclist rides 12 km at 12 km/h and returns at 6 km/h. What is the average speed for the round trip, in km/h?", "answer": 8, "unit": "km/h", "explanation": "2 × 12 × 6 ÷ (12 + 6) = 144 ÷ 18 = 8 km/h. Check: 1 h out + 2 h back = 3 h for 24 km.", "difficulty": 2 },
+        { "id": "arith-speed-distance:q4", "type": "mcq", "prompt": "A boat goes 16 km/h downstream and 10 km/h upstream. What is the speed of the current?", "options": ["3 km/h", "6 km/h", "13 km/h", "26 km/h"], "answer": 0, "explanation": "Downstream = b + c, upstream = b − c. Subtracting: 2c = 6, so c = 3 km/h (and the boat's still-water speed is 13 km/h).", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "phys-newtons-laws", "type": "leads-to", "note": "Changing speed requires a force." },
+        { "id": "arith-percentages", "type": "related" },
+        { "id": "space-orbits", "type": "applies-in", "note": "Orbital speeds are distance ÷ time on a grand scale." }
+      ],
+      "advanced": "These problems assume constant speed. When speed varies, distance is the area under the speed–time graph, which calculus expresses as the integral d = ∫ v dt. For constant acceleration a from initial speed u, this gives d = ut + ½at².\n\nRelative velocity is a vector idea. For a boat crossing a river, the current and the boat's own velocity add as vectors, which is why a boat aimed straight across drifts downstream. Einstein's special relativity shows that simple addition of speeds is itself an approximation that fails as speeds approach the speed of light.",
+      "revision": [
+        "d = s × t; keep units consistent.",
+        "km/h × 5/18 = m/s.",
+        "Opposite directions: add speeds. Same direction: subtract.",
+        "Train + platform: add the lengths.",
+        "Equal distances: average speed = 2ab/(a + b).",
+        "Downstream b + c, upstream b − c."
+      ],
+      "sources": [
+        { "title": "OpenStax College Physics 2e, Ch. 2: Kinematics", "url": "https://openstax.org/details/books/college-physics-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "finance-compound-interest",
+      "subjectId": "finance",
+      "title": "Compound Interest and the Rule of 72",
+      "summary": "How interest on interest makes money (and debt) grow exponentially, with exam shortcuts and their honest limits.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["compound interest", "simple interest", "rule of 72", "investing", "loans", "exponential growth", "aptitude"],
+      "aliases": ["ci", "si", "interest"],
+      "whatIsIt": "Interest is the price of borrowing money. Simple interest is paid only on the original amount (the principal). Compound interest is paid on the principal plus all interest added so far, so each period's interest is larger than the last.\n\nCompounding is the reason savings grow slowly at first and then quickly, and why unpaid credit-card balances can spiral.",
+      "imagine": "Plant one seed that grows into a plant producing two seeds by next season. Plant those, and each produces two more. Year by year the field doubles, not because each plant works harder, but because new plants keep joining in. Interest that earns its own interest behaves the same way.",
+      "howItWorks": [
+        "Simple interest: SI = P × r × t ÷ 100. The amount grows by the same sum every year.",
+        "Compound interest (yearly): each year, multiply the amount by (1 + r/100). After t years: A = P(1 + r/100)ᵗ.",
+        "If interest is compounded n times per year, use rate r/n per period and nt periods: A = P(1 + r/(100n))ⁿᵗ.",
+        "Compound interest earned = A − P.",
+        "To estimate doubling time, divide 72 by the annual rate in %. At 8% a sum roughly doubles in 9 years."
+      ],
+      "whyItWorks": "Adding r% is the same as multiplying by (1 + r/100). Doing it t times in a row multiplies by that factor t times, which is the power (1 + r/100)ᵗ. That is exponential growth: equal time steps multiply the amount by equal factors.\n\nThe rule of 72 comes from solving (1 + r/100)ᵗ = 2. Taking logarithms, t = ln 2 ÷ ln(1 + r/100). For small rates ln(1 + x) ≈ x, giving t ≈ 69.3/r. The number 72 is used instead because it fits typical rates of 6–10% better and has many divisors.",
+      "formulas": [
+        {
+          "id": "simple-interest",
+          "name": "Simple interest",
+          "expression": "SI = P × r × t ÷ 100",
+          "variables": [
+            { "symbol": "P", "meaning": "principal", "unit": "₹" },
+            { "symbol": "r", "meaning": "annual interest rate", "unit": "%" },
+            { "symbol": "t", "meaning": "time", "unit": "years" }
+          ]
+        },
+        {
+          "id": "compound-amount",
+          "name": "Compound amount",
+          "expression": "A = P × (1 + r/(100n))^(n × t)",
+          "variables": [
+            { "symbol": "A", "meaning": "amount after t years", "unit": "₹" },
+            { "symbol": "P", "meaning": "principal", "unit": "₹" },
+            { "symbol": "r", "meaning": "annual rate", "unit": "%" },
+            { "symbol": "n", "meaning": "compounding periods per year (1 yearly, 2 half-yearly, 4 quarterly, 12 monthly)" },
+            { "symbol": "t", "meaning": "time", "unit": "years" }
+          ],
+          "example": "₹10 000 at 10% yearly for 2 years: 10 000 × 1.1² = ₹12 100."
+        },
+        {
+          "id": "ci-si-diff",
+          "name": "CI − SI for 2 years",
+          "expression": "CI − SI = P × (r/100)²",
+          "variables": [
+            { "symbol": "P", "meaning": "principal" },
+            { "symbol": "r", "meaning": "annual rate, compounded yearly", "unit": "%" }
+          ],
+          "example": "₹10 000 at 10%: 10 000 × 0.01 = ₹100."
+        }
+      ],
+      "examples": [
+        { "title": "Long-term saving", "body": "₹1 lakh at 8% compounded yearly grows to about ₹4.66 lakh in 20 years (1.08²⁰ ≈ 4.661). With simple interest it would reach only ₹2.6 lakh." },
+        { "title": "Credit-card debt", "body": "Card interest often runs at 3–4% per month. At 3% monthly, a balance roughly doubles in about two years if unpaid: (1.03)²⁴ ≈ 2.03." },
+        { "title": "Inflation", "body": "Prices compound too. At 6% inflation, prices double in about 12 years, so ₹100 then buys what ₹50 buys today." }
+      ],
+      "shortcuts": [
+        {
+          "id": "rule-72",
+          "name": "Rule of 72",
+          "normal": "Solve (1 + r/100)ᵗ = 2 with logarithms: t = log 2 ÷ log(1 + r/100).",
+          "shortcut": "Doubling time ≈ 72 ÷ r years.",
+          "why": "ln 2 ≈ 0.693 and ln(1 + x) ≈ x for small x, giving ≈ 69.3/r; 72 corrects for the approximation at common rates and divides neatly by 2, 3, 4, 6, 8, 9 and 12.",
+          "validWhen": "Annual compounding at rates roughly 4–15%. At 8% it predicts 9 years; the exact answer is about 9.01.",
+          "notWhen": "Very high rates (at 50% it predicts 1.44 years; the exact is about 1.71) or when you need an exact figure for a contract or exam answer.",
+          "examples": ["6% → 72/6 = 12 years (exact 11.9)", "9% → 8 years (exact 8.04)", "12% → 6 years (exact 6.12)"]
+        },
+        {
+          "id": "ci-minus-si",
+          "name": "Difference between CI and SI",
+          "normal": "Compute CI and SI separately and subtract.",
+          "shortcut": "2 years: P(r/100)². 3 years: P(r/100)²(3 + r/100).",
+          "why": "Over 2 years, CI = P(2r/100 + r²/100²) and SI = 2Pr/100, so the difference is the interest-on-interest term P(r/100)².",
+          "validWhen": "Interest is compounded yearly and the question asks for the difference.",
+          "notWhen": "Compounding is half-yearly or quarterly; then use the full formula with adjusted periods.",
+          "examples": ["₹5 000 at 8% for 2 years: 5 000 × 0.0064 = ₹32", "₹20 000 at 5% for 2 years: 20 000 × 0.0025 = ₹50", "₹8 000 at 10% for 3 years: 8 000 × 0.01 × 3.1 = ₹248"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "12% per year compounded monthly is the same as 12% compounded yearly.", "fact": "Monthly compounding at 1% per month gives (1.01)¹² ≈ 1.1268, an effective 12.68% per year." },
+        { "myth": "Doubling the time doubles the interest earned.", "fact": "With compounding, interest in the second period is larger than in the first, so doubling the time more than doubles the interest." },
+        { "myth": "The rule of 72 is exact.", "fact": "It is an approximation, good for common rates and poor for very high ones." }
+      ],
+      "questions": [
+        { "id": "finance-compound-interest:q1", "type": "numeric", "prompt": "₹10 000 is invested at 10% per year compounded yearly. What is the amount after 2 years, in rupees?", "answer": 12100, "unit": "₹", "explanation": "10 000 × 1.1 × 1.1 = 12 100.", "difficulty": 1 },
+        { "id": "finance-compound-interest:q2", "type": "numeric", "prompt": "Find the difference between compound and simple interest on ₹15 000 at 4% for 2 years (compounded yearly), in rupees.", "answer": 24, "unit": "₹", "explanation": "P(r/100)² = 15 000 × 0.04² = 15 000 × 0.0016 = 24.", "difficulty": 2 },
+        { "id": "finance-compound-interest:q3", "type": "mcq", "prompt": "Using the rule of 72, roughly how long does money take to double at 6% per year?", "options": ["6 years", "12 years", "18 years", "72 years"], "answer": 1, "explanation": "72 ÷ 6 = 12 years. The exact value is about 11.9 years.", "difficulty": 1 },
+        { "id": "finance-compound-interest:q4", "type": "truefalse", "prompt": "At the same nominal annual rate, more frequent compounding gives a larger final amount.", "answer": true, "explanation": "Interest starts earning interest sooner. The effect grows with the rate and the time, though it has a limit (continuous compounding, eʳᵗ).", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "arith-percentages", "type": "prerequisite", "note": "Compounding is repeated percentage change." },
+        { "id": "mind-memory-spacing", "type": "related", "note": "Spaced-repetition intervals also grow by a multiplying factor." },
+        { "id": "cs-binary", "type": "related", "note": "Doubling is exponential growth in base 2." }
+      ],
+      "advanced": "As compounding becomes more frequent, (1 + r/n)ⁿ approaches eʳ, where e ≈ 2.71828. This continuous compounding gives A = Pe^(rt), with r as a decimal. The constant e was first found by Jacob Bernoulli in the 1680s while studying exactly this question.\n\nReal investment returns vary year to year. Then the right summary is the geometric mean return, not the arithmetic mean: +50% then −50% averages 0% arithmetically but leaves you with 75% of your money. Inflation must also be subtracted to find real growth: real rate ≈ nominal rate − inflation rate (exactly, (1 + nominal)/(1 + inflation) − 1).",
+      "revision": [
+        "SI = Prt/100; grows by the same amount each year.",
+        "A = P(1 + r/100)ᵗ for yearly compounding.",
+        "More frequent compounding → slightly more growth.",
+        "Rule of 72: doubling time ≈ 72/r.",
+        "CI − SI (2 years) = P(r/100)².",
+        "Debts compound too; high monthly rates double balances quickly."
+      ],
+      "sources": [
+        { "title": "OpenStax Contemporary Mathematics, Ch. 6: Money Management", "url": "https://openstax.org/details/books/contemporary-mathematics", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

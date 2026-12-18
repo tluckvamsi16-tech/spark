@@ -1,0 +1,589 @@
+{
+  "packId": "core-aptitude",
+  "version": 1,
+  "title": "Competitive Aptitude Essentials",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "arith-ratio",
+      "subjectId": "arithmetic",
+      "title": "Ratio and Proportion",
+      "summary": "Compare quantities, share things fairly, scale recipes and maps, and spot when two quantities rise together or work against each other.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": ["ratio", "proportion", "direct proportion", "inverse proportion", "unitary method", "aptitude"],
+      "aliases": ["ratios", "proportions", "share in ratio", "variation"],
+      "whatIsIt": "A ratio compares two or more quantities of the same kind: 3 : 5 means “3 parts of one for every 5 parts of the other”. A proportion says two ratios are equal, such as 3 : 5 = 6 : 10.\n\nRatios let you share fairly, scale up a recipe, read map scales and mix materials such as concrete in the right amounts.",
+      "imagine": "A recipe uses 2 cups of rice for every 3 cups of water. For a party you triple it: 6 cups of rice, 9 cups of water. The amounts change, but the relationship between them, the ratio, stays the same. That fixed relationship is what a ratio captures.",
+      "howItWorks": [
+        "Write a ratio a : b. It can be simplified like a fraction: 12 : 18 = 2 : 3.",
+        "To share a total in the ratio a : b, add the parts (a + b), find one part (total ÷ (a + b)), then multiply.",
+        "In a proportion a : b = c : d, cross-multiply: a × d = b × c. This finds any one missing value.",
+        "Direct proportion: both quantities change by the same factor (twice the petrol, twice the cost).",
+        "Inverse proportion: one doubles as the other halves (twice the workers, half the days), so their product stays constant.",
+        "To combine A : B and B : C, make the B terms equal, then read off A : B : C."
+      ],
+      "whyItWorks": "A ratio a : b is the fraction a/b in disguise, so ratio rules are fraction rules. Multiplying both terms by the same number gives an equivalent fraction, which is why 2 : 3 = 6 : 9. Cross-multiplication works because a/b = c/d becomes ad = bc when you multiply both sides by bd.\n\nInverse proportion holds when the total “amount of work” is fixed: 6 workers × 10 days = 60 worker-days, and 15 workers need 60 ÷ 15 = 4 days.",
+      "formulas": [
+        { "id": "share", "name": "Sharing in a ratio", "expression": "share of A = total × a ÷ (a + b)", "variables": [ { "symbol": "a, b", "meaning": "ratio parts" }, { "symbol": "total", "meaning": "amount being shared" } ], "example": "₹1 200 in the ratio 3 : 5: one part = 150, so ₹450 and ₹750." },
+        { "id": "cross", "name": "Proportion (cross-multiplication)", "expression": "a : b = c : d  ⇒  a × d = b × c", "variables": [ { "symbol": "a, b, c, d", "meaning": "the four terms; any one can be the unknown" } ], "example": "x : 15 = 4 : 12 → 12x = 60 → x = 5." },
+        { "id": "inverse", "name": "Inverse proportion", "expression": "x₁ × y₁ = x₂ × y₂", "variables": [ { "symbol": "x, y", "meaning": "quantities that vary inversely, e.g. workers and days" } ], "example": "6 workers × 10 days = 15 workers × 4 days." }
+      ],
+      "examples": [
+        { "title": "Map scales", "body": "A scale of 1 : 50 000 means 1 cm on the map is 50 000 cm (0.5 km) on the ground, so 6 cm on the map is 3 km." },
+        { "title": "Concrete mixes", "body": "A traditional nominal mix of 1 : 2 : 4 means one part cement, two parts sand and four parts gravel by volume." },
+        { "title": "Gears", "body": "A 40-tooth gear driving a 10-tooth gear turns it 4 times per revolution: a 4 : 1 speed ratio, traded for a quarter of the turning force." }
+      ],
+      "shortcuts": [
+        {
+          "id": "combine-ratios",
+          "name": "Combining two ratios",
+          "normal": "Convert each ratio into fractions of a common whole and compare.",
+          "shortcut": "Make the shared term equal by multiplying each ratio. A : B = 2 : 3 and B : C = 4 : 5 → (×4) 8 : 12 and (×3) 12 : 15 → A : B : C = 8 : 12 : 15.",
+          "why": "Multiplying both terms of a ratio by the same number doesn’t change it, so you can choose multipliers that make B match.",
+          "validWhen": "Two ratios share a common quantity.",
+          "notWhen": "The ratios refer to different totals or different units that can't be compared.",
+          "examples": ["A:B = 2:3, B:C = 4:5 → A:C = 8:15", "A:B = 1:2, B:C = 3:4 → 3:6:8"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Adding the same number to both terms keeps the ratio the same.", "fact": "2 : 3 becomes 3 : 4 if you add 1 to each, a different ratio. Only multiplying or dividing both terms preserves it." },
+        { "myth": "More workers always means proportionally faster work.", "fact": "Inverse proportion is a model that assumes everyone works equally and nobody gets in each other's way. Real projects often slow down when crowded." }
+      ],
+      "questions": [
+        { "id": "arith-ratio:q1", "type": "numeric", "prompt": "₹1 200 is shared in the ratio 3 : 5. What is the larger share, in rupees?", "answer": 750, "unit": "₹", "explanation": "8 parts = 1 200, so 1 part = 150. Larger share = 5 × 150 = 750.", "difficulty": 1 },
+        { "id": "arith-ratio:q2", "type": "numeric", "prompt": "6 workers finish a job in 10 days. How many days would 15 workers take, working at the same rate?", "answer": 4, "unit": "days", "explanation": "Inverse proportion: 6 × 10 = 60 worker-days; 60 ÷ 15 = 4 days.", "difficulty": 1 },
+        { "id": "arith-ratio:q3", "type": "mcq", "prompt": "A : B = 2 : 3 and B : C = 4 : 5. What is A : C?", "options": ["8 : 15", "2 : 5", "6 : 5", "4 : 3"], "answer": 0, "explanation": "Make B equal: 8 : 12 and 12 : 15, so A : C = 8 : 15.", "difficulty": 2 },
+        { "id": "arith-ratio:q4", "type": "numeric", "prompt": "Find x if x : 15 = 4 : 12.", "answer": 5, "explanation": "Cross-multiply: 12x = 60, x = 5.", "difficulty": 1 },
+        { "id": "arith-ratio:q5", "type": "truefalse", "prompt": "Adding 5 to both terms of 2 : 3 gives an equivalent ratio.", "answer": false, "explanation": "7 : 8 ≠ 2 : 3. Only multiplying or dividing both terms keeps a ratio the same.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "arith-percentages", "type": "prerequisite" },
+        { "id": "arith-time-work", "type": "leads-to", "note": "Workers and days are inversely proportional." },
+        { "id": "arith-averages-mixtures", "type": "leads-to" },
+        { "id": "mfg-cement-concrete", "type": "applies-in", "note": "Concrete mixes are ratios." }
+      ],
+      "advanced": "Proportion is a special case of variation. Direct variation is y = kx; inverse variation is y = k/x; joint variation combines them, such as y = kxz/w. Many physical laws have this form: Ohm's law (I = V/R) makes current directly proportional to voltage and inversely proportional to resistance.\n\nThe golden ratio φ ≈ 1.618 is the ratio a : b for which (a + b) : a = a : b. It appears in the limit of consecutive Fibonacci numbers, though many popular claims about it appearing in art and nature are exaggerated.",
+      "revision": [
+        "Ratio = comparison; simplify like a fraction.",
+        "Share: one part = total ÷ sum of parts.",
+        "Proportion: cross-multiply, ad = bc.",
+        "Direct: both scale together. Inverse: product constant.",
+        "Combine ratios by matching the shared term."
+      ],
+      "sources": [ { "title": "OpenStax Prealgebra 2e, Ch. 8.6: Solve Proportion and Similar Figure Applications", "url": "https://openstax.org/details/books/prealgebra-2e", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "arith-profit-loss",
+      "subjectId": "arithmetic",
+      "title": "Profit, Loss and Discount",
+      "summary": "Cost price, selling price, marked price and discounts, and the classic exam traps hidden in them.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": ["profit", "loss", "discount", "cost price", "selling price", "marked price", "aptitude", "shopping"],
+      "aliases": ["profit and loss", "cp sp", "discounts", "mark up"],
+      "whatIsIt": "Cost price (CP) is what a seller pays; selling price (SP) is what the buyer pays. If SP is more than CP, the difference is profit; if less, it is a loss. Marked price (MP) is the price on the label; a discount is a reduction from the marked price.\n\nProfit and loss percentages are always calculated on the cost price; discount percentages are always calculated on the marked price.",
+      "imagine": "A fruit seller buys mangoes for ₹80 a kilo and sells them for ₹100. He gains ₹20 on every ₹80 he spent: 25% profit. To a buyer, the ₹20 is 20% of what they paid, but the seller measures profit against his own cost.",
+      "howItWorks": [
+        "Profit = SP − CP; loss = CP − SP.",
+        "Profit % = profit ÷ CP × 100. Loss % = loss ÷ CP × 100.",
+        "SP = CP × (100 + profit%) ÷ 100, or CP × (100 − loss%) ÷ 100.",
+        "Discount = MP − SP; discount % = discount ÷ MP × 100.",
+        "Two successive discounts of a% and b% equal a single discount of a + b − ab/100 percent.",
+        "If two items sell at the same price, one at x% profit and one at x% loss, the overall result is always a loss of x²/100 percent."
+      ],
+      "whyItWorks": "Percentages need a base. Profit is a return on money spent, so it is measured against the cost. Discount is a reduction from the label, so it is measured against the marked price. Mixing the bases is the most common exam error.\n\nThe equal-price trap works because the profitable item had the smaller cost and the loss-making item the larger one, so the loss is a percentage of a bigger base. With SP = 99 for both at 10%: costs are 90 and 110, total 200, revenue 198, a 1% loss.",
+      "formulas": [
+        { "id": "profit-pct", "name": "Profit percentage", "expression": "profit % = (SP − CP) ÷ CP × 100", "variables": [ { "symbol": "SP", "meaning": "selling price", "unit": "₹" }, { "symbol": "CP", "meaning": "cost price", "unit": "₹" } ], "example": "CP 800, SP 1000: 200 ÷ 800 × 100 = 25%." },
+        { "id": "discount", "name": "Price after discount", "expression": "SP = MP × (100 − d) ÷ 100", "variables": [ { "symbol": "MP", "meaning": "marked (label) price", "unit": "₹" }, { "symbol": "d", "meaning": "discount", "unit": "%" } ], "example": "MP 2000 with 15% off: 2000 × 0.85 = ₹1 700." },
+        { "id": "same-sp", "name": "Same SP, x% profit and x% loss", "expression": "overall loss % = x² ÷ 100", "variables": [ { "symbol": "x", "meaning": "the equal profit and loss percentage" } ], "example": "10% each way → 1% overall loss." }
+      ],
+      "examples": [
+        { "title": "Festival sales", "body": "“Flat 50% + extra 20% off” is a 60% discount in total, not 70%: 50 + 20 − (50 × 20)/100 = 60." },
+        { "title": "Small businesses", "body": "A shop that wants 25% profit on an item costing ₹400 must sell it at ₹500, so marking it at ₹625 leaves room for a 20% discount." },
+        { "title": "Dishonest scales", "body": "A trader who sells 900 g while charging for 1 kg at cost price makes a hidden profit of 100 ÷ 900 ≈ 11.1%." }
+      ],
+      "shortcuts": [
+        {
+          "id": "successive-discount",
+          "name": "Successive discounts",
+          "normal": "Apply each discount in turn: 1000 → 800 → 720, then compare with 1000.",
+          "shortcut": "Single equivalent discount = a + b − ab/100. 20% then 10% → 20 + 10 − 2 = 28%.",
+          "why": "Multiplying by (1 − a/100)(1 − b/100) = 1 − (a + b − ab/100)/100.",
+          "validWhen": "Discounts are applied one after another on the reduced price.",
+          "notWhen": "Both discounts are applied to the original price, in which case they simply add.",
+          "examples": ["50% + 20% → 60%", "25% + 20% → 40%", "10% + 10% → 19%"]
+        },
+        {
+          "id": "false-weight",
+          "name": "Dishonest dealer",
+          "normal": "Work out cost and revenue per kilogram, then the profit percentage.",
+          "shortcut": "Profit % = shortfall ÷ (true weight − shortfall) × 100. Selling 900 g as 1 kg: 100 ÷ 900 × 100 ≈ 11.1%.",
+          "why": "He pays for 900 g but receives the price of 1000 g: gain 100 on a cost of 900.",
+          "validWhen": "Goods are sold at cost price but with a short weight.",
+          "notWhen": "The dealer also changes the price; then combine the two effects with the successive-change rule.",
+          "examples": ["800 g for 1 kg → 200/800 = 25%", "950 g for 1 kg → 50/950 ≈ 5.26%"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Profit % is calculated on the selling price.", "fact": "Profit % is on the cost price. ₹20 profit on a ₹80 cost is 25%, not 20%." },
+        { "myth": "Two discounts of 50% make something free.", "fact": "50% off, then 50% off the new price, leaves 25% of the original: a 75% discount." },
+        { "myth": "Selling two items at the same price, one at 10% profit and one at 10% loss, breaks even.", "fact": "There is always an overall loss of x²/100 percent: 1% here." }
+      ],
+      "questions": [
+        { "id": "arith-profit-loss:q1", "type": "numeric", "prompt": "An item bought for ₹800 is sold for ₹1 000. What is the profit percentage?", "answer": 25, "unit": "%", "explanation": "Profit 200 ÷ CP 800 × 100 = 25%.", "difficulty": 1 },
+        { "id": "arith-profit-loss:q2", "type": "numeric", "prompt": "A jacket marked ₹2 000 is sold at a 15% discount. What is the selling price, in rupees?", "answer": 1700, "unit": "₹", "explanation": "2 000 × 0.85 = 1 700.", "difficulty": 1 },
+        { "id": "arith-profit-loss:q3", "type": "mcq", "prompt": "Two phones are each sold for ₹9 900. One gives 10% profit, the other 10% loss. What is the overall result?", "options": ["No profit, no loss", "1% loss", "1% profit", "10% loss"], "answer": 1, "explanation": "Same SP, x% gain and loss → x²/100 = 1% loss. Check: CPs are 9 000 and 11 000 (total 20 000); revenue 19 800.", "difficulty": 2 },
+        { "id": "arith-profit-loss:q4", "type": "numeric", "prompt": "A shopkeeper sells at cost price but uses a 900 g weight for 1 kg. What is his profit percentage (2 decimal places)?", "answer": 11.11, "tolerance": 0.01, "unit": "%", "explanation": "Gain 100 g on 900 g: 100 ÷ 900 × 100 ≈ 11.11%.", "difficulty": 3 },
+        { "id": "arith-profit-loss:q5", "type": "numeric", "prompt": "What single discount equals successive discounts of 20% and 10%?", "answer": 28, "unit": "%", "explanation": "20 + 10 − (20 × 10)/100 = 28%.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "arith-percentages", "type": "prerequisite" },
+        { "id": "finance-compound-interest", "type": "related" },
+        { "id": "psych-biases", "type": "related", "note": "Shops use anchoring with “was” prices." }
+      ],
+      "advanced": "Businesses distinguish markup (profit as a percentage of cost) from margin (profit as a percentage of selling price). A 25% markup is a 20% margin, because 25/125 = 20%. Confusing the two is a common error in real pricing.\n\nIn economics, the price that maximises total profit depends on how demand responds to price (price elasticity), not just on cost. Lower prices can increase profit if the extra sales more than make up for the thinner margin per item.",
+      "revision": [
+        "Profit/loss % → on CP. Discount % → on MP.",
+        "SP = CP × (100 ± p)/100.",
+        "Successive discounts: a + b − ab/100.",
+        "Same SP, ±x% → overall loss x²/100 %.",
+        "False weight: shortfall ÷ (true − shortfall)."
+      ],
+      "sources": [ { "title": "OpenStax Contemporary Mathematics, Ch. 6: Money Management (discounts and markups)", "url": "https://openstax.org/details/books/contemporary-mathematics", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "arith-time-work",
+      "subjectId": "arithmetic",
+      "title": "Time and Work, Pipes and Cisterns",
+      "summary": "Rates add up: how long teams take together, how leaks slow a tank, and the LCM trick that removes the fractions.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["time and work", "pipes and cisterns", "rate", "efficiency", "lcm method", "aptitude"],
+      "aliases": ["work problems", "pipes", "tank filling", "man days"],
+      "whatIsIt": "Time-and-work problems ask how long a job takes when people or machines work at different speeds. Pipes-and-cisterns problems are the same idea with water: inlet pipes fill a tank, outlets or leaks empty it.\n\nThe key idea is the rate: the fraction of the job done per unit of time.",
+      "imagine": "Painting a wall alone takes Asha 10 days, so each day she paints 1/10 of it. Ravi takes 15 days: 1/15 a day. Working together, each day they paint 1/10 + 1/15 = 1/6 of the wall, so the job takes 6 days.",
+      "howItWorks": [
+        "If a person finishes a job in a days, their rate is 1/a of the job per day.",
+        "Rates of people working together add: 1/a + 1/b.",
+        "Time together = 1 ÷ (sum of rates). For two workers this is ab ÷ (a + b).",
+        "An outlet or leak has a negative rate: inlet 1/a, leak 1/b → net 1/a − 1/b.",
+        "LCM method: call the total work the LCM of the times; each worker's rate becomes a whole number of units per day.",
+        "Man-days: workers × days (× hours) needed for a fixed job stays constant, so M₁D₁ = M₂D₂."
+      ],
+      "whyItWorks": "Work done = rate × time, just like distance = speed × time. When people work simultaneously, the amounts they complete each day add, so their rates add. The time to complete one whole job is then the reciprocal of the total rate.\n\nThe LCM method works because choosing the total work as a common multiple of everyone's times makes every rate a whole number, so you can add and divide without fractions.",
+      "formulas": [
+        { "id": "together", "name": "Two workers together", "expression": "T = a × b ÷ (a + b)", "variables": [ { "symbol": "a, b", "meaning": "times taken alone", "unit": "days" }, { "symbol": "T", "meaning": "time together", "unit": "days" } ], "example": "10 and 15 days → 150 ÷ 25 = 6 days." },
+        { "id": "leak", "name": "Inlet with a leak", "expression": "T = a × b ÷ (b − a)", "variables": [ { "symbol": "a", "meaning": "time for the inlet to fill alone", "unit": "h" }, { "symbol": "b", "meaning": "time for the leak to empty a full tank (b > a)", "unit": "h" } ], "example": "4 h inlet, 12 h leak → 48 ÷ 8 = 6 h." },
+        { "id": "man-days", "name": "Man-days rule", "expression": "M₁ × D₁ ÷ W₁ = M₂ × D₂ ÷ W₂", "variables": [ { "symbol": "M", "meaning": "number of workers" }, { "symbol": "D", "meaning": "days" }, { "symbol": "W", "meaning": "amount of work" } ], "example": "10 workers, 12 days → 15 workers need 8 days for the same job." }
+      ],
+      "examples": [
+        { "title": "Project planning", "body": "Managers estimate staffing with person-days, but real teams lose efficiency to coordination, as a classic software-engineering observation, Brooks's law, warns: adding people to a late project can make it later." },
+        { "title": "Water tanks", "body": "An overhead tank with a slow leak may still fill, just more slowly; if the leak's rate exceeds the inlet's, it never fills at all." }
+      ],
+      "shortcuts": [
+        {
+          "id": "lcm-method",
+          "name": "LCM method",
+          "normal": "Add fractions: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, then invert.",
+          "shortcut": "Let total work = LCM(10, 15) = 30 units. A does 3 units/day, B does 2, together 5 → 30 ÷ 5 = 6 days.",
+          "why": "Choosing a common multiple turns every rate into a whole number of units.",
+          "validWhen": "Several workers or pipes with known individual times, especially three or more.",
+          "notWhen": "The problem gives rates directly as amounts per day (litres, metres); just use them.",
+          "examples": ["12 and 24 days: 24 units; 2 + 1 = 3/day → 8 days", "A 6, B 12, C 4 days: 12 units; 2 + 1 + 3 = 6/day → 2 days"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Two people taking 10 and 15 days together take 12.5 days (the average).", "fact": "Working together is faster than either alone: 6 days." },
+        { "myth": "A leaking tank never fills.", "fact": "It fills, more slowly, as long as the inlet's rate is greater than the leak's." }
+      ],
+      "questions": [
+        { "id": "arith-time-work:q1", "type": "numeric", "prompt": "A can do a job in 12 days and B in 24 days. How many days do they take together?", "answer": 8, "unit": "days", "explanation": "12 × 24 ÷ 36 = 8. LCM view: 24 units; 2 + 1 = 3 per day.", "difficulty": 1 },
+        { "id": "arith-time-work:q2", "type": "numeric", "prompt": "A pipe fills a tank in 4 hours; a leak empties it in 12 hours. How long does the tank take to fill with both?", "answer": 6, "unit": "hours", "explanation": "1/4 − 1/12 = 1/6 per hour, so 6 hours.", "difficulty": 2 },
+        { "id": "arith-time-work:q3", "type": "numeric", "prompt": "10 workers finish a job in 12 days. How many days would 15 workers take?", "answer": 8, "unit": "days", "explanation": "120 worker-days ÷ 15 = 8 days.", "difficulty": 1 },
+        { "id": "arith-time-work:q4", "type": "numeric", "prompt": "A works twice as fast as B. Together they finish in 10 days. How many days would A take alone?", "answer": 15, "unit": "days", "explanation": "Rates 2x and x; 3x = 1/10 so x = 1/30; A's rate = 1/15 → 15 days.", "difficulty": 3 },
+        { "id": "arith-time-work:q5", "type": "truefalse", "prompt": "Two people who each take 6 days alone will take 3 days together.", "answer": true, "explanation": "1/6 + 1/6 = 1/3 per day → 3 days.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "arith-ratio", "type": "prerequisite" },
+        { "id": "arith-speed-distance", "type": "related", "note": "Same structure: amount = rate × time." },
+        { "id": "phys-ohms-law", "type": "related", "note": "Combining rates is like combining resistors in parallel." }
+      ],
+      "advanced": "The together formula ab/(a + b) has the same form as two resistors in parallel, R₁R₂/(R₁ + R₂), and the average-speed formula 2ab/(a + b) is twice it. All three come from adding reciprocals: rates, conductances, and time per unit distance. Recognising the shared structure turns three topics into one.\n\nFor n workers, total time is 1 ÷ Σ(1/tᵢ), which is the harmonic mean of the individual times divided by n.",
+      "revision": [
+        "Rate = 1/time; rates add.",
+        "Two together: ab/(a + b).",
+        "Inlet with leak: ab/(b − a).",
+        "LCM method avoids fractions.",
+        "Man-days stay constant for a fixed job."
+      ],
+      "sources": [ { "title": "OpenStax Elementary Algebra 2e, Ch. 8.7: Solve Uniform Motion and Work Applications", "url": "https://openstax.org/details/books/elementary-algebra-2e", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "arith-averages-mixtures",
+      "subjectId": "arithmetic",
+      "title": "Averages, Mixtures and Alligation",
+      "summary": "What an average really is, how combined groups average out, and the cross-diagram trick for mixing two prices or strengths.",
+      "level": "intermediate",
+      "minutes": 11,
+      "tags": ["average", "mean", "weighted average", "mixture", "alligation", "aptitude"],
+      "aliases": ["averages", "alligation", "mixtures", "mean"],
+      "whatIsIt": "The average (arithmetic mean) of a set of numbers is their total divided by how many there are. A weighted average gives some values more importance than others, such as the average marks of two classes of different sizes.\n\nAlligation is a shortcut for mixing two ingredients of different prices or strengths to get a mixture with a target value.",
+      "imagine": "Pour all the water from five glasses into one jug, then share it out equally again. The amount each glass ends up with is the average. Nothing is lost or gained; it is just levelled out.",
+      "howItWorks": [
+        "Average = sum of values ÷ number of values. So sum = average × count.",
+        "Adding or removing an item: work with totals, not averages.",
+        "Weighted average = Σ(value × weight) ÷ Σ(weight).",
+        "Deviation method: guess an average, average the deviations from it, and add the correction.",
+        "Alligation: to mix a cheap item (c₁) and a dear item (c₂) into a mixture worth m, use them in the ratio (c₂ − m) : (m − c₁)."
+      ],
+      "whyItWorks": "Averages are totals in disguise, which is why problems that change the group are solved by recalculating totals.\n\nAlligation is a balance. If you mix x kg at c₁ with y kg at c₂ to get price m, the money must add up: x·c₁ + y·c₂ = (x + y)·m. Rearranging gives x(m − c₁) = y(c₂ − m), so x : y = (c₂ − m) : (m − c₁). The ingredient closer in value to the mixture is needed in larger quantity.",
+      "formulas": [
+        { "id": "mean", "name": "Average", "expression": "average = sum ÷ count", "variables": [ { "symbol": "sum", "meaning": "total of all values" }, { "symbol": "count", "meaning": "number of values" } ], "example": "4, 8, 12, 16, 20 → 60 ÷ 5 = 12." },
+        { "id": "weighted", "name": "Weighted average", "expression": "(n₁a₁ + n₂a₂) ÷ (n₁ + n₂)", "variables": [ { "symbol": "n₁, n₂", "meaning": "group sizes" }, { "symbol": "a₁, a₂", "meaning": "group averages" } ], "example": "20 students averaging 50 and 30 averaging 60 → 2800 ÷ 50 = 56." },
+        { "id": "alligation", "name": "Alligation rule", "expression": "cheap : dear = (c₂ − m) : (m − c₁)", "variables": [ { "symbol": "c₁, c₂", "meaning": "cheaper and dearer prices" }, { "symbol": "m", "meaning": "price of the mixture (between them)" } ], "example": "₹40 and ₹70 to make ₹50 → 20 : 10 = 2 : 1." }
+      ],
+      "examples": [
+        { "title": "Exam results", "body": "A school's overall average must weight each class by its size; simply averaging the class averages can mislead badly when classes differ in size." },
+        { "title": "Fuel blends", "body": "Mixing petrol with ethanol to reach a target blend percentage is an alligation problem." },
+        { "title": "Cricket", "body": "A batting average is total runs divided by the number of times out, which is why not-out innings can raise it." }
+      ],
+      "shortcuts": [
+        {
+          "id": "deviation",
+          "name": "Assumed mean (deviation method)",
+          "normal": "Add all the numbers and divide.",
+          "shortcut": "Guess a convenient average, write each value's deviation from it, average the deviations, and add that to the guess. For 47, 52, 49, 55, 47: guess 50; deviations −3, +2, −1, +5, −3 sum to 0, so the average is 50.",
+          "why": "Average of (xᵢ − g) = average of xᵢ − g, so average = g + average deviation.",
+          "validWhen": "Values cluster around a round number.",
+          "notWhen": "Values are spread widely; plain addition is just as fast.",
+          "examples": ["98, 101, 103, 102 → guess 100: (−2 + 1 + 3 + 2)/4 = 1 → 101", "248, 252, 255 → guess 250: (−2 + 2 + 5)/3 = 5/3 → 251.67"]
+        },
+        {
+          "id": "alligation-cross",
+          "name": "Alligation cross",
+          "normal": "Set up x·c₁ + y·c₂ = (x + y)·m and solve.",
+          "shortcut": "Write c₁ and c₂ at the top, m in the middle; subtract diagonally. Cheap gets (c₂ − m), dear gets (m − c₁).",
+          "why": "It is the rearranged balance equation x(m − c₁) = y(c₂ − m).",
+          "validWhen": "Exactly two ingredients and the mixture value lies between them.",
+          "notWhen": "Three or more ingredients without extra conditions, as there are many possible answers.",
+          "examples": ["₹40 & ₹70 → ₹50: 2 : 1", "20% & 50% solutions → 30%: 2 : 1"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "The average of two group averages is the overall average.", "fact": "Only if the groups are the same size. Otherwise weight each average by its group size." },
+        { "myth": "In a mixture, you need equal amounts to get the middle value.", "fact": "Equal amounts give exactly the midpoint; any other target needs more of the closer ingredient." }
+      ],
+      "questions": [
+        { "id": "arith-averages-mixtures:q1", "type": "numeric", "prompt": "Find the average of 4, 8, 12, 16 and 20.", "answer": 12, "explanation": "Sum 60 ÷ 5 = 12.", "difficulty": 1 },
+        { "id": "arith-averages-mixtures:q2", "type": "numeric", "prompt": "20 students average 50 marks and 30 students average 60 marks. What is the average of all 50 students?", "answer": 56, "explanation": "(20 × 50 + 30 × 60) ÷ 50 = 2 800 ÷ 50 = 56.", "difficulty": 2 },
+        { "id": "arith-averages-mixtures:q3", "type": "mcq", "prompt": "In what ratio must rice at ₹40/kg and ₹70/kg be mixed to get rice worth ₹50/kg?", "options": ["2 : 1", "1 : 2", "4 : 7", "1 : 1"], "answer": 0, "explanation": "Cheap : dear = (70 − 50) : (50 − 40) = 20 : 10 = 2 : 1.", "difficulty": 2 },
+        { "id": "arith-averages-mixtures:q4", "type": "numeric", "prompt": "The average of 5 numbers is 30. One is removed and the average of the rest is 28. What number was removed?", "answer": 38, "explanation": "Totals: 150 − 4 × 28 = 150 − 112 = 38.", "difficulty": 2 },
+        { "id": "arith-averages-mixtures:q5", "type": "truefalse", "prompt": "The overall average of two groups always equals the average of the two group averages.", "answer": false, "explanation": "It is a weighted average; it equals the simple average only when the groups are the same size.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "arith-ratio", "type": "prerequisite" },
+        { "id": "sci-scientific-method", "type": "related", "note": "Averages summarise experimental data." },
+        { "id": "arith-speed-distance", "type": "related", "note": "Average speed is a weighted average." }
+      ],
+      "advanced": "The mean is one of several averages. The median (middle value) resists outliers: one billionaire moves a town's mean income enormously but barely shifts the median. The mode is the most common value. Choosing the right average is a key part of honest statistics.\n\nThe geometric mean, the nth root of the product, suits growth rates; the harmonic mean suits rates such as speeds over equal distances. For positive numbers, harmonic ≤ geometric ≤ arithmetic mean, with equality only when all values are equal.",
+      "revision": [
+        "Average = sum ÷ count; sum = average × count.",
+        "Change the group → work with totals.",
+        "Weighted average weights by group size.",
+        "Alligation: cheap : dear = (c₂ − m) : (m − c₁).",
+        "Median resists outliers; mean doesn't."
+      ],
+      "sources": [ { "title": "OpenStax Introductory Statistics 2e, Ch. 2: Descriptive Statistics", "url": "https://openstax.org/details/books/introductory-statistics-2e", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "geo-circles",
+      "subjectId": "geometry",
+      "title": "Circles: Chords, Tangents and Angle Theorems",
+      "summary": "The handful of circle theorems behind most exam questions, shown as moving pictures so you see why each one must be true.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["circle", "chord", "tangent", "arc", "inscribed angle", "cyclic quadrilateral", "geometry", "aptitude"],
+      "aliases": ["circle theorems", "tangents", "chords", "thales"],
+      "whatIsIt": "A circle is all the points at a fixed distance (the radius) from a centre. A chord joins two points on the circle; the longest chord, through the centre, is the diameter. An arc is part of the circle. A tangent touches the circle at exactly one point; a secant cuts through it at two.\n\nA few theorems connect angles and lengths in circles and appear constantly in geometry and exams.",
+      "imagine": "Stand anywhere on the edge of a round pond and look at a bridge spanning part of the far side. Walk around the edge (on the same side) and, surprisingly, the angle the bridge makes in your view stays exactly the same.",
+      "howItWorks": [
+        "Angle at the centre = 2 × the angle at the circumference standing on the same arc.",
+        "Angles in the same segment (standing on the same arc, same side) are equal.",
+        "The angle in a semicircle is 90°: any triangle drawn on a diameter has a right angle at the circle (Thales' theorem).",
+        "Opposite angles of a cyclic quadrilateral (all four corners on the circle) add to 180°.",
+        "A tangent is perpendicular to the radius at the point of contact, and two tangents from an outside point are equal in length.",
+        "The perpendicular from the centre to a chord bisects the chord."
+      ],
+      "whyItWorks": "Draw radii from the centre O to the arc's ends A and B and to a point P on the circle. Triangles OAP and OBP are isosceles, because two sides of each are radii. Their base angles are equal, and an exterior angle of a triangle equals the two opposite interior angles. Adding the two pieces shows that angle AOB is exactly twice angle APB, wherever P is on that arc.\n\nThe semicircle rule is a special case: the centre angle on a diameter is 180°, so the angle at the circle is 90°.",
+      "formulas": [
+        { "id": "circumference", "name": "Circumference and area", "expression": "C = 2πr,  A = πr²", "variables": [ { "symbol": "r", "meaning": "radius" }, { "symbol": "π", "meaning": "≈ 3.1416 (22/7 is a handy approximation)" } ] },
+        { "id": "chord", "name": "Chord length from distance to centre", "expression": "chord = 2 × √(r² − d²)", "variables": [ { "symbol": "r", "meaning": "radius" }, { "symbol": "d", "meaning": "perpendicular distance from the centre to the chord" } ], "example": "r = 10, d = 6 → 2 × 8 = 16." },
+        { "id": "tangent-length", "name": "Tangent length from a point", "expression": "t = √(D² − r²)", "variables": [ { "symbol": "D", "meaning": "distance from the outside point to the centre" }, { "symbol": "r", "meaning": "radius" } ], "example": "D = 13, r = 5 → t = 12." }
+      ],
+      "examples": [
+        { "title": "Finding a circle's centre", "body": "Draw two chords and their perpendicular bisectors: they meet at the centre. Carpenters and archaeologists use this to reconstruct round objects from fragments." },
+        { "title": "Wheels and roads", "body": "A wheel touches the road at a single point, and the spoke there is perpendicular to the road: tangent ⟂ radius." },
+        { "title": "Stadium seating", "body": "Seats placed on a circular arc through the two goalposts all view the goal mouth at the same angle." }
+      ],
+      "shortcuts": [
+        {
+          "id": "thales-check",
+          "name": "Spot the diameter",
+          "normal": "Calculate angles step by step using isosceles triangles.",
+          "shortcut": "Whenever a triangle's side is a diameter, the angle opposite it is 90°, so you can use Pythagoras or trigonometry immediately.",
+          "why": "Thales' theorem: centre angle 180° ⇒ angle at the circumference 90°.",
+          "validWhen": "One side of the triangle passes through the centre and both ends lie on the circle.",
+          "notWhen": "The chord does not pass through the centre; then use the general inscribed-angle rule.",
+          "examples": ["Diameter 10, one side 6 → other side 8", "Triangle on a diameter with one angle 35° → third angle 55°"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "The angle at the circumference equals the angle at the centre.", "fact": "It is half the angle at the centre." },
+        { "myth": "Any quadrilateral's opposite angles add to 180°.", "fact": "Only cyclic quadrilaterals, with all four vertices on one circle." }
+      ],
+      "questions": [
+        { "id": "geo-circles:q1", "type": "numeric", "prompt": "An arc subtends 110° at the centre. What angle does it subtend at a point on the remaining circumference?", "answer": 55, "unit": "°", "explanation": "Half the centre angle: 55°.", "difficulty": 1 },
+        { "id": "geo-circles:q2", "type": "numeric", "prompt": "One angle of a cyclic quadrilateral is 75°. What is the opposite angle?", "answer": 105, "unit": "°", "explanation": "Opposite angles of a cyclic quadrilateral add to 180°: 180 − 75 = 105.", "difficulty": 1 },
+        { "id": "geo-circles:q3", "type": "numeric", "prompt": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from the point to the circle, in cm?", "answer": 12, "unit": "cm", "explanation": "Tangent ⟂ radius forms a right triangle: √(13² − 5²) = 12.", "difficulty": 2 },
+        { "id": "geo-circles:q4", "type": "numeric", "prompt": "A chord is 6 cm from the centre of a circle of radius 10 cm. How long is the chord, in cm?", "answer": 16, "unit": "cm", "explanation": "Half-chord = √(100 − 36) = 8, so the chord is 16 cm.", "difficulty": 2 },
+        { "id": "geo-circles:q5", "type": "truefalse", "prompt": "Any angle inscribed in a semicircle is a right angle.", "answer": true, "explanation": "Thales' theorem: the centre angle on a diameter is 180°, so the inscribed angle is 90°.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "geo-triangle-angles", "type": "prerequisite", "note": "The proofs use isosceles triangles and exterior angles." },
+        { "id": "geo-pythagoras", "type": "prerequisite" },
+        { "id": "geo-mensuration", "type": "leads-to" },
+        { "id": "trig-standard-values", "type": "related", "note": "The unit circle." }
+      ],
+      "advanced": "The power of a point unifies several chord, secant and tangent rules. For a point P and any line through it meeting the circle at A and B, the product PA × PB is the same for every such line. For an outside point this equals the tangent length squared: PT² = PA × PB. For an inside point, two crossing chords satisfy PA × PB = PC × PD.\n\nπ is irrational and even transcendental: it is not the root of any polynomial with integer coefficients, as Lindemann proved in 1882. That settled an ancient problem: it is impossible to construct a square with the same area as a given circle using only compass and straightedge.",
+      "revision": [
+        "Centre angle = 2 × circumference angle on the same arc.",
+        "Same-segment angles are equal; semicircle angle = 90°.",
+        "Cyclic quadrilateral: opposite angles sum to 180°.",
+        "Tangent ⟂ radius; tangents from a point are equal.",
+        "Perpendicular from centre bisects a chord: chord = 2√(r² − d²)."
+      ],
+      "sources": [ { "title": "OpenStax Contemporary Mathematics, Ch. 10: Geometry", "url": "https://openstax.org/details/books/contemporary-mathematics", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "geo-mensuration",
+      "subjectId": "geometry",
+      "title": "Mensuration: Area, Surface and Volume",
+      "summary": "Why the formulas for circles, cylinders, cones and spheres look the way they do, and how scaling changes area and volume.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": ["area", "volume", "surface area", "cylinder", "cone", "sphere", "mensuration", "geometry", "aptitude"],
+      "aliases": ["area and volume", "surface area", "mensuration formulas", "solids"],
+      "whatIsIt": "Mensuration is the measurement of shapes: lengths (perimeter), areas (how much surface) and volumes (how much space). Area is measured in square units such as cm², and volume in cubic units such as cm³.\n\nA few key formulas cover rectangles, triangles, circles and the common solids: cubes, cuboids, cylinders, cones and spheres.",
+      "imagine": "Painting a box needs paint for its surface area; filling it with sand needs enough sand for its volume. Double every side of the box and you need four times the paint but eight times the sand.",
+      "howItWorks": [
+        "Rectangle area = length × breadth. Triangle area = ½ × base × height.",
+        "Circle area = πr²: slice it into thin wedges and rearrange them into a near-rectangle of width πr and height r.",
+        "Prisms and cylinders: volume = base area × height. Cylinder: V = πr²h; curved surface = 2πrh (it unrolls into a rectangle).",
+        "Cones and pyramids: one third of the matching prism or cylinder. Cone V = ⅓πr²h.",
+        "Sphere: V = (4/3)πr³ and surface area = 4πr².",
+        "Scaling every length by k multiplies areas by k² and volumes by k³."
+      ],
+      "whyItWorks": "Area counts unit squares and volume counts unit cubes, so they grow with the square and cube of length. That is why big animals need thick legs and why small objects cool faster: surface (for heat loss) grows more slowly than volume (for heat content).\n\nArchimedes proved that a sphere has exactly two-thirds of the volume and two-thirds of the surface (including the ends) of the cylinder that just encloses it. He was reportedly so proud of this that he asked for a sphere inside a cylinder to be carved on his tomb.",
+      "formulas": [
+        { "id": "circle-area", "name": "Circle", "expression": "A = πr²,  C = 2πr", "variables": [ { "symbol": "r", "meaning": "radius", "unit": "cm" } ], "example": "r = 7, π = 22/7: A = 154 cm²." },
+        { "id": "cylinder", "name": "Cylinder", "expression": "V = πr²h,  CSA = 2πrh", "variables": [ { "symbol": "r", "meaning": "radius", "unit": "cm" }, { "symbol": "h", "meaning": "height", "unit": "cm" } ], "example": "r = 7, h = 10: V = 1 540 cm³." },
+        { "id": "cone-sphere", "name": "Cone and sphere", "expression": "V_cone = ⅓πr²h,  V_sphere = (4/3)πr³,  A_sphere = 4πr²", "variables": [ { "symbol": "r", "meaning": "radius" }, { "symbol": "h", "meaning": "height of the cone" } ] }
+      ],
+      "examples": [
+        { "title": "Water tanks", "body": "A cylindrical tank of radius 0.7 m and height 2 m holds π × 0.49 × 2 ≈ 3.08 m³, about 3 080 litres (1 m³ = 1 000 L)." },
+        { "title": "Why ice cubes melt faster when crushed", "body": "Crushing ice multiplies its surface area while keeping the volume the same, so heat flows in faster." },
+        { "title": "Packaging", "body": "For a fixed volume, a sphere has the least surface area, which is why bubbles and droplets are round and why manufacturers think hard about can shapes." }
+      ],
+      "shortcuts": [
+        {
+          "id": "scale-factor",
+          "name": "Scale factor rule",
+          "normal": "Recalculate area and volume from scratch with the new dimensions.",
+          "shortcut": "Multiply every length by k → area × k², volume × k³.",
+          "why": "Area multiplies two lengths, volume multiplies three.",
+          "validWhen": "All lengths change by the same factor (a similar shape).",
+          "notWhen": "Only one dimension changes, such as a taller cylinder with the same radius; then volume scales by that factor alone.",
+          "examples": ["Cube side doubled → volume × 8", "Radius tripled → circle area × 9", "Model at 1:10 → volume is 1/1000 of the real one"]
+        },
+        {
+          "id": "one-third",
+          "name": "Cone = ⅓ cylinder",
+          "normal": "Memorise separate formulas for cones and pyramids.",
+          "shortcut": "Any pointed solid (cone, pyramid) has one third of the volume of the prism or cylinder with the same base and height.",
+          "why": "It can be proved by slicing (Cavalieri's principle) or with calculus; three equal pyramids fill a cube.",
+          "validWhen": "Same base area and same perpendicular height.",
+          "notWhen": "Frustums (cones with the tip cut off); use the frustum formula.",
+          "examples": ["Cylinder 300 cm³ → cone 100 cm³", "Pyramid on a 6 × 6 base, height 5 → ⅓ × 36 × 5 = 60"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Doubling the size of a shape doubles its volume.", "fact": "Doubling every length multiplies volume by 8." },
+        { "myth": "π = 22/7 exactly.", "fact": "22/7 ≈ 3.1429 is an approximation; π ≈ 3.14159…, and it never terminates or repeats." }
+      ],
+      "questions": [
+        { "id": "geo-mensuration:q1", "type": "numeric", "prompt": "Find the area of a circle of radius 7 cm (π = 22/7), in cm².", "answer": 154, "unit": "cm²", "explanation": "22/7 × 49 = 154.", "difficulty": 1 },
+        { "id": "geo-mensuration:q2", "type": "numeric", "prompt": "Find the volume of a cylinder with radius 7 cm and height 10 cm (π = 22/7), in cm³.", "answer": 1540, "unit": "cm³", "explanation": "22/7 × 49 × 10 = 1 540.", "difficulty": 1 },
+        { "id": "geo-mensuration:q3", "type": "mcq", "prompt": "Each side of a cube is doubled. Its volume becomes:", "options": ["2 times as large", "4 times as large", "6 times as large", "8 times as large"], "answer": 3, "explanation": "Volume scales with k³ = 2³ = 8.", "difficulty": 1 },
+        { "id": "geo-mensuration:q4", "type": "numeric", "prompt": "Find the volume of a cone with radius 3 cm and height 4 cm, using π = 3.14 (2 decimal places), in cm³.", "answer": 37.68, "tolerance": 0.01, "unit": "cm³", "explanation": "⅓ × 3.14 × 9 × 4 = 37.68.", "difficulty": 2 },
+        { "id": "geo-mensuration:q5", "type": "truefalse", "prompt": "A sphere's surface area is exactly four times the area of a circle with the same radius.", "answer": true, "explanation": "Sphere: 4πr²; circle: πr².", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "geo-circles", "type": "prerequisite" },
+        { "id": "bio-cell", "type": "applies-in", "note": "Surface-to-volume ratio limits cell size." },
+        { "id": "phys-buoyancy", "type": "applies-in", "note": "Buoyancy depends on displaced volume." }
+      ],
+      "advanced": "The square–cube law explains a great deal of biology and engineering. Strength of a bone or beam depends on cross-sectional area (∝ k²) while weight depends on volume (∝ k³), so scaling an animal up tenfold makes it a thousand times heavier but only a hundred times stronger. Galileo described this in 1638.\n\nCalculus derives these formulas by adding infinitely thin slices. The volume of a sphere, for example, is the integral of circular cross-sections π(r² − x²) from −r to r, which equals (4/3)πr³.",
+      "revision": [
+        "Area in square units, volume in cubic units.",
+        "Circle πr², cylinder πr²h (CSA 2πrh).",
+        "Cone/pyramid = ⅓ of the matching prism.",
+        "Sphere: V = (4/3)πr³, A = 4πr².",
+        "Scale ×k → area ×k², volume ×k³."
+      ],
+      "sources": [ { "title": "OpenStax Prealgebra 2e, Ch. 9.5–9.6: Area, Surface Area and Volume", "url": "https://openstax.org/details/books/prealgebra-2e", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "reason-coding-decoding",
+      "subjectId": "reasoning",
+      "title": "Coding and Decoding",
+      "summary": "Crack letter-shift, position and opposite-letter codes quickly, using a few memory tricks for the alphabet.",
+      "level": "foundation",
+      "minutes": 10,
+      "tags": ["coding decoding", "letter shift", "alphabet positions", "codes", "aptitude", "reasoning"],
+      "aliases": ["coding-decoding", "letter codes", "cipher"],
+      "whatIsIt": "Coding-decoding questions show a word written in a secret code and ask you to apply the same rule to another word. The most common rules shift letters along the alphabet, replace letters with their position numbers, reverse the word, or swap each letter for its “opposite” letter.\n\nThe same ideas underlie real ciphers, from Julius Caesar's letter shift to modern encryption.",
+      "imagine": "Two alphabet strips sit one above the other. Slide the lower strip two places to the left and every letter now lines up with the letter two places after it. Reading straight down converts any word into code. That's a Caesar cipher.",
+      "howItWorks": [
+        "Write the word and its code letter by letter, and compare each pair.",
+        "Find each letter's position (A = 1, …, Z = 26) and look at the differences: +1, +2, −1, or a changing pattern.",
+        "Check for reversal: the code might be the word written backwards, possibly also shifted.",
+        "Opposite letters pair up so that their positions add to 27: A↔Z, B↔Y, M↔N.",
+        "Number codes often use the sum, or another combination, of the letter positions.",
+        "Apply exactly the same rule to the new word, and check one letter backwards."
+      ],
+      "whyItWorks": "Letter-shift codes treat the alphabet as a circle of 26 positions, so a shift is modular addition: after Z, wrap back to A. Opposite letters add to 27 because position n's mirror is 27 − n.\n\nSimple substitution codes are easy to crack because each letter always maps to the same symbol. Frequency analysis, counting which symbols appear most (E is the commonest letter in English), broke such ciphers centuries ago, which is why modern encryption uses mathematics far beyond letter swaps.",
+      "formulas": [
+        { "id": "shift", "name": "Shift code", "expression": "code position = (position + k) mod 26", "variables": [ { "symbol": "k", "meaning": "shift (negative = backwards)" }, { "symbol": "mod 26", "meaning": "wrap around after Z" } ], "example": "Shift +3: X (24) → 27 → 1 = A." },
+        { "id": "opposite", "name": "Opposite letter", "expression": "opposite = 27 − position", "variables": [ { "symbol": "position", "meaning": "A = 1 … Z = 26" } ], "example": "G (7) ↔ T (20)." }
+      ],
+      "examples": [
+        { "title": "Caesar cipher", "body": "Julius Caesar reportedly wrote military messages with every letter shifted three places, so A became D." },
+        { "title": "Spies and the Enigma machine", "body": "Wartime cipher machines changed the substitution after every letter; breaking them in the 1940s drove early computing." },
+        { "title": "Your phone", "body": "Messaging apps use modern encryption, mathematical codes that would take ordinary computers far longer than the age of the universe to break by brute force." }
+      ],
+      "shortcuts": [
+        {
+          "id": "ejoty",
+          "name": "EJOTY positions",
+          "normal": "Count along the alphabet from A every time.",
+          "shortcut": "Remember E = 5, J = 10, O = 15, T = 20, Y = 25 (“EJOTY”) and count from the nearest anchor. R = T − 2 = 18.",
+          "why": "Anchors every five letters mean you never count more than two steps.",
+          "validWhen": "You need letter positions quickly.",
+          "notWhen": "The question uses a different numbering, such as A = 0 or Z = 1; check the example first.",
+          "examples": ["M = O − 2 = 13", "W = Y − 2 = 23", "H = J − 2 = 8"]
+        },
+        {
+          "id": "opposite-27",
+          "name": "Opposite letters add to 27",
+          "normal": "Write the alphabet forwards and backwards and match them up.",
+          "shortcut": "Opposite of a letter at position n is at 27 − n. Memorable pairs: A–Z, B–Y, … M–N.",
+          "why": "Position n counted from the end is 27 − n.",
+          "validWhen": "The code reverses the alphabet (A ↔ Z).",
+          "notWhen": "The code shifts rather than mirrors.",
+          "examples": ["G (7) → 20 = T", "D (4) → 23 = W", "LOVE → OLEV"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "Every letter in a code always shifts by the same amount.", "fact": "Some codes use changing shifts (+1, +2, +3…) or different rules for alternate letters. Always check each letter." },
+        { "myth": "After Z there's nothing.", "fact": "Shift codes wrap around: one step after Z is A." }
+      ],
+      "questions": [
+        { "id": "reason-coding-decoding:q1", "type": "mcq", "prompt": "If CAT is coded as DBU, how is DOG coded?", "options": ["EPH", "CNF", "EPF", "DPH"], "answer": 0, "explanation": "Each letter moves forward by one: D→E, O→P, G→H.", "difficulty": 1 },
+        { "id": "reason-coding-decoding:q2", "type": "numeric", "prompt": "What is the position of R in the alphabet?", "answer": 18, "explanation": "EJOTY: T = 20, so R = 18.", "difficulty": 1 },
+        { "id": "reason-coding-decoding:q3", "type": "mcq", "prompt": "In a mirror-alphabet code (A↔Z, B↔Y…), what does G become?", "options": ["T", "S", "U", "H"], "answer": 0, "explanation": "27 − 7 = 20 = T.", "difficulty": 2 },
+        { "id": "reason-coding-decoding:q4", "type": "numeric", "prompt": "If CAT = 24 (the sum of letter positions), what is DOG?", "answer": 26, "explanation": "D 4 + O 15 + G 7 = 26. Check: C 3 + A 1 + T 20 = 24.", "difficulty": 2 },
+        { "id": "reason-coding-decoding:q5", "type": "mcq", "prompt": "With a shift of +3, what does XYZ become?", "options": ["ABC", "WXY", "UVW", "BCD"], "answer": 0, "explanation": "The alphabet wraps around: X→A, Y→B, Z→C.", "difficulty": 2 }
+      ],
+      "related": [
+        { "id": "cs-binary", "type": "related", "note": "Letters are stored as numbers in computers." },
+        { "id": "reason-number-series", "type": "related" },
+        { "id": "arith-divisibility", "type": "related", "note": "Wrap-around is modular arithmetic." }
+      ],
+      "advanced": "The Vigenère cipher (16th century) used a keyword to vary the shift letter by letter, resisting simple frequency analysis for about three centuries until Charles Babbage and Friedrich Kasiski independently found methods to break it. The one-time pad, a random key as long as the message and never reused, is provably unbreakable but impractical for most uses.\n\nModern public-key cryptography such as RSA relies on number theory: multiplying two large primes is easy, but factoring the product back is believed to be extremely hard for ordinary computers.",
+      "revision": [
+        "Compare letter by letter; write positions.",
+        "EJOTY: 5, 10, 15, 20, 25.",
+        "Shift codes wrap around after Z.",
+        "Opposite letters: positions sum to 27.",
+        "Check for reversal and changing shifts."
+      ],
+      "sources": [ { "title": "OpenStax Contemporary Mathematics, Ch. 3: Real Number Systems and Number Theory (modular arithmetic)", "url": "https://openstax.org/details/books/contemporary-mathematics", "license": "CC BY 4.0" } ]
+    },
+    {
+      "id": "reason-blood-relations",
+      "subjectId": "reasoning",
+      "title": "Blood Relations and Family Trees",
+      "summary": "Untangle “my father's sister's son” puzzles by drawing a tree and working one link at a time.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": ["blood relations", "family tree", "relationships", "aptitude", "reasoning"],
+      "aliases": ["blood relation", "family puzzles", "relationship questions"],
+      "whatIsIt": "Blood-relation puzzles describe family links in words (“A is the brother of B's mother”) and ask how two people are related. They test careful, step-by-step reasoning more than knowledge.\n\nThe reliable method is to draw a small family tree, putting each generation on its own level.",
+      "imagine": "Picture the family as a building: grandparents on the top floor, parents and their siblings on the middle floor, children on the ground floor. Every “father of” moves you up a floor; every “son of” moves you down. Brothers and sisters stay on the same floor.",
+      "howItWorks": [
+        "Draw generations as levels: grandparents above parents above children.",
+        "Use symbols: many exam guides use a square or + for male and a circle or − for female, a vertical line for parent–child, and a horizontal line for siblings or a double line for married couples.",
+        "Translate the sentence one link at a time, starting from the person at the end of the chain (“A's father's sister” → start at A, go up to father, then across to his sister).",
+        "Count generations: up one level per parent, down one per child.",
+        "Name the final relationship from the levels and genders: one up and across is aunt or uncle; same level, different parents is cousin.",
+        "Don't assume gender from a name or the word “child”, and watch for words like “only” (only son, only brother)."
+      ],
+      "whyItWorks": "Family relations are paths in a tree. Each word in a description is one step along an edge: up to a parent, down to a child, or sideways to a sibling or spouse. The final relationship depends only on the net number of generations moved and the genders, so drawing the path makes the answer visible.\n\n“Only son” and similar phrases are important constraints: “my grandfather's only son” must be one of my parents, if the grandfather is on that side of the family.",
+      "formulas": [
+        { "id": "generations", "name": "Generation gap", "expression": "gap = (steps up) − (steps down)", "variables": [ { "symbol": "+1", "meaning": "parent, grandparent…" }, { "symbol": "−1", "meaning": "child, grandchild…" }, { "symbol": "0", "meaning": "sibling, spouse, cousin" } ], "example": "Grandfather → grandchild: 2 generations." }
+      ],
+      "examples": [
+        { "title": "Genealogy", "body": "Family-history researchers use the same tree diagrams, plus terms such as “first cousin once removed” (a cousin's child, one generation down)." },
+        { "title": "Genetics", "body": "Medical genetics uses family trees called pedigrees, with squares for males and circles for females, to trace inherited conditions." }
+      ],
+      "shortcuts": [
+        {
+          "id": "work-backwards",
+          "name": "Start from the end",
+          "normal": "Read the sentence left to right and try to keep everything in your head.",
+          "shortcut": "Start at the last-named person and move one link at a time, sketching as you go. “My father's sister's son” → me → father (up) → his sister (across) → her son (down) = cousin.",
+          "why": "Possessive chains (A's B's C) are built from the inside out, so reading from the anchor follows the real structure.",
+          "validWhen": "Any chain of “'s” relationships.",
+          "notWhen": "Several separate statements must be combined; then draw the whole tree first.",
+          "examples": ["Mother's brother → maternal uncle", "Father's father's son (not your father) → uncle", "Brother's wife → sister-in-law"]
+        }
+      ],
+      "misconceptions": [
+        { "myth": "“A is the sister of B” tells you B is female.", "fact": "It tells you only that A is female. B could be a brother or a sister." },
+        { "myth": "A grandfather's son must be your father.", "fact": "He could be your father or your uncle, unless the puzzle says “only son”." }
+      ],
+      "questions": [
+        { "id": "reason-blood-relations:q1", "type": "mcq", "prompt": "Pointing to a girl, Ravi says, “She is the daughter of my grandfather's only son.” How is she related to Ravi? (Assume this is Ravi's paternal grandfather.)", "options": ["Sister", "Cousin", "Niece", "Aunt"], "answer": 0, "explanation": "The paternal grandfather's only son is Ravi's father, and his daughter is Ravi's sister.", "difficulty": 2 },
+        { "id": "reason-blood-relations:q2", "type": "mcq", "prompt": "A is B's brother. C is A's mother. D is C's father. How is D related to B?", "options": ["Grandfather", "Father", "Uncle", "Great-grandfather"], "answer": 0, "explanation": "C is the mother of both A and B; D is C's father, so D is B's (maternal) grandfather.", "difficulty": 2 },
+        { "id": "reason-blood-relations:q3", "type": "mcq", "prompt": "Who is your mother's brother's son?", "options": ["Your cousin", "Your nephew", "Your brother", "Your uncle"], "answer": 0, "explanation": "Mother's brother = uncle; uncle's son = cousin.", "difficulty": 1 },
+        { "id": "reason-blood-relations:q4", "type": "truefalse", "prompt": "If X is the sister of Y, then Y must be female.", "answer": false, "explanation": "Only X's gender is given; Y could be male or female.", "difficulty": 1 },
+        { "id": "reason-blood-relations:q5", "type": "numeric", "prompt": "How many generations separate a grandmother and her granddaughter?", "answer": 2, "explanation": "Grandmother → parent → granddaughter: two steps down.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "reason-syllogisms", "type": "related", "note": "Both need careful step-by-step deduction." },
+        { "id": "reason-direction-sense", "type": "related" },
+        { "id": "bio-cell", "type": "related", "note": "Inheritance follows family trees." }
+      ],
+      "advanced": "Relationships are a nice example of mathematical relations. “Is a sibling of” is symmetric (if A is B's sibling, B is A's), “is an ancestor of” is transitive (an ancestor's ancestor is an ancestor), and “is the parent of” is neither. Spotting these properties helps in logic puzzles and in designing databases of relationships.\n\nOn average, you share about 50% of your DNA with a parent or full sibling, about 25% with a grandparent, and about 12.5% with a first cousin, which is why family trees are central to genetics and medicine.",
+      "revision": [
+        "Draw levels: up = parent, down = child, across = sibling/spouse.",
+        "Start from the last-named person and move link by link.",
+        "Gender: only what is stated.",
+        "Watch for “only”.",
+        "Mother's brother = maternal uncle; uncle's child = cousin."
+      ],
+      "sources": [ { "title": "OpenStax Biology 2e, Ch. 12: Mendel's Experiments and Heredity (pedigrees)", "url": "https://openstax.org/details/books/biology-2e", "license": "CC BY 4.0" } ]
+    }
+  ]
+}

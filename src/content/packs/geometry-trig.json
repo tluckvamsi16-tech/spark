@@ -1,0 +1,826 @@
+{
+  "packId": "core-geometry-trig",
+  "version": 1,
+  "title": "Core Geometry and Trigonometry",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "geo-pythagoras",
+      "subjectId": "geometry",
+      "title": "The Pythagorean Theorem and Triples",
+      "summary": "Why a² + b² = c² for every right triangle, how to prove it with a picture, and the whole-number triples that make exam problems fast.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": [
+        "pythagoras",
+        "right triangle",
+        "hypotenuse",
+        "triples",
+        "distance",
+        "geometry"
+      ],
+      "aliases": [
+        "pythagorean theorem",
+        "pythagoras theorem",
+        "pythagorus"
+      ],
+      "whatIsIt": "In a right-angled triangle, the side opposite the right angle is the hypotenuse, and it is always the longest side. The Pythagorean theorem states that the square on the hypotenuse equals the sum of the squares on the other two sides: a² + b² = c².\n\nIt links lengths to areas and is the foundation of distance calculations in maps, construction, screens, navigation and physics.",
+      "imagine": "Walk 3 blocks east and 4 blocks north. A crow flying straight from start to finish covers 5 blocks. Pythagoras tells you this without measuring the diagonal: 3² + 4² = 9 + 16 = 25 = 5².",
+      "howItWorks": [
+        "Identify the right angle; the side opposite it is c, the hypotenuse.",
+        "To find the hypotenuse: c = √(a² + b²).",
+        "To find a shorter side: a = √(c² − b²).",
+        "To test whether a triangle has a right angle, check whether the two shorter sides' squares add to the longest side's square (the converse of the theorem).",
+        "If a² + b² > c² the largest angle is acute; if a² + b² < c² it is obtuse."
+      ],
+      "whyItWorks": "Draw a large square of side a + b. Inside it, place four copies of the right triangle, one in each corner, so their hypotenuses form a tilted square in the middle with area c².\n\nThe big square's area can be counted two ways. As a whole: (a + b)² = a² + 2ab + b². As pieces: four triangles of area ½ab each plus the middle square: 2ab + c². Setting these equal and cancelling 2ab gives a² + b² = c².\n\nThis is one of hundreds of known proofs. The relationship was used long before Pythagoras: a Babylonian clay tablet known as Plimpton 322, about 3 800 years old, lists numbers closely related to such triples.",
+      "formulas": [
+        {
+          "id": "pythagoras",
+          "name": "Pythagorean theorem",
+          "expression": "a² + b² = c²",
+          "variables": [
+            {
+              "symbol": "a, b",
+              "meaning": "the two sides forming the right angle (legs)"
+            },
+            {
+              "symbol": "c",
+              "meaning": "the hypotenuse, opposite the right angle"
+            }
+          ],
+          "example": "Legs 6 cm and 8 cm: c = √(36 + 64) = √100 = 10 cm."
+        },
+        {
+          "id": "distance-formula",
+          "name": "Distance between two points",
+          "expression": "d = √((x₂ − x₁)² + (y₂ − y₁)²)",
+          "variables": [
+            {
+              "symbol": "(x₁, y₁), (x₂, y₂)",
+              "meaning": "coordinates of the two points"
+            },
+            {
+              "symbol": "d",
+              "meaning": "straight-line distance"
+            }
+          ],
+          "notes": "This is Pythagoras applied to the horizontal and vertical gaps.",
+          "example": "From (1, 2) to (4, 6): √(9 + 16) = 5."
+        },
+        {
+          "id": "euclid-triples",
+          "name": "Generating triples (Euclid's formula)",
+          "expression": "a = m² − n², b = 2mn, c = m² + n²",
+          "variables": [
+            {
+              "symbol": "m, n",
+              "meaning": "whole numbers with m > n > 0"
+            }
+          ],
+          "example": "m = 3, n = 2 gives 5, 12, 13."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Squaring a corner on a building site",
+          "body": "Builders mark 3 m along one wall line and 4 m along the other. If the diagonal between the marks is exactly 5 m, the corner is a true right angle. Multiples such as 6-8-10 give better accuracy."
+        },
+        {
+          "title": "Screen sizes",
+          "body": "A TV is sold by its diagonal. A 16:9 screen with width 16k and height 9k has diagonal √(256 + 81)·k ≈ 18.36k, so a 55-inch TV is about 48 inches wide and 27 inches tall."
+        },
+        {
+          "title": "Ladders",
+          "body": "A 5 m ladder with its foot 1.4 m from the wall reaches √(25 − 1.96) = √23.04 = 4.8 m up the wall."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "know-triples",
+          "name": "Recognise Pythagorean triples",
+          "normal": "Square both legs, add, and take the square root: legs 20 and 21 → √(400 + 441) = √841 = 29.",
+          "shortcut": "Memorise the primitive triples 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29, 9-40-41 and spot multiples: legs 15 and 36 are 3 × (5, 12), so the hypotenuse is 3 × 13 = 39.",
+          "why": "If a² + b² = c², then (ka)² + (kb)² = k²(a² + b²) = (kc)², so every multiple of a triple is also a triple.",
+          "validWhen": "The triangle is right-angled and the sides are whole numbers (or simple multiples) that match a triple.",
+          "notWhen": "The angle is not 90°, or the numbers only look similar (6, 8, 11 is not a right triangle).",
+          "examples": [
+            "Legs 9, 12 → 3 × (3, 4) → 15",
+            "Hypotenuse 26, leg 10 → 2 × (5, 12, 13) → other leg 24",
+            "Legs 16, 30 → 2 × (8, 15) → 34"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "a² + b² = c² works for any triangle.",
+          "fact": "Only for right-angled triangles. For other triangles the law of cosines adds a correction: c² = a² + b² − 2ab·cos C."
+        },
+        {
+          "myth": "c is always the side labelled c in the question.",
+          "fact": "c means the hypotenuse, the side opposite the right angle. Find it first, whatever its label."
+        },
+        {
+          "myth": "√(a² + b²) = a + b.",
+          "fact": "Square roots do not split across addition. √(9 + 16) = 5, not 3 + 4 = 7."
+        }
+      ],
+      "questions": [
+        {
+          "id": "geo-pythagoras:q1",
+          "type": "numeric",
+          "prompt": "A rectangle is 6 m by 8 m. How long is its diagonal, in metres?",
+          "answer": 10,
+          "unit": "m",
+          "explanation": "√(36 + 64) = 10. It is a 3-4-5 triangle doubled.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo-pythagoras:q2",
+          "type": "numeric",
+          "prompt": "The hypotenuse of a right triangle is 39 cm and one leg is 15 cm. Find the other leg in cm.",
+          "answer": 36,
+          "unit": "cm",
+          "explanation": "39 and 15 are 3 × 13 and 3 × 5, so this is 3 × (5, 12, 13). The other leg is 36. Check: 39² − 15² = 1521 − 225 = 1296 = 36².",
+          "difficulty": 2
+        },
+        {
+          "id": "geo-pythagoras:q3",
+          "type": "mcq",
+          "prompt": "Which set of side lengths forms a right triangle?",
+          "options": [
+            "6, 8, 11",
+            "7, 24, 25",
+            "5, 11, 12",
+            "4, 6, 8"
+          ],
+          "answer": 1,
+          "explanation": "49 + 576 = 625 = 25². For 6, 8, 11: 36 + 64 = 100 ≠ 121.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo-pythagoras:q4",
+          "type": "numeric",
+          "prompt": "What is the distance between the points (2, 3) and (7, 15)?",
+          "answer": 13,
+          "explanation": "Horizontal gap 5, vertical gap 12: √(25 + 144) = 13.",
+          "difficulty": 2
+        },
+        {
+          "id": "geo-pythagoras:q5",
+          "type": "mcq",
+          "prompt": "A triangle has sides 5, 6 and 8. Its largest angle is:",
+          "options": [
+            "Acute",
+            "Right",
+            "Obtuse",
+            "Cannot tell"
+          ],
+          "answer": 2,
+          "explanation": "25 + 36 = 61 < 64 = 8², so the angle opposite 8 is obtuse.",
+          "difficulty": 3
+        }
+      ],
+      "related": [
+        {
+          "id": "geo-triangle-angles",
+          "type": "related"
+        },
+        {
+          "id": "trig-standard-values",
+          "type": "leads-to",
+          "note": "sin²θ + cos²θ = 1 is Pythagoras on a unit circle."
+        },
+        {
+          "id": "arith-fast-squares",
+          "type": "related"
+        },
+        {
+          "id": "reason-direction-sense",
+          "type": "applies-in",
+          "note": "Shortest distance back to the start."
+        }
+      ],
+      "advanced": "The theorem generalises in several directions. In three dimensions the diagonal of a box is √(a² + b² + c²). For any triangle, the law of cosines c² = a² + b² − 2ab cos C reduces to Pythagoras when C = 90°.\n\nThe equation aⁿ + bⁿ = cⁿ has infinitely many whole-number solutions for n = 2 but none for n > 2. This is Fermat's Last Theorem, stated in 1637 and finally proved by Andrew Wiles in 1994.\n\nIn non-Euclidean geometry, such as on the curved surface of the Earth, the theorem fails for large triangles. For small triangles it remains an excellent approximation, which is why flat maps work for local navigation.",
+      "revision": [
+        "Right triangles only: a² + b² = c², c = hypotenuse.",
+        "Converse tests for a right angle.",
+        "Triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29.",
+        "Multiples of triples are triples.",
+        "Distance formula is Pythagoras on coordinates.",
+        "a² + b² > c² → acute; < c² → obtuse."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Algebra and Trigonometry 2e, Ch. 2.5 and 7",
+          "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "geo-triangle-angles",
+      "subjectId": "geometry",
+      "title": "Angles in Triangles and Polygons",
+      "summary": "Why a triangle's angles add to 180°, the exterior-angle shortcut, and how one rule gives every polygon's angle sum.",
+      "level": "foundation",
+      "minutes": 9,
+      "tags": [
+        "angles",
+        "triangle",
+        "polygon",
+        "exterior angle",
+        "parallel lines",
+        "geometry"
+      ],
+      "aliases": [
+        "angle sum",
+        "interior angles",
+        "exterior angles"
+      ],
+      "whatIsIt": "An angle measures an amount of turn. A full turn is 360°, a straight line is 180°, and a right angle is 90°. In every flat triangle the three interior angles add to exactly 180°. That one fact unlocks most angle problems in geometry, from triangles to hexagons to star shapes.",
+      "imagine": "Tear the three corners off a paper triangle and line them up point to point. Whatever triangle you started with, the three corners fit together into a perfectly straight edge: 180°.",
+      "howItWorks": [
+        "Triangle angle sum: A + B + C = 180°.",
+        "Exterior angle: extend one side. The outside angle equals the sum of the two interior angles not next to it.",
+        "Angles on a straight line add to 180°; angles around a point add to 360°.",
+        "Any polygon with n sides can be cut into (n − 2) triangles from one corner, so its interior angles add to (n − 2) × 180°.",
+        "The exterior angles of any convex polygon, one at each corner, add to 360°. For a regular polygon each exterior angle is 360° ÷ n."
+      ],
+      "whyItWorks": "Through one corner of the triangle, draw a line parallel to the opposite side. When a line crosses two parallel lines, alternate angles are equal. The two angles either side of the corner along the new line are therefore equal to the triangle's other two angles. Together with the corner's own angle they make a straight line: 180°.\n\nThe exterior-angle rule follows immediately: the exterior angle and its neighbouring interior angle make 180°, and so do all three interior angles. Subtract the shared angle from both and the exterior angle equals the other two.\n\nWalking around a convex polygon, you turn through each exterior angle once and end up facing your starting direction: one full turn, 360°.",
+      "formulas": [
+        {
+          "id": "polygon-sum",
+          "name": "Sum of interior angles",
+          "expression": "S = (n − 2) × 180°",
+          "variables": [
+            {
+              "symbol": "n",
+              "meaning": "number of sides"
+            }
+          ],
+          "example": "Hexagon: (6 − 2) × 180° = 720°; each angle of a regular hexagon = 120°."
+        },
+        {
+          "id": "regular-exterior",
+          "name": "Exterior angle of a regular polygon",
+          "expression": "E = 360° ÷ n",
+          "variables": [
+            {
+              "symbol": "n",
+              "meaning": "number of sides"
+            }
+          ],
+          "notes": "Interior angle = 180° − E.",
+          "example": "Regular octagon: E = 45°, interior = 135°."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Honeycombs and tiles",
+          "body": "Regular hexagons have 120° angles, and three of them meet at a point to make exactly 360°, which is why they tile a floor (and a honeycomb) with no gaps. Regular pentagons (108°) cannot."
+        },
+        {
+          "title": "Roof trusses",
+          "body": "Triangles are rigid because their angles are fixed once the side lengths are fixed. Carpenters use angle sums to cut rafters that meet correctly."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "exterior-angle",
+          "name": "Exterior angle theorem",
+          "normal": "Find the third interior angle, then subtract it from 180° to get the exterior angle.",
+          "shortcut": "Exterior angle = sum of the two opposite interior angles.",
+          "why": "Both the exterior angle and the two opposite angles equal 180° minus the adjacent interior angle.",
+          "validWhen": "The exterior angle is formed by extending one side of a flat triangle.",
+          "notWhen": "The angle you have is not adjacent to the extended side, or the figure is not a triangle.",
+          "examples": [
+            "Opposite angles 40° and 75° → exterior 115°",
+            "Exterior 130°, one opposite 70° → other 60°"
+          ]
+        },
+        {
+          "id": "sides-from-exterior",
+          "name": "Number of sides from an angle",
+          "normal": "Solve (n − 2) × 180 ÷ n = interior angle for n.",
+          "shortcut": "n = 360 ÷ exterior angle, where exterior = 180° − interior.",
+          "why": "Exterior angles of a convex polygon always total 360°.",
+          "validWhen": "The polygon is regular (all angles equal).",
+          "notWhen": "The polygon is irregular; then only the totals are fixed.",
+          "examples": [
+            "Interior 156° → exterior 24° → 15 sides",
+            "Interior 140° → exterior 40° → 9 sides"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "Bigger triangles have bigger angle sums.",
+          "fact": "Size does not matter: every flat triangle sums to 180°. Only shape determines the individual angles."
+        },
+        {
+          "myth": "Triangle angles always add to 180°, even on a globe.",
+          "fact": "On a sphere they add to more. A triangle from the North Pole down to the equator, 90° of longitude along it, and back up has three right angles: 270°."
+        }
+      ],
+      "questions": [
+        {
+          "id": "geo-triangle-angles:q1",
+          "type": "numeric",
+          "prompt": "Two angles of a triangle are 48° and 77°. What is the third angle, in degrees?",
+          "answer": 55,
+          "unit": "°",
+          "explanation": "180 − 48 − 77 = 55.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo-triangle-angles:q2",
+          "type": "numeric",
+          "prompt": "An exterior angle of a triangle is 115°. One of the opposite interior angles is 50°. Find the other opposite interior angle.",
+          "answer": 65,
+          "unit": "°",
+          "explanation": "Exterior = sum of opposite interior angles: 115 − 50 = 65.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo-triangle-angles:q3",
+          "type": "numeric",
+          "prompt": "Each exterior angle of a regular polygon is 24°. How many sides does it have?",
+          "answer": 15,
+          "explanation": "360 ÷ 24 = 15.",
+          "difficulty": 2
+        },
+        {
+          "id": "geo-triangle-angles:q4",
+          "type": "numeric",
+          "prompt": "What is the sum of the interior angles of a decagon (10 sides), in degrees?",
+          "answer": 1440,
+          "unit": "°",
+          "explanation": "(10 − 2) × 180 = 1440.",
+          "difficulty": 1
+        },
+        {
+          "id": "geo-triangle-angles:q5",
+          "type": "truefalse",
+          "prompt": "Regular pentagons can tile a flat floor without gaps.",
+          "answer": false,
+          "explanation": "Each angle is 108°. 360 ÷ 108 is not a whole number, so they cannot fit around a point without gaps or overlaps.",
+          "difficulty": 2
+        }
+      ],
+      "related": [
+        {
+          "id": "geo-pythagoras",
+          "type": "related"
+        },
+        {
+          "id": "trig-standard-values",
+          "type": "leads-to"
+        },
+        {
+          "id": "reason-direction-sense",
+          "type": "applies-in",
+          "note": "Turns are exterior angles."
+        }
+      ],
+      "advanced": "The 180° rule depends on Euclid's parallel postulate: through a point not on a line there is exactly one parallel line. For two thousand years mathematicians tried to prove this from simpler axioms and failed. In the 1800s Gauss, Bolyai and Lobachevsky showed that consistent geometries exist where it is false. On a sphere (positive curvature) triangle angles sum to more than 180°; on a saddle-shaped surface (negative curvature) to less.\n\nOn a sphere of radius R, the excess over 180° is proportional to the triangle's area: excess (in radians) = area ÷ R². Surveyors measuring large triangles on Earth must account for this.",
+      "revision": [
+        "Triangle: A + B + C = 180°.",
+        "Exterior angle = sum of the two opposite interior angles.",
+        "Polygon interior sum = (n − 2) × 180°.",
+        "Exterior angles of a convex polygon sum to 360°.",
+        "Regular polygon: exterior = 360°/n.",
+        "Only flat (Euclidean) triangles sum to exactly 180°."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Prealgebra 2e, Ch. 9.4: Use Properties of Angles, Triangles, and the Pythagorean Theorem",
+          "url": "https://openstax.org/details/books/prealgebra-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "trig-standard-values",
+      "subjectId": "trigonometry",
+      "title": "Trigonometric Ratios and Standard Angle Values",
+      "summary": "What sine, cosine and tangent really measure, where the values for 30°, 45° and 60° come from, and a pattern that makes them unforgettable.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": [
+        "trigonometry",
+        "sine",
+        "cosine",
+        "tangent",
+        "standard angles",
+        "identities",
+        "trig"
+      ],
+      "aliases": [
+        "sin cos tan",
+        "trig table",
+        "trigonometric ratios",
+        "soh cah toa"
+      ],
+      "whatIsIt": "In a right triangle, once you fix one acute angle, the shape is fixed: only the size can change. So the ratios between its sides depend only on that angle. Trigonometry names these ratios.\n\nFor an angle θ: sine (sin θ) = opposite ÷ hypotenuse; cosine (cos θ) = adjacent ÷ hypotenuse; tangent (tan θ) = opposite ÷ adjacent. Their reciprocals are cosecant, secant and cotangent.",
+      "imagine": "Stand a ladder against a wall at a steep angle. Whether the ladder is 2 m or 10 m long, if the angle with the ground is the same, the ladder climbs the same fraction of its length up the wall. That fraction is the sine of the angle.",
+      "howItWorks": [
+        "Label the sides relative to the angle θ: opposite (across from θ), adjacent (next to θ, not the hypotenuse), hypotenuse (across from the right angle).",
+        "Remember SOH-CAH-TOA: Sin = Opp/Hyp, Cos = Adj/Hyp, Tan = Opp/Adj.",
+        "Standard values for sin at 0°, 30°, 45°, 60°, 90° are √0/2, √1/2, √2/2, √3/2, √4/2, that is 0, ½, √2/2, √3/2, 1.",
+        "Cosine runs the same list backwards: cos 0° = 1, cos 30° = √3/2, cos 45° = √2/2, cos 60° = ½, cos 90° = 0.",
+        "Tangent = sin ÷ cos: tan 0° = 0, tan 30° = 1/√3, tan 45° = 1, tan 60° = √3, and tan 90° is undefined.",
+        "Beyond 90°, use the quadrant rule “All Students Take Coffee”: in quadrants 1, 2, 3, 4 respectively All, Sin, Tan, Cos are positive."
+      ],
+      "whyItWorks": "45°: an isosceles right triangle with legs 1 has hypotenuse √2 (Pythagoras). So sin 45° = cos 45° = 1/√2 = √2/2, and tan 45° = 1.\n\n30° and 60°: cut an equilateral triangle of side 2 in half. You get a right triangle with hypotenuse 2, short side 1 and height √(4 − 1) = √3. Its angles are 30°, 60° and 90°. Reading off: sin 30° = 1/2, sin 60° = √3/2, cos 30° = √3/2, cos 60° = 1/2.\n\nCosine reverses sine because the two acute angles of a right triangle add to 90°, and the side opposite one is adjacent to the other: cos θ = sin(90° − θ).",
+      "formulas": [
+        {
+          "id": "trig-ratios",
+          "name": "The three primary ratios",
+          "expression": "sin θ = O/H,  cos θ = A/H,  tan θ = O/A",
+          "variables": [
+            {
+              "symbol": "O",
+              "meaning": "side opposite θ"
+            },
+            {
+              "symbol": "A",
+              "meaning": "side adjacent to θ"
+            },
+            {
+              "symbol": "H",
+              "meaning": "hypotenuse"
+            }
+          ]
+        },
+        {
+          "id": "pythagorean-identity",
+          "name": "Pythagorean identity",
+          "expression": "sin²θ + cos²θ = 1",
+          "variables": [
+            {
+              "symbol": "θ",
+              "meaning": "any angle"
+            }
+          ],
+          "notes": "Divide by H² in O² + A² = H². Dividing by cos²θ instead gives 1 + tan²θ = sec²θ.",
+          "example": "If sin θ = 3/5 (θ acute), cos θ = √(1 − 9/25) = 4/5."
+        },
+        {
+          "id": "complement",
+          "name": "Complementary angles",
+          "expression": "sin(90° − θ) = cos θ,  tan(90° − θ) = cot θ",
+          "variables": [
+            {
+              "symbol": "θ",
+              "meaning": "an angle between 0° and 90°"
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ramps and roads",
+          "body": "Accessibility guidelines in many countries limit wheelchair ramps to slopes of about 1:12, which is an angle with tan θ = 1/12, about 4.8°."
+        },
+        {
+          "title": "Sound and alternating current",
+          "body": "Sine is not only about triangles: as a point moves round a circle, its height traces a sine wave. Mains electricity, sound waves and vibrations are all described by sines."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "root-pattern",
+          "name": "The √n/2 pattern",
+          "normal": "Rebuild the 30-60-90 and 45-45-90 triangles each time and read off the ratios.",
+          "shortcut": "For 0°, 30°, 45°, 60°, 90°, write √0, √1, √2, √3, √4, all over 2. That is sine. Reverse it for cosine. Divide for tangent.",
+          "why": "It reproduces exactly the values the two special triangles give: 0, 1/2, √2/2, √3/2, 1.",
+          "validWhen": "You need the five standard angles.",
+          "notWhen": "Other angles: 20° or 50° have no simple surd form; use a calculator or table.",
+          "examples": [
+            "sin 60° = √3/2 ≈ 0.866",
+            "cos 60° = √1/2 = 0.5",
+            "tan 30° = (1/2) ÷ (√3/2) = 1/√3 ≈ 0.577"
+          ]
+        },
+        {
+          "id": "astc",
+          "name": "All Students Take Coffee",
+          "normal": "Draw the unit circle and work out the signs of x and y in each quadrant.",
+          "shortcut": "Quadrant I: All positive. II: only Sin. III: only Tan. IV: only Cos. Then use the reference angle (the acute angle to the x-axis).",
+          "why": "On the unit circle, cos θ is the x-coordinate and sin θ the y-coordinate; their signs follow the quadrant, and tan = y/x.",
+          "validWhen": "Angles between 0° and 360° (or any angle after removing whole turns).",
+          "notWhen": "You need values, not just signs; the rule gives the sign, the reference angle gives the size.",
+          "examples": [
+            "cos 120° = −cos 60° = −1/2",
+            "sin 210° = −sin 30° = −1/2",
+            "tan 135° = −tan 45° = −1"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "sin(A + B) = sin A + sin B.",
+          "fact": "sin 30° + sin 60° ≈ 1.366, but sin 90° = 1. The correct rule is sin(A + B) = sin A cos B + cos A sin B."
+        },
+        {
+          "myth": "Trigonometry only applies to right triangles.",
+          "fact": "The ratios are defined using right triangles, but via the unit circle they apply to any angle, and the laws of sines and cosines solve any triangle."
+        },
+        {
+          "myth": "sin θ can be greater than 1 for large angles.",
+          "fact": "Sine and cosine are always between −1 and 1, because a leg can never exceed the hypotenuse."
+        }
+      ],
+      "questions": [
+        {
+          "id": "trig-standard-values:q1",
+          "type": "numeric",
+          "prompt": "Evaluate sin 60° × cos 30°.",
+          "answer": 0.75,
+          "explanation": "(√3/2)(√3/2) = 3/4 = 0.75.",
+          "difficulty": 1
+        },
+        {
+          "id": "trig-standard-values:q2",
+          "type": "numeric",
+          "prompt": "Evaluate sin²30° + cos²30°.",
+          "answer": 1,
+          "explanation": "The Pythagorean identity gives 1 for any angle. Check: 1/4 + 3/4 = 1.",
+          "difficulty": 1
+        },
+        {
+          "id": "trig-standard-values:q3",
+          "type": "numeric",
+          "prompt": "What is cos 120°?",
+          "answer": -0.5,
+          "explanation": "120° is in quadrant II, where cosine is negative. Reference angle 60°: cos 120° = −cos 60° = −0.5.",
+          "difficulty": 2
+        },
+        {
+          "id": "trig-standard-values:q4",
+          "type": "mcq",
+          "prompt": "If sin θ = 5/13 and θ is acute, what is tan θ?",
+          "options": [
+            "5/12",
+            "12/13",
+            "13/5",
+            "12/5"
+          ],
+          "answer": 0,
+          "explanation": "Opposite 5, hypotenuse 13, so adjacent = 12 (a 5-12-13 triangle). tan θ = 5/12.",
+          "difficulty": 2
+        },
+        {
+          "id": "trig-standard-values:q5",
+          "type": "mcq",
+          "prompt": "Which value is tan 60°?",
+          "options": [
+            "1/√3",
+            "1",
+            "√3",
+            "√3/2"
+          ],
+          "answer": 2,
+          "explanation": "tan 60° = sin 60°/cos 60° = (√3/2)/(1/2) = √3.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "geo-pythagoras",
+          "type": "prerequisite"
+        },
+        {
+          "id": "geo-triangle-angles",
+          "type": "prerequisite"
+        },
+        {
+          "id": "trig-heights-distances",
+          "type": "leads-to"
+        }
+      ],
+      "advanced": "On the unit circle (radius 1, centre at the origin), the point at angle θ from the positive x-axis has coordinates (cos θ, sin θ). This definition works for every real angle and makes sine and cosine periodic with period 360° (2π radians).\n\nIn radians, an angle is arc length ÷ radius, so 180° = π. Calculus is far cleaner in radians: the derivative of sin x is cos x only when x is in radians. For small angles in radians, sin x ≈ x and cos x ≈ 1 − x²/2, approximations used constantly in physics, for example to analyse pendulums.\n\nEuler's formula e^(iθ) = cos θ + i sin θ connects trigonometry, exponentials and complex numbers, and underpins electrical engineering and signal processing.",
+      "revision": [
+        "SOH-CAH-TOA.",
+        "sin: √0/2, √1/2, √2/2, √3/2, √4/2 for 0°, 30°, 45°, 60°, 90°.",
+        "cos is the same list reversed; tan = sin/cos.",
+        "sin²θ + cos²θ = 1.",
+        "sin(90° − θ) = cos θ.",
+        "All Students Take Coffee: signs by quadrant."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Algebra and Trigonometry 2e, Ch. 7: The Unit Circle",
+          "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "trig-heights-distances",
+      "subjectId": "trigonometry",
+      "title": "Heights and Distances",
+      "summary": "Measure a tree, a tower or a cliff without climbing it, using an angle, a distance and the tangent ratio.",
+      "level": "intermediate",
+      "minutes": 11,
+      "tags": [
+        "heights and distances",
+        "angle of elevation",
+        "angle of depression",
+        "surveying",
+        "tangent",
+        "trigonometry"
+      ],
+      "aliases": [
+        "elevation",
+        "depression",
+        "clinometer"
+      ],
+      "whatIsIt": "The angle of elevation is the angle you look up through, from the horizontal, to see something above you. The angle of depression is the angle you look down through to see something below. With one measured angle and one measured distance, trigonometry gives the unknown height or distance. This is how surveyors, navigators and engineers measured mountains and buildings long before lasers.",
+      "imagine": "You stand 20 m from a tree and look up at its top. If you had to tilt your head through exactly 45°, the tree's height above your eyes must also be 20 m: at 45° the rise equals the run.",
+      "howItWorks": [
+        "Draw the right triangle: the horizontal ground (adjacent), the vertical height (opposite) and the line of sight (hypotenuse).",
+        "Measure the angle of elevation θ with a clinometer, theodolite or phone app, and the horizontal distance d to the base.",
+        "Height above eye level h = d × tan θ. Add the observer's eye height for the total height.",
+        "For a line of sight with known length L (a kite string, a ramp), use h = L × sin θ.",
+        "Angle of depression from a high point equals the angle of elevation from the low point (alternate angles between parallel horizontals)."
+      ],
+      "whyItWorks": "tan θ is the ratio opposite ÷ adjacent for every right triangle with angle θ, regardless of size. So once the angle is known, the height is simply the distance scaled by that fixed ratio.\n\nWhen the base cannot be reached (a mountain across a valley), measure the angle from two points a known distance apart. Two equations, h = x tan α and h = (x + s) tan β, can be solved for both the height h and the unknown distance x.",
+      "formulas": [
+        {
+          "id": "height-tan",
+          "name": "Height from angle of elevation",
+          "expression": "h = d × tan θ",
+          "variables": [
+            {
+              "symbol": "h",
+              "meaning": "height above eye level",
+              "unit": "m"
+            },
+            {
+              "symbol": "d",
+              "meaning": "horizontal distance to the base",
+              "unit": "m"
+            },
+            {
+              "symbol": "θ",
+              "meaning": "angle of elevation"
+            }
+          ],
+          "example": "d = 10 m, θ = 60°: h = 10√3 ≈ 17.32 m."
+        },
+        {
+          "id": "two-angles",
+          "name": "Height from two observations",
+          "expression": "h = s × tan α × tan β ÷ (tan α − tan β)",
+          "variables": [
+            {
+              "symbol": "s",
+              "meaning": "distance between the two observation points (in line with the base)",
+              "unit": "m"
+            },
+            {
+              "symbol": "α",
+              "meaning": "larger angle (nearer point)"
+            },
+            {
+              "symbol": "β",
+              "meaning": "smaller angle (farther point)"
+            }
+          ],
+          "notes": "Derived by eliminating the unknown distance x from h = x tan α and h = (x + s) tan β."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Measuring a building with a phone",
+          "body": "Stand 30 m from a building, hold a clinometer app at eye height 1.5 m and read 35°. Height ≈ 30 × tan 35° + 1.5 ≈ 30 × 0.700 + 1.5 ≈ 22.5 m."
+        },
+        {
+          "title": "Lighthouses and ships",
+          "body": "A keeper 50 m above the sea sees a boat at an angle of depression of 30°. The boat is 50 ÷ tan 30° = 50√3 ≈ 86.6 m away horizontally."
+        },
+        {
+          "title": "Surveying history",
+          "body": "The Great Trigonometrical Survey of India (begun 1802) measured the subcontinent through chains of triangles and, in the 1850s, computed Peak XV, later named Everest, as the world's highest mountain."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "special-angles",
+          "name": "Special-angle ratios",
+          "normal": "Look up or calculate tan θ for every problem.",
+          "shortcut": "At 45°, height = distance. At 30°, height = distance ÷ √3 (≈ 0.577 × distance). At 60°, height = distance × √3 (≈ 1.732 × distance).",
+          "why": "tan 45° = 1, tan 30° = 1/√3, tan 60° = √3.",
+          "validWhen": "The angle is exactly 30°, 45° or 60°, which exam problems usually choose.",
+          "notWhen": "Real measurements give other angles; then use a calculator.",
+          "examples": [
+            "Shadow equals pole height → sun at 45°",
+            "d = 30 m, θ = 30° → h = 10√3 ≈ 17.3 m"
+          ]
+        },
+        {
+          "id": "thirty-sixty",
+          "name": "The 30°–60° walk",
+          "normal": "Set up two tangent equations and solve simultaneously.",
+          "shortcut": "If the elevation changes from 30° to 60° as you walk a distance s straight towards the object, its height is h = (√3/2) × s, and you are then s/2 from the base.",
+          "why": "From h = x√3 and h = (x + s)/√3, we get 3x = x + s, so x = s/2 and h = (√3/2)s.",
+          "validWhen": "The angles are exactly 30° and 60° and you walk directly towards the base on level ground.",
+          "notWhen": "Other angle pairs; use the general two-angle formula.",
+          "examples": [
+            "s = 40 m → h = 20√3 ≈ 34.64 m",
+            "s = 100 m → h ≈ 86.6 m"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "The angle of depression is measured from the vertical.",
+          "fact": "Both elevation and depression are measured from the horizontal line through the observer's eye."
+        },
+        {
+          "myth": "The calculated height is the height of the object.",
+          "fact": "It is the height above the observer's eye. Add eye height unless you measured from ground level."
+        }
+      ],
+      "questions": [
+        {
+          "id": "trig-heights-distances:q1",
+          "type": "numeric",
+          "prompt": "From 10 m away, the angle of elevation to a tree top is 60° (measured from ground level). Find the height to 2 decimal places, in metres.",
+          "answer": 17.32,
+          "tolerance": 0.02,
+          "unit": "m",
+          "explanation": "h = 10 × tan 60° = 10√3 ≈ 17.32 m.",
+          "difficulty": 1
+        },
+        {
+          "id": "trig-heights-distances:q2",
+          "type": "numeric",
+          "prompt": "A kite string 100 m long makes 30° with the ground. How high is the kite, in metres (ignore sag)?",
+          "answer": 50,
+          "unit": "m",
+          "explanation": "The string is the hypotenuse: h = 100 × sin 30° = 50 m.",
+          "difficulty": 1
+        },
+        {
+          "id": "trig-heights-distances:q3",
+          "type": "mcq",
+          "prompt": "A vertical pole casts a shadow equal to its own height. What is the sun's angle of elevation?",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "answer": 1,
+          "explanation": "tan θ = height/shadow = 1, so θ = 45°.",
+          "difficulty": 1
+        },
+        {
+          "id": "trig-heights-distances:q4",
+          "type": "numeric",
+          "prompt": "Walking 40 m straight towards a tower, the elevation of its top changes from 30° to 60°. Find the tower's height, to 2 decimal places, in metres.",
+          "answer": 34.64,
+          "tolerance": 0.02,
+          "unit": "m",
+          "explanation": "Using the 30°–60° walk: h = (√3/2) × 40 = 20√3 ≈ 34.64 m.",
+          "difficulty": 3
+        }
+      ],
+      "related": [
+        {
+          "id": "trig-standard-values",
+          "type": "prerequisite"
+        },
+        {
+          "id": "space-orbits",
+          "type": "related",
+          "note": "Astronomers used the same idea (parallax) to measure distances to stars."
+        },
+        {
+          "id": "geo-pythagoras",
+          "type": "related",
+          "note": "Line of sight, height and ground distance form a right triangle."
+        }
+      ],
+      "advanced": "Astronomers extend this to parallax. As Earth orbits the Sun, a nearby star appears to shift against distant background stars. With the Earth–Sun distance as the baseline and the measured shift angle p, distance = baseline ÷ tan p. A star with a parallax of one arcsecond is one parsec away, about 3.26 light-years. The Gaia spacecraft has measured parallaxes for over a billion stars.\n\nReal surveys must also correct for atmospheric refraction, which bends light and makes objects appear higher, and for Earth's curvature over long distances.",
+      "revision": [
+        "Elevation and depression are measured from the horizontal.",
+        "h = d tan θ; with the line of sight L, h = L sin θ.",
+        "Add the observer's eye height.",
+        "Depression from above = elevation from below.",
+        "30°→60° walk of s: h = (√3/2)s.",
+        "Two angles solve for both height and distance."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Algebra and Trigonometry 2e, Ch. 7.2: Right Triangle Trigonometry",
+          "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    }
+  ]
+}

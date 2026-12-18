@@ -1,0 +1,159 @@
+{
+  "packId": "core-materials",
+  "version": 1,
+  "title": "From Raw Materials to Civilization",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "mfg-cement-concrete",
+      "subjectId": "materials",
+      "title": "Limestone to Cement to Concrete",
+      "summary": "The most-used building material on Earth starts as rock baked at 1450 °C. Follow the journey and the chemistry that makes it set hard.",
+      "level": "intermediate",
+      "minutes": 14,
+      "tags": ["cement", "concrete", "limestone", "clinker", "hydration", "reinforced concrete", "construction", "materials"],
+      "aliases": ["how cement is made", "why does cement harden", "portland cement", "rcc"],
+      "safety": "Wet cement and concrete are strongly alkaline and can cause serious skin burns and eye damage. Wear gloves, long sleeves and eye protection, and wash off splashes promptly.",
+      "whatIsIt": "Cement is a fine grey powder that reacts with water to form a hard, stone-like binder. Concrete is cement mixed with water, sand and gravel (called aggregates). The cement paste coats the aggregates and glues them into an artificial rock.\n\nConcrete is the most widely used construction material in the world. Modern Portland cement was patented by Joseph Aspdin in England in 1824, but the Romans built with a lime-and-volcanic-ash concrete two thousand years ago; the Pantheon's dome in Rome is still the largest unreinforced concrete dome ever built.",
+      "imagine": "Think of concrete like a fruit cake: the gravel and sand are the nuts and fruit, and the cement paste is the batter that binds them. Just as a cake needs the right amount of batter and must be baked properly, concrete needs the right water-to-cement balance and must cure properly to become strong.",
+      "howItWorks": [
+        "Quarry and crush limestone (mainly calcium carbonate) and clay or shale (which supply silica, alumina and iron oxide).",
+        "Grind them together into a fine raw meal in carefully controlled proportions.",
+        "Feed the meal into a long rotating kiln. Around 900 °C, limestone breaks down to lime (CaO), releasing carbon dioxide.",
+        "At about 1450 °C, lime combines with silica and other oxides to form marble-sized lumps called clinker, rich in calcium silicates.",
+        "Cool the clinker and grind it with a few per cent gypsum, which controls how quickly the cement sets. This powder is cement.",
+        "To make concrete, mix cement, sand, gravel and water. Place it in moulds (formwork), compact it to remove air, and keep it moist while it cures."
+      ],
+      "whyItWorks": "Concrete does not harden by drying. It hardens by hydration, a chemical reaction between cement minerals and water. The main products are calcium silicate hydrate (C-S-H), a gel that grows as interlocking needles and sheets binding everything together, and calcium hydroxide.\n\nBecause hydration needs water, freshly placed concrete must be kept moist (cured) for days. If it dries out too soon, hydration stops early and the concrete ends up weaker. Strength keeps growing for weeks; engineers usually specify it at 28 days.\n\nToo much water makes concrete easy to pour but leaves pores when the extra water evaporates, reducing strength. A lower water-to-cement ratio gives stronger, more durable concrete.",
+      "formulas": [
+        {
+          "id": "calcination-co2",
+          "name": "CO₂ released by calcination",
+          "expression": "mass CO₂ = mass CaCO₃ × 44 ÷ 100",
+          "variables": [
+            { "symbol": "44", "meaning": "molar mass of CO₂", "unit": "g/mol" },
+            { "symbol": "100", "meaning": "molar mass of CaCO₃", "unit": "g/mol" }
+          ],
+          "notes": "This is chemistry, unavoidable even with clean fuel. Kiln fuel adds more emissions.",
+          "example": "Calcining 1 tonne of pure limestone releases 0.44 tonnes of CO₂ and leaves 0.56 tonnes of lime."
+        },
+        {
+          "id": "wc-ratio",
+          "name": "Water–cement ratio",
+          "expression": "w/c = mass of water ÷ mass of cement",
+          "variables": [
+            { "symbol": "w/c", "meaning": "water–cement ratio (typically about 0.4–0.6)" }
+          ],
+          "notes": "Lower w/c → stronger and more durable, but stiffer to place."
+        }
+      ],
+      "equations": [
+        "CaCO₃ → CaO + CO₂ [~900 °C]",
+        "3CaO + SiO₂ → Ca₃SiO₅ [~1450 °C]",
+        "2Ca₃SiO₅ + 6H₂O → Ca₃Si₂O₇·3H₂O + 3Ca(OH)₂",
+        "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"
+      ],
+      "examples": [
+        { "title": "Reinforced concrete (RCC)", "body": "Concrete is strong when squeezed but weak when stretched; its tensile strength is only about a tenth of its compressive strength. Steel bars placed where tension occurs carry those forces. It works partly because steel and concrete expand by almost the same amount when heated, so they don't crack apart with temperature changes." },
+        { "title": "Dams and bridges", "body": "Large dams use concrete mixes designed to produce less heat during hydration, because massive pours can crack if the inside gets much hotter than the surface." },
+        { "title": "Climate impact", "body": "Cement production is responsible for roughly 7–8% of global carbon dioxide emissions, more than half of it from the limestone chemistry itself. Researchers are developing blended cements using fly ash, slag or calcined clay, and capturing kiln CO₂." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Cement and concrete are the same thing.", "fact": "Cement is one ingredient, typically 10–15% of concrete. Concrete is cement plus water, sand and gravel." },
+        { "myth": "Concrete hardens by drying out.", "fact": "It hardens by chemical reaction with water. Concrete even sets underwater, and drying too early weakens it." },
+        { "myth": "Adding more water makes stronger concrete because it mixes better.", "fact": "Excess water increases porosity and reduces strength and durability." }
+      ],
+      "questions": [
+        { "id": "mfg-cement-concrete:q1", "type": "mcq", "prompt": "How does concrete harden?", "options": ["By drying in the air", "By hydration, a chemical reaction between cement and water", "By cooling", "By absorbing oxygen"], "answer": 1, "explanation": "Cement minerals react with water to form calcium silicate hydrate, which binds the mix.", "difficulty": 1 },
+        { "id": "mfg-cement-concrete:q2", "type": "mcq", "prompt": "Why is gypsum added to cement clinker?", "options": ["To add colour", "To control the setting time", "To make it waterproof", "To reduce its weight"], "answer": 1, "explanation": "Without gypsum, one of the clinker minerals reacts with water so fast that the cement would stiffen almost immediately (flash set).", "difficulty": 2 },
+        { "id": "mfg-cement-concrete:q3", "type": "numeric", "prompt": "Heating 100 kg of pure calcium carbonate (CaCO₃ → CaO + CO₂) releases how many kg of CO₂? (Molar masses: CaCO₃ = 100, CO₂ = 44)", "answer": 44, "unit": "kg", "explanation": "Mass is conserved in the ratio of molar masses: 100 kg × 44/100 = 44 kg CO₂, leaving 56 kg CaO.", "difficulty": 2 },
+        { "id": "mfg-cement-concrete:q4", "type": "truefalse", "prompt": "Plain concrete is strong in tension (when stretched).", "answer": false, "explanation": "It is strong in compression but weak in tension, which is why steel reinforcement is added.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-balancing-equations", "type": "prerequisite" },
+        { "id": "mfg-iron-steel", "type": "related", "note": "Steel reinforcement makes RCC." },
+        { "id": "chem-rusting", "type": "related", "note": "Rusting rebar cracks concrete from inside." },
+        { "id": "anat-skeleton", "type": "related", "note": "Bone is a natural composite like RCC." }
+      ],
+      "advanced": "Cement chemists use a shorthand: C = CaO, S = SiO₂, A = Al₂O₃, F = Fe₂O₃, H = H₂O. Clinker's main phases are alite (C₃S, which gives early strength), belite (C₂S, slower strength gain), tricalcium aluminate (C₃A, reacts fastest and is controlled by gypsum) and ferrite (C₄AF). The hydration product is written C-S-H with hyphens because its composition varies.\n\nThe calcium hydroxide formed during hydration keeps concrete's pore water at about pH 12.5–13, which forms a protective film on steel reinforcement. Over decades, CO₂ from the air slowly converts calcium hydroxide to calcium carbonate (carbonation). When this front reaches the steel, the pH drops, the protective film breaks down and rebar can start to rust, which is why building codes specify minimum concrete cover over reinforcement.",
+      "revision": [
+        "Limestone + clay → kiln (~1450 °C) → clinker → grind with gypsum → cement.",
+        "Calcination: CaCO₃ → CaO + CO₂ (unavoidable CO₂).",
+        "Concrete = cement + water + sand + gravel.",
+        "Hardens by hydration, not drying; cure it moist.",
+        "Lower water–cement ratio → stronger concrete.",
+        "Strong in compression, weak in tension → steel reinforcement."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 18: Representative Metals, Metalloids, and Nonmetals (calcium compounds)", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    },
+    {
+      "id": "mfg-iron-steel",
+      "subjectId": "materials",
+      "title": "Iron Ore to Steel",
+      "summary": "How a blast furnace strips oxygen from rock to free iron, why that iron is brittle, and how controlling carbon turns it into steel.",
+      "level": "intermediate",
+      "minutes": 14,
+      "tags": ["iron", "steel", "blast furnace", "smelting", "reduction", "carbon", "alloy", "recycling", "materials"],
+      "aliases": ["how steel is made", "blast furnace", "smelting", "pig iron"],
+      "whatIsIt": "Iron is the fourth most abundant element in Earth's crust, but it is almost never found as a metal. It is locked up in ores, mainly oxides such as haematite (Fe₂O₃) and magnetite (Fe₃O₄). Smelting removes the oxygen to free the iron.\n\nSteel is iron with a small, controlled amount of carbon (usually well under 1%, and by definition no more than about 2%), often with other elements added. It is the backbone of buildings, bridges, ships, cars, railways and machines.",
+      "imagine": "Iron ore is iron that has been married to oxygen for billions of years. A blast furnace is a matchmaker that introduces the oxygen to a more attractive partner, carbon monoxide, which carries the oxygen away and leaves the iron single and free.",
+      "howItWorks": [
+        "Iron ore, coke (nearly pure carbon made by heating coal) and limestone are loaded into the top of a tall blast furnace.",
+        "Hot air is blasted in near the bottom. Coke burns to carbon dioxide, releasing intense heat, and the CO₂ reacts with more hot coke to make carbon monoxide.",
+        "Carbon monoxide rises through the furnace and removes oxygen from the iron oxide, leaving molten iron that trickles to the bottom.",
+        "Limestone breaks down to lime, which combines with sandy impurities (silica) to form a molten slag that floats on the iron and is drained off.",
+        "The result, pig iron, contains about 4% carbon, which makes it hard but brittle.",
+        "In a basic oxygen furnace, pure oxygen is blown through the molten iron to burn off most of the carbon, producing steel. Alloying elements are then added to give the required properties."
+      ],
+      "whyItWorks": "Carbon (as carbon monoxide) binds oxygen more strongly than iron does at furnace temperatures, so it can pull oxygen away from iron oxide. This is a reduction reaction: iron gains electrons as it loses oxygen, the reverse of rusting.\n\nCarbon content controls steel's behaviour. Iron atoms form a crystal lattice; small carbon atoms squeeze between them and make it harder for layers of iron atoms to slide past each other, raising strength and hardness. Too much carbon, as in pig iron, makes the metal brittle. Heat treatment (quenching and tempering) changes the crystal structure further, letting the same steel be made soft enough to bend or hard enough to cut.",
+      "formulas": [],
+      "equations": [
+        "C + O₂ → CO₂",
+        "CO₂ + C → 2CO",
+        "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+        "CaCO₃ → CaO + CO₂",
+        "CaO + SiO₂ → CaSiO₃",
+        "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O"
+      ],
+      "examples": [
+        { "title": "Stainless and special steels", "body": "Adding chromium (at least about 10.5%) gives stainless steel; manganese adds toughness for railway points; tungsten and vanadium make tool steels that stay hard at high temperatures." },
+        { "title": "Recycling", "body": "Electric arc furnaces melt scrap steel using huge electrical currents. Steel is magnetic, easy to separate, and can be recycled repeatedly, so a large share of the world's steel is made from scrap." },
+        { "title": "Ancient Indian metallurgy", "body": "Wootz steel from southern India was prized across the ancient world for blades. The Iron Pillar in Delhi, about 1 600 years old, has resisted rusting remarkably well, which researchers attribute to a protective phosphorus-rich surface layer." },
+        { "title": "Green steel", "body": "Steelmaking produces roughly 7–9% of global CO₂ emissions. New plants are testing hydrogen instead of carbon to reduce iron ore, producing water vapour instead of CO₂ (last equation)." }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        { "myth": "Iron and steel are the same thing.", "fact": "Steel is an alloy of iron with carefully controlled carbon and often other elements. Its properties are very different from pure iron or pig iron." },
+        { "myth": "More carbon always makes steel better.", "fact": "More carbon increases hardness but reduces toughness and weldability. Most structural steel has only about 0.1–0.3% carbon." },
+        { "myth": "The coke in a blast furnace is just fuel.", "fact": "It is fuel, a source of the reducing agent carbon monoxide, and a structural support that keeps the furnace contents permeable to gases." }
+      ],
+      "questions": [
+        { "id": "mfg-iron-steel:q1", "type": "mcq", "prompt": "What is the main substance that removes oxygen from iron ore in a blast furnace?", "options": ["Oxygen", "Carbon monoxide", "Limestone", "Nitrogen"], "answer": 1, "explanation": "CO reduces iron oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂.", "difficulty": 1 },
+        { "id": "mfg-iron-steel:q2", "type": "mcq", "prompt": "Why is limestone added to the blast furnace?", "options": ["To make the iron harder", "To form slag that removes silica impurities", "As the main fuel", "To add carbon to the iron"], "answer": 1, "explanation": "Limestone decomposes to CaO, which reacts with silica to form calcium silicate slag.", "difficulty": 1 },
+        { "id": "mfg-iron-steel:q3", "type": "numeric", "prompt": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, how many moles of CO are needed per mole of iron produced?", "answer": 1.5, "explanation": "3 mol CO produce 2 mol Fe, so 3 ÷ 2 = 1.5 mol CO per mol Fe.", "difficulty": 2 },
+        { "id": "mfg-iron-steel:q4", "type": "truefalse", "prompt": "Pig iron straight from the blast furnace is brittle because it contains about 4% carbon.", "answer": true, "explanation": "The high carbon content forms hard but brittle phases. Steelmaking lowers it.", "difficulty": 1 }
+      ],
+      "related": [
+        { "id": "chem-rusting", "type": "related", "note": "Smelting is rusting run backwards." },
+        { "id": "chem-balancing-equations", "type": "prerequisite" },
+        { "id": "mfg-cement-concrete", "type": "related" },
+        { "id": "eng-electric-motor", "type": "applies-in", "note": "Electrical steel forms motor cores." }
+      ],
+      "advanced": "The iron–carbon phase diagram maps which crystal structures exist at each temperature and carbon content. Below 912 °C pure iron is body-centred cubic (ferrite), which holds very little carbon; above it, face-centred cubic (austenite), which holds much more. Rapidly quenching hot austenitic steel traps carbon in a distorted, very hard structure called martensite. Tempering (reheating moderately) relieves some of the strain, trading a little hardness for much-needed toughness. Blacksmiths exploited these transformations for millennia by watching colours and quenching in water or oil.\n\nThe Ellingham diagram shows why carbon can reduce iron oxide but not aluminium oxide: the free energy of forming CO becomes more negative with temperature, eventually undercutting that of iron oxides but never that of aluminium oxide. Aluminium must therefore be extracted by electrolysis.",
+      "revision": [
+        "Ores: haematite Fe₂O₃, magnetite Fe₃O₄.",
+        "Blast furnace: coke → CO; CO reduces Fe₂O₃ to Fe.",
+        "Limestone → lime → removes silica as slag.",
+        "Pig iron ~4% C, brittle; oxygen blowing lowers carbon → steel.",
+        "Carbon and alloying elements tune strength, hardness and toughness.",
+        "Scrap recycling in electric arc furnaces; hydrogen reduction is emerging."
+      ],
+      "sources": [
+        { "title": "OpenStax Chemistry 2e, Ch. 19.1: Occurrence, Preparation, and Properties of Transition Metals", "url": "https://openstax.org/details/books/chemistry-2e", "license": "CC BY 4.0" }
+      ]
+    }
+  ]
+}

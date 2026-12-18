@@ -1,0 +1,1026 @@
+{
+  "packId": "core-life",
+  "version": 1,
+  "title": "Core Biology and Human Anatomy",
+  "license": "Original content © Spark contributors, CC BY 4.0",
+  "lessons": [
+    {
+      "id": "bio-cell",
+      "subjectId": "biology",
+      "title": "The Cell: Life's Basic Unit",
+      "summary": "What cells are, what their parts do, how plant and animal cells differ, and why cells are so small.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": [
+        "cell",
+        "organelles",
+        "nucleus",
+        "mitochondria",
+        "membrane",
+        "prokaryote",
+        "eukaryote",
+        "biology"
+      ],
+      "aliases": [
+        "cells",
+        "cell structure",
+        "cell biology"
+      ],
+      "whatIsIt": "A cell is the smallest unit that can carry out all the processes of life: taking in energy, growing, responding and reproducing. Some organisms, like bacteria, are a single cell. Your body is made of roughly 30 trillion of them, of around 200 main types, from nerve cells a metre long to red blood cells too small to see.\n\nCell theory, developed in the 1830s–1850s by Schleiden, Schwann and Virchow, states that all living things are made of cells and that every cell comes from an existing cell.",
+      "imagine": "Picture a cell as a walled city. The membrane is the city wall with guarded gates. The nucleus is the library holding the master plans (DNA). Ribosomes are workshops building proteins from copied instructions. Mitochondria are power stations. The endoplasmic reticulum and Golgi apparatus are the factory floor and the post office that package and ship products.",
+      "howItWorks": [
+        "The cell membrane, a double layer of fatty molecules with embedded proteins, controls what enters and leaves.",
+        "The nucleus stores DNA. Genes are copied into messenger RNA, which travels out to ribosomes.",
+        "Ribosomes read the RNA and link amino acids into proteins, the molecules that do most of the cell's work.",
+        "The endoplasmic reticulum folds and modifies proteins and makes lipids; the Golgi apparatus sorts and ships them.",
+        "Mitochondria break down food molecules using oxygen to make ATP, the cell's energy currency.",
+        "Plant cells also have a rigid cellulose cell wall, chloroplasts for photosynthesis, and a large central vacuole that keeps the cell firm."
+      ],
+      "whyItWorks": "Cells stay small because of a geometric limit. A cell gets its food and oxygen, and gets rid of waste, through its surface. But its needs depend on its volume. As a cell grows, volume grows with the cube of its width while surface area grows only with the square. Double the width and the volume rises eightfold but the surface only fourfold. Beyond a certain size the surface cannot keep up, so large organisms are built from many small cells rather than a few giant ones.\n\nCompartments (organelles) let eukaryotic cells run incompatible chemical processes side by side, much as a city separates its kitchens from its incinerators.",
+      "formulas": [
+        {
+          "id": "sa-v",
+          "name": "Surface area to volume ratio of a cube",
+          "expression": "SA : V = 6s² : s³ = 6/s",
+          "variables": [
+            {
+              "symbol": "s",
+              "meaning": "side length",
+              "unit": "µm"
+            }
+          ],
+          "notes": "The ratio halves every time the side length doubles.",
+          "example": "s = 1 → ratio 6; s = 2 → ratio 3; s = 10 → ratio 0.6."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Red blood cells",
+          "body": "Mature human red blood cells lose their nucleus and most organelles, leaving more room for haemoglobin. Their flattened disc shape increases surface area for oxygen exchange and lets them fold through narrow capillaries."
+        },
+        {
+          "title": "Antibiotics",
+          "body": "Many antibiotics target structures bacteria have and our cells lack, such as the bacterial cell wall or bacterial ribosomes. That is why they can kill bacteria without killing us, and why they do nothing against viruses."
+        },
+        {
+          "title": "Wilting plants",
+          "body": "When a plant lacks water, its central vacuoles shrink, the cells lose firmness, and the leaves droop. Watering refills them within hours."
+        }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        {
+          "myth": "Viruses are tiny cells.",
+          "fact": "Viruses are not cells. They have no metabolism of their own and can only reproduce by hijacking a host cell's machinery."
+        },
+        {
+          "myth": "Only animal cells have mitochondria; plants have chloroplasts instead.",
+          "fact": "Plant cells have both. Chloroplasts make sugar from light; mitochondria release energy from that sugar."
+        },
+        {
+          "myth": "Bigger animals have bigger cells.",
+          "fact": "An elephant's cells are about the same size as a mouse's. Elephants simply have far more of them."
+        }
+      ],
+      "questions": [
+        {
+          "id": "bio-cell:q1",
+          "type": "mcq",
+          "prompt": "Which organelle produces most of the ATP in a human cell?",
+          "options": [
+            "Nucleus",
+            "Ribosome",
+            "Mitochondrion",
+            "Golgi apparatus"
+          ],
+          "answer": 2,
+          "explanation": "Mitochondria carry out aerobic respiration, producing most of the cell's ATP.",
+          "difficulty": 1
+        },
+        {
+          "id": "bio-cell:q2",
+          "type": "mcq",
+          "prompt": "Which three structures are found in typical plant cells but not animal cells?",
+          "options": [
+            "Cell wall, chloroplasts, large central vacuole",
+            "Nucleus, ribosomes, membrane",
+            "Mitochondria, Golgi, lysosomes",
+            "Cilia, centrioles, nucleus"
+          ],
+          "answer": 0,
+          "explanation": "Plants have a cellulose wall, chloroplasts and a large central vacuole.",
+          "difficulty": 1
+        },
+        {
+          "id": "bio-cell:q3",
+          "type": "numeric",
+          "prompt": "What is the surface-area-to-volume ratio of a cube with side 3 units? (as a number per unit)",
+          "answer": 2,
+          "explanation": "SA = 6 × 9 = 54; V = 27; ratio = 54/27 = 2 (which is 6/s).",
+          "difficulty": 2
+        },
+        {
+          "id": "bio-cell:q4",
+          "type": "truefalse",
+          "prompt": "Antibiotics are effective against viral infections such as the common cold.",
+          "answer": false,
+          "explanation": "Antibiotics target bacterial structures. Viruses lack them, so antibiotics have no effect on viruses.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "bio-photosynthesis",
+          "type": "leads-to"
+        },
+        {
+          "id": "anat-heart",
+          "type": "leads-to",
+          "note": "Cells form tissues, organs and organ systems."
+        },
+        {
+          "id": "chem-atoms-elements",
+          "type": "related"
+        }
+      ],
+      "advanced": "Mitochondria and chloroplasts have their own small circular DNA and divide independently, like bacteria. The endosymbiotic theory, championed by Lynn Margulis in the 1960s and now strongly supported by genetic evidence, holds that they descend from free-living bacteria engulfed by an ancestral cell more than a billion years ago.\n\nThe membrane's selective permeability comes from its structure: a phospholipid bilayer with water-loving heads facing out and water-fearing tails inside. Small non-polar molecules like O₂ and CO₂ slip through; ions and sugars need protein channels and pumps, some of which spend ATP to move substances against their concentration gradient.",
+      "revision": [
+        "All living things are made of cells; cells come from cells.",
+        "Membrane controls entry; nucleus holds DNA; ribosomes make proteins.",
+        "Mitochondria make ATP; chloroplasts make sugar from light.",
+        "Plant extras: cell wall, chloroplasts, central vacuole.",
+        "SA:V = 6/s for a cube; small cells exchange materials better.",
+        "Viruses are not cells; antibiotics don't affect them."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e, Ch. 4: Cell Structure",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "bio-photosynthesis",
+      "subjectId": "biology",
+      "title": "Photosynthesis and Respiration",
+      "summary": "How plants build sugar from air and water using sunlight, and how every living cell burns that sugar for energy.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": [
+        "photosynthesis",
+        "respiration",
+        "chlorophyll",
+        "chloroplast",
+        "glucose",
+        "oxygen",
+        "carbon dioxide",
+        "biology"
+      ],
+      "aliases": [
+        "photosynthesis",
+        "cellular respiration",
+        "calvin cycle"
+      ],
+      "whatIsIt": "Photosynthesis is the process by which plants, algae and some bacteria use light energy to make glucose from carbon dioxide and water, releasing oxygen. Respiration is the reverse: cells break down glucose with oxygen to release usable energy, producing carbon dioxide and water.\n\nTogether they form the main energy loop of life on Earth. Nearly all the food you eat, and the oxygen you breathe, trace back to photosynthesis.",
+      "imagine": "Think of photosynthesis as charging a battery with sunlight, and respiration as using that battery. The charged battery is glucose. Plants charge it in their leaves; every cell, in plants and animals alike, spends it.",
+      "howItWorks": [
+        "Chlorophyll in chloroplasts absorbs mostly red and blue light and reflects green, which is why leaves look green.",
+        "Light-dependent reactions (in the thylakoid membranes): light energy splits water molecules, releasing oxygen gas, and is stored temporarily in ATP and NADPH.",
+        "Light-independent reactions, the Calvin cycle (in the stroma): the enzyme RuBisCO fixes CO₂ from the air into organic molecules, using the ATP and NADPH to build sugars.",
+        "Plants use the sugar for energy and to build cellulose, starch, proteins and oils.",
+        "Respiration in mitochondria breaks glucose down step by step, capturing the energy in ATP."
+      ],
+      "whyItWorks": "Light carries energy. When chlorophyll absorbs a photon, an electron is lifted to a higher energy level and passed along a chain of molecules, a bit like water flowing down a series of water wheels. That flow powers the production of ATP and NADPH. To replace the lost electrons, the plant strips them from water, which is why oxygen is released.\n\nExperiments in the 1940s using oxygen-18 isotopes showed that the oxygen released comes from water, not from carbon dioxide. The carbon and most of the mass of the sugar come from CO₂ taken from the air.",
+      "formulas": [],
+      "equations": [
+        "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O"
+      ],
+      "examples": [
+        {
+          "title": "Where a tree's mass comes from",
+          "body": "In the 1640s Jan Baptist van Helmont grew a willow in a weighed pot of soil for five years. The tree gained about 74 kg; the soil lost only about 57 g. He concluded the mass came from water. We now know most of a tree's dry mass is carbon taken from the air as CO₂."
+        },
+        {
+          "title": "Food chains",
+          "body": "Grain, vegetables, milk and meat all store energy that was originally captured by photosynthesis. Fossil fuels are ancient photosynthesis, stored for millions of years."
+        },
+        {
+          "title": "Greenhouses",
+          "body": "Growers sometimes raise CO₂ levels inside greenhouses to boost photosynthesis and crop yield, provided light, water and nutrients are not the limiting factor."
+        }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        {
+          "myth": "Plants get their food from the soil.",
+          "fact": "Soil supplies water and mineral nutrients such as nitrogen and potassium. The bulk of plant mass is built from CO₂ in the air."
+        },
+        {
+          "myth": "Plants photosynthesise, and animals respire.",
+          "fact": "Plants respire too, all day and night. In daylight their photosynthesis usually outpaces respiration, so they release net oxygen."
+        },
+        {
+          "myth": "The oxygen released by plants comes from carbon dioxide.",
+          "fact": "It comes from splitting water molecules."
+        }
+      ],
+      "questions": [
+        {
+          "id": "bio-photosynthesis:q1",
+          "type": "mcq",
+          "prompt": "The oxygen released during photosynthesis comes from which molecule?",
+          "options": [
+            "Carbon dioxide",
+            "Water",
+            "Glucose",
+            "Chlorophyll"
+          ],
+          "answer": 1,
+          "explanation": "Isotope experiments showed that the released O₂ comes from water split in the light-dependent reactions.",
+          "difficulty": 2
+        },
+        {
+          "id": "bio-photosynthesis:q2",
+          "type": "mcq",
+          "prompt": "Most of a tree's dry mass comes from:",
+          "options": [
+            "Soil minerals",
+            "Water",
+            "Carbon dioxide in the air",
+            "Sunlight"
+          ],
+          "answer": 2,
+          "explanation": "Carbon fixed from atmospheric CO₂ makes up most of a plant's dry mass. Light provides energy, not matter.",
+          "difficulty": 2
+        },
+        {
+          "id": "bio-photosynthesis:q3",
+          "type": "truefalse",
+          "prompt": "Plant cells carry out respiration as well as photosynthesis.",
+          "answer": true,
+          "explanation": "All living cells respire, including plant cells, both day and night.",
+          "difficulty": 1
+        },
+        {
+          "id": "bio-photosynthesis:q4",
+          "type": "mcq",
+          "prompt": "Why do most leaves look green?",
+          "options": [
+            "Chlorophyll absorbs green light",
+            "Chlorophyll reflects green light while absorbing red and blue",
+            "Leaves contain green water",
+            "Green light is the strongest in sunlight"
+          ],
+          "answer": 1,
+          "explanation": "We see the wavelengths that are reflected; chlorophyll absorbs red and blue strongly and reflects much of the green.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "bio-cell",
+          "type": "prerequisite"
+        },
+        {
+          "id": "chem-balancing-equations",
+          "type": "prerequisite"
+        },
+        {
+          "id": "anat-lungs",
+          "type": "related",
+          "note": "Your lungs supply the oxygen that respiration needs."
+        },
+        {
+          "id": "space-stars",
+          "type": "related",
+          "note": "The energy comes from fusion in the Sun."
+        }
+      ],
+      "advanced": "RuBisCO may be the most abundant protein on Earth, partly because it is slow and inefficient: it sometimes grabs O₂ instead of CO₂, a wasteful process called photorespiration that worsens in hot, dry conditions. C4 plants such as maize and sugarcane, and CAM plants such as cacti and pineapple, evolved ways to concentrate CO₂ around RuBisCO, which is why they thrive in hot climates.\n\nRespiration's full breakdown of one glucose molecule yields roughly 30–32 ATP in modern estimates (older textbooks say 36–38). The process runs through glycolysis in the cytoplasm, the Krebs cycle in the mitochondrial matrix, and the electron transport chain, which pumps protons across the inner mitochondrial membrane to drive the enzyme ATP synthase like a turbine.",
+      "revision": [
+        "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll).",
+        "Respiration is the reverse and happens in all living cells.",
+        "Light reactions split water → O₂, ATP, NADPH.",
+        "Calvin cycle fixes CO₂ into sugar (enzyme: RuBisCO).",
+        "Released O₂ comes from water; plant mass comes from CO₂.",
+        "Leaves are green because chlorophyll reflects green light."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Biology 2e, Ch. 7–8: Cellular Respiration and Photosynthesis",
+          "url": "https://openstax.org/details/books/biology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "anat-heart",
+      "subjectId": "anatomy",
+      "title": "The Heart and Circulatory System",
+      "summary": "A four-chambered double pump that moves about five litres of blood a minute: how it works, what the sounds mean, and how blood pressure arises.",
+      "level": "foundation",
+      "minutes": 13,
+      "tags": [
+        "heart",
+        "circulation",
+        "blood",
+        "arteries",
+        "veins",
+        "blood pressure",
+        "anatomy",
+        "cardiovascular"
+      ],
+      "aliases": [
+        "circulatory system",
+        "cardiovascular system",
+        "how the heart works"
+      ],
+      "whatIsIt": "The heart is a muscular pump about the size of a fist, lying slightly left of centre in the chest. It has four chambers: two upper atria that receive blood and two lower ventricles that pump it out. Valves between them keep blood flowing one way.\n\nThe circulatory system is a closed loop of vessels: arteries carry blood away from the heart, capillaries exchange materials with tissues, and veins return blood to the heart.",
+      "imagine": "Picture two pumps glued side by side. The right pump sends tired, oxygen-poor blood on a short trip to the lungs to collect oxygen. The left pump sends that refreshed blood on a long trip around the whole body. Because the left pump has the harder job, its muscle wall is much thicker.",
+      "howItWorks": [
+        "Oxygen-poor blood from the body enters the right atrium through the venae cavae.",
+        "It passes through the tricuspid valve into the right ventricle, which pumps it through the pulmonary valve to the lungs.",
+        "In the lungs, blood releases CO₂ and picks up oxygen, then returns through the pulmonary veins to the left atrium.",
+        "It passes through the mitral valve into the left ventricle, which pumps it through the aortic valve into the aorta and out to the body.",
+        "A natural pacemaker, the sinoatrial (SA) node, sends electrical impulses that make the atria contract, then the ventricles, about 60–100 times a minute at rest in adults.",
+        "The “lub-dub” sound is the valves snapping shut: “lub” as the atrioventricular valves close, “dub” as the aortic and pulmonary valves close."
+      ],
+      "whyItWorks": "Fluid flows from high pressure to low pressure. When the ventricle contracts, the pressure inside rises above that in the artery, pushing the valve open and blood out. When it relaxes, pressure falls, the valve closes, and backflow is prevented. Valves work like one-way doors that only open when pushed from the correct side.\n\nTwo separate circuits (pulmonary and systemic) let the body send blood through the delicate lungs at low pressure while still delivering it to the rest of the body at higher pressure.",
+      "formulas": [
+        {
+          "id": "cardiac-output",
+          "name": "Cardiac output",
+          "expression": "CO = SV × HR",
+          "variables": [
+            {
+              "symbol": "CO",
+              "meaning": "cardiac output (blood pumped per minute by one ventricle)",
+              "unit": "L/min"
+            },
+            {
+              "symbol": "SV",
+              "meaning": "stroke volume (blood per beat)",
+              "unit": "L"
+            },
+            {
+              "symbol": "HR",
+              "meaning": "heart rate",
+              "unit": "beats/min"
+            }
+          ],
+          "example": "70 mL per beat × 70 beats/min = 4.9 L/min, close to the total blood volume of an adult (about 5 L)."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Blood pressure readings",
+          "body": "A reading like 120/80 mmHg gives systolic pressure (when the ventricles contract) over diastolic pressure (when they relax). Persistently high pressure strains the heart and vessels over years."
+        },
+        {
+          "title": "Exercise",
+          "body": "During hard exercise, heart rate and stroke volume both rise, and cardiac output can increase four- to fivefold in fit people."
+        },
+        {
+          "title": "Pacemakers",
+          "body": "When the heart's own electrical system fails, an implanted device can deliver small, timed electrical pulses to keep it beating regularly."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "heart-path",
+          "name": "Remembering the route",
+          "normal": "Memorise the chambers and valves as a list.",
+          "shortcut": "Body → Right side → Lungs → Left side → Body. And: “Try Pulling My Aorta” for the valves in order: Tricuspid, Pulmonary, Mitral, Aortic.",
+          "why": "Blood must visit the lungs between every trip around the body, and passes the valves in exactly that order.",
+          "validWhen": "Recalling the order of circulation through the heart.",
+          "notWhen": "Describing fetal circulation, which bypasses the lungs through openings that normally close after birth.",
+          "examples": [
+            "Vena cava → RA → (T) → RV → (P) → lungs → LA → (M) → LV → (A) → aorta"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "Arteries carry oxygen-rich blood and veins carry oxygen-poor blood.",
+          "fact": "Arteries carry blood away from the heart; veins carry it towards. The pulmonary artery carries oxygen-poor blood to the lungs, and the pulmonary veins carry oxygen-rich blood back."
+        },
+        {
+          "myth": "Blood in veins is blue.",
+          "fact": "Blood is always red: bright red when oxygen-rich, darker red when oxygen-poor. Veins look bluish because of how skin scatters and absorbs light."
+        },
+        {
+          "myth": "The heart is on the left side of the chest.",
+          "fact": "It sits nearly central, behind the breastbone, tilted so that its strongest beat is felt slightly to the left."
+        }
+      ],
+      "questions": [
+        {
+          "id": "anat-heart:q1",
+          "type": "mcq",
+          "prompt": "Which chamber pumps oxygen-rich blood to the whole body?",
+          "options": [
+            "Right atrium",
+            "Right ventricle",
+            "Left atrium",
+            "Left ventricle"
+          ],
+          "answer": 3,
+          "explanation": "The left ventricle pumps through the aorta to the systemic circulation, which is why its wall is thickest.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-heart:q2",
+          "type": "truefalse",
+          "prompt": "All arteries carry oxygen-rich blood.",
+          "answer": false,
+          "explanation": "The pulmonary artery carries oxygen-poor blood from the right ventricle to the lungs.",
+          "difficulty": 2
+        },
+        {
+          "id": "anat-heart:q3",
+          "type": "numeric",
+          "prompt": "A heart pumps 70 mL per beat at 72 beats per minute. What is the cardiac output in litres per minute?",
+          "answer": 5.04,
+          "tolerance": 0.01,
+          "unit": "L/min",
+          "explanation": "70 mL × 72 = 5040 mL/min = 5.04 L/min.",
+          "difficulty": 2
+        },
+        {
+          "id": "anat-heart:q4",
+          "type": "mcq",
+          "prompt": "What causes the “lub-dub” heart sounds?",
+          "options": [
+            "Blood hitting the ribs",
+            "Valves closing",
+            "The heart muscle stretching",
+            "Air in the chest"
+          ],
+          "answer": 1,
+          "explanation": "“Lub” is the atrioventricular valves closing; “dub” is the semilunar (aortic and pulmonary) valves closing.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "phys-pressure",
+          "type": "prerequisite",
+          "note": "Blood flows from high to low pressure."
+        },
+        {
+          "id": "anat-lungs",
+          "type": "related"
+        },
+        {
+          "id": "bio-cell",
+          "type": "prerequisite"
+        }
+      ],
+      "advanced": "Heart muscle (cardiac muscle) is unique: its cells are linked by intercalated discs with gap junctions, letting electrical signals spread from cell to cell so the chambers contract as a unit. After the SA node fires, the signal is delayed about a tenth of a second at the atrioventricular (AV) node, giving the atria time to finish emptying before the ventricles contract. An electrocardiogram (ECG) records these electrical events from the skin: the P wave (atria), the QRS complex (ventricles), and the T wave (ventricular recovery).\n\nThe Frank–Starling mechanism explains how the heart matches output to input: the more the ventricle is stretched by incoming blood, the more forcefully it contracts, so the left and right sides automatically stay in balance.",
+      "revision": [
+        "Four chambers: two atria (receive), two ventricles (pump).",
+        "Right side → lungs; left side → body.",
+        "Valves in order: tricuspid, pulmonary, mitral, aortic.",
+        "Arteries = away from the heart; veins = towards.",
+        "SA node is the natural pacemaker; resting rate ~60–100 bpm.",
+        "Cardiac output = stroke volume × heart rate ≈ 5 L/min at rest."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, Ch. 19: The Cardiovascular System: The Heart",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "anat-lungs",
+      "subjectId": "anatomy",
+      "title": "The Lungs and Breathing",
+      "summary": "How a muscle under your lungs uses pressure physics to pull air in, and how oxygen crosses into your blood through hundreds of millions of tiny sacs.",
+      "level": "foundation",
+      "minutes": 11,
+      "tags": [
+        "lungs",
+        "breathing",
+        "respiration",
+        "alveoli",
+        "diaphragm",
+        "gas exchange",
+        "oxygen",
+        "anatomy"
+      ],
+      "aliases": [
+        "respiratory system",
+        "how breathing works",
+        "alveoli"
+      ],
+      "whatIsIt": "The respiratory system moves air in and out of the body and exchanges gases between air and blood. Air travels down the windpipe (trachea), which splits into two bronchi and then into ever-smaller bronchioles, ending in hundreds of millions of tiny air sacs called alveoli.\n\nIn the alveoli, oxygen passes into the blood and carbon dioxide passes out. Spread flat, their combined surface would cover roughly 50 to 100 square metres, a sizeable part of a tennis court.",
+      "imagine": "Squeeze an empty plastic bottle, put its mouth in water, and let go: water rushes in because the bottle's volume grew and its inside pressure dropped. Your chest works the same way with air: the diaphragm enlarges the chest, pressure in the lungs falls, and the atmosphere pushes air in.",
+      "howItWorks": [
+        "To breathe in, the dome-shaped diaphragm contracts and flattens, and the muscles between the ribs lift the rib cage up and out.",
+        "The chest cavity's volume increases, so the pressure inside the lungs falls slightly below atmospheric pressure.",
+        "Air flows in from the higher pressure outside to the lower pressure inside.",
+        "To breathe out at rest, the muscles simply relax; the elastic lungs recoil, volume falls, pressure rises, and air flows out.",
+        "In each alveolus, oxygen diffuses across a wall less than a thousandth of a millimetre thick into the surrounding capillaries, where it binds to haemoglobin in red blood cells. CO₂ diffuses the other way."
+      ],
+      "whyItWorks": "For a fixed amount of gas at constant temperature, pressure and volume are inversely related (Boyle's law). Breathing exploits this: changing the chest's volume changes the lung pressure, and air moves down the pressure difference.\n\nGas exchange works by diffusion, the net movement of molecules from higher to lower concentration. It is fast only over short distances and large areas, which is exactly what the alveoli provide: an enormous surface and an extremely thin barrier, with fresh air on one side and constantly flowing blood on the other keeping the concentration difference high.",
+      "formulas": [
+        {
+          "id": "boyle",
+          "name": "Boyle's law",
+          "expression": "P₁ × V₁ = P₂ × V₂",
+          "variables": [
+            {
+              "symbol": "P",
+              "meaning": "gas pressure",
+              "unit": "Pa"
+            },
+            {
+              "symbol": "V",
+              "meaning": "gas volume",
+              "unit": "L"
+            }
+          ],
+          "notes": "Holds for a fixed amount of gas at constant temperature."
+        },
+        {
+          "id": "minute-ventilation",
+          "name": "Minute ventilation",
+          "expression": "V_E = breathing rate × tidal volume",
+          "variables": [
+            {
+              "symbol": "V_E",
+              "meaning": "air breathed per minute",
+              "unit": "L/min"
+            },
+            {
+              "symbol": "tidal volume",
+              "meaning": "air per breath (≈ 0.5 L at rest)",
+              "unit": "L"
+            }
+          ],
+          "example": "12 breaths/min × 0.5 L = 6 L/min."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Carbon monoxide poisoning",
+          "body": "Carbon monoxide binds to haemoglobin more than 200 times more strongly than oxygen does, blocking oxygen transport. This is why faulty gas heaters and burning charcoal in closed rooms are so dangerous, and why CO alarms save lives."
+        },
+        {
+          "title": "Altitude",
+          "body": "At high altitude each breath contains fewer oxygen molecules. Over days to weeks, the body adapts by breathing faster and producing more red blood cells."
+        },
+        {
+          "title": "Rescue breaths",
+          "body": "Exhaled air still contains about 16% oxygen (compared with about 21% in fresh air), enough to help oxygenate someone who is not breathing."
+        }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        {
+          "myth": "The lungs have muscles that inflate them.",
+          "fact": "Lungs contain no skeletal muscle for breathing. They are pulled open by the diaphragm and rib muscles and recoil passively."
+        },
+        {
+          "myth": "We breathe out only carbon dioxide.",
+          "fact": "Exhaled air is still mostly nitrogen and about 16% oxygen, with roughly 4% carbon dioxide."
+        },
+        {
+          "myth": "The urge to breathe comes from low oxygen.",
+          "fact": "It is driven mainly by rising carbon dioxide, detected as a change in blood acidity by sensors in the brainstem."
+        }
+      ],
+      "questions": [
+        {
+          "id": "anat-lungs:q1",
+          "type": "mcq",
+          "prompt": "What happens to the pressure inside the lungs when the diaphragm contracts?",
+          "options": [
+            "It rises above atmospheric pressure",
+            "It falls below atmospheric pressure",
+            "It stays the same",
+            "It becomes zero"
+          ],
+          "answer": 1,
+          "explanation": "The chest volume increases, so lung pressure falls (Boyle's law) and air flows in.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-lungs:q2",
+          "type": "numeric",
+          "prompt": "Someone breathes 15 times a minute with a tidal volume of 0.5 L. What is their minute ventilation in L/min?",
+          "answer": 7.5,
+          "unit": "L/min",
+          "explanation": "15 × 0.5 = 7.5 L/min.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-lungs:q3",
+          "type": "truefalse",
+          "prompt": "Exhaled air contains no oxygen.",
+          "answer": false,
+          "explanation": "It still contains about 16% oxygen, which is why rescue breaths can help.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-lungs:q4",
+          "type": "mcq",
+          "prompt": "Why are alveoli good at gas exchange?",
+          "options": [
+            "They are thick and muscular",
+            "Huge combined surface area and very thin walls",
+            "They store oxygen for later",
+            "They pump air actively"
+          ],
+          "answer": 1,
+          "explanation": "Diffusion is fastest across large areas and short distances.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "phys-pressure",
+          "type": "prerequisite"
+        },
+        {
+          "id": "anat-heart",
+          "type": "related",
+          "note": "The right ventricle pumps blood to the lungs."
+        },
+        {
+          "id": "bio-photosynthesis",
+          "type": "related"
+        }
+      ],
+      "advanced": "Alveoli are coated with surfactant, a mixture of lipids and proteins that lowers surface tension. Without it, the smallest alveoli would collapse (by the Laplace relation, pressure needed to keep a bubble open is inversely proportional to its radius). Premature babies may not yet make enough surfactant, causing respiratory distress; synthetic surfactant treatment has saved very many lives.\n\nHaemoglobin binds oxygen cooperatively: once one of its four sites binds O₂, the others bind more readily. This gives an S-shaped oxygen dissociation curve, so haemoglobin loads fully in the lungs yet releases oxygen readily in active tissues. Higher CO₂, acidity and temperature in working muscles shift the curve to release even more (the Bohr effect).",
+      "revision": [
+        "Airway: trachea → bronchi → bronchioles → alveoli.",
+        "Inhale: diaphragm contracts, volume up, pressure down, air in.",
+        "Exhale at rest: passive recoil.",
+        "Boyle's law: P₁V₁ = P₂V₂.",
+        "Gas exchange by diffusion across very thin, huge-area alveoli.",
+        "Breathing drive comes mainly from CO₂ levels."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, Ch. 22: The Respiratory System",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "anat-skeleton",
+      "subjectId": "anatomy",
+      "title": "Bones, Joints and the Skeleton as a Machine",
+      "summary": "Why bone is a living composite like reinforced concrete, how joints move, and how your arm is a lever that trades force for speed.",
+      "level": "foundation",
+      "minutes": 12,
+      "tags": [
+        "skeleton",
+        "bones",
+        "joints",
+        "levers",
+        "calcium",
+        "collagen",
+        "biomechanics",
+        "anatomy"
+      ],
+      "aliases": [
+        "skeletal system",
+        "bones",
+        "biomechanics",
+        "206 bones"
+      ],
+      "whatIsIt": "The adult human skeleton has 206 bones. It supports the body, protects organs (the skull guards the brain, the ribs the heart and lungs), anchors muscles for movement, stores calcium and phosphate, and, inside the marrow, makes blood cells.\n\nNewborns have roughly 270–300 bony elements, many partly cartilage, which fuse during growth; for example, several skull bones and the bones at the base of the spine merge.",
+      "imagine": "Reinforced concrete combines hard, brittle concrete with flexible steel bars that resist bending. Bone does the same with a mineral, calcium phosphate (hydroxyapatite), for hardness and a protein, collagen, for toughness. Remove the mineral and a bone bends like rubber; remove the collagen and it shatters like chalk.",
+      "howItWorks": [
+        "Bone tissue is roughly two-thirds mineral and one-third organic material (mainly collagen) by weight, plus water.",
+        "Long bones have a dense outer shell (compact bone) and a lightweight inner lattice (spongy bone) whose struts line up with the forces the bone carries.",
+        "Bones are constantly remodelled: osteoclasts dissolve old bone and osteoblasts lay down new bone, so the adult skeleton is gradually replaced over the years.",
+        "Joints connect bones. Synovial joints, such as the knee and hip, have cartilage-covered ends and lubricating fluid inside a capsule.",
+        "Types of synovial joint include hinge (elbow, knee), ball-and-socket (hip, shoulder), pivot (top of the neck), saddle (base of the thumb) and gliding (wrist bones).",
+        "Muscles pull on bones through tendons; ligaments connect bone to bone and stabilise joints."
+      ],
+      "whyItWorks": "Bones and muscles form levers. A lever has a pivot (the fulcrum), an effort and a load. At equilibrium, effort × effort distance = load × load distance from the pivot.\n\nIn the forearm the elbow is the pivot, the biceps attaches only about 4–5 cm from it, and the hand holds a load about 30–35 cm away. So the biceps must pull with around seven times the load's weight. The payoff is speed and range: a small shortening of the muscle swings the hand through a large arc quickly. Most limb levers in the body make this trade, sacrificing force for speed.",
+      "formulas": [
+        {
+          "id": "lever",
+          "name": "Law of the lever (moments)",
+          "expression": "F_effort × d_effort = F_load × d_load",
+          "variables": [
+            {
+              "symbol": "F",
+              "meaning": "force",
+              "unit": "N"
+            },
+            {
+              "symbol": "d",
+              "meaning": "perpendicular distance from the pivot",
+              "unit": "m"
+            }
+          ],
+          "example": "A 50 N load held 35 cm from the elbow, with the biceps attached 5 cm away: biceps force = 50 × 35 ÷ 5 = 350 N."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Exercise and bone strength",
+          "body": "Bone adapts to the loads it carries. Weight-bearing exercise increases bone density; long bed rest or spaceflight causes bone loss. Astronauts exercise daily on the International Space Station to limit it."
+        },
+        {
+          "title": "Joint replacements",
+          "body": "Worn hip and knee joints can be replaced with metal, ceramic and polymer parts that copy the ball-and-socket or hinge shapes of the originals."
+        },
+        {
+          "title": "Osteoporosis",
+          "body": "When bone removal outpaces bone formation, bones become porous and fragile. Calcium, vitamin D, exercise and medical treatment can slow it."
+        }
+      ],
+      "shortcuts": [],
+      "misconceptions": [
+        {
+          "myth": "Bones are dry, dead structures.",
+          "fact": "Living bone has blood vessels, nerves and cells, heals after fractures and is continually rebuilt."
+        },
+        {
+          "myth": "Babies and adults have the same number of bones.",
+          "fact": "Babies start with more bony elements, around 270–300, many of which fuse into the adult 206."
+        },
+        {
+          "myth": "Muscles can push bones as well as pull them.",
+          "fact": "Muscles can only pull (contract). Movement in two directions needs opposing muscle pairs, such as biceps and triceps."
+        }
+      ],
+      "questions": [
+        {
+          "id": "anat-skeleton:q1",
+          "type": "numeric",
+          "prompt": "How many bones are in a typical adult human skeleton?",
+          "answer": 206,
+          "explanation": "The adult skeleton has 206 bones, after many childhood bones fuse.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-skeleton:q2",
+          "type": "numeric",
+          "prompt": "A hand holds a 50 N weight 35 cm from the elbow. The biceps attaches 5 cm from the elbow. What force must the biceps exert, in N? (ignore the arm's own weight)",
+          "answer": 350,
+          "unit": "N",
+          "explanation": "Moments: F × 5 = 50 × 35, so F = 350 N.",
+          "difficulty": 2
+        },
+        {
+          "id": "anat-skeleton:q3",
+          "type": "mcq",
+          "prompt": "Which type of joint is the hip?",
+          "options": [
+            "Hinge",
+            "Pivot",
+            "Ball-and-socket",
+            "Saddle"
+          ],
+          "answer": 2,
+          "explanation": "The rounded head of the femur sits in the cup-shaped socket of the pelvis, allowing movement in many directions.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-skeleton:q4",
+          "type": "mcq",
+          "prompt": "Which component gives bone its toughness and slight flexibility?",
+          "options": [
+            "Calcium phosphate",
+            "Collagen",
+            "Marrow",
+            "Cartilage"
+          ],
+          "answer": 1,
+          "explanation": "Collagen fibres resist fracture and bending; the mineral provides hardness and stiffness.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "phys-newtons-laws",
+          "type": "prerequisite",
+          "note": "Forces and moments."
+        },
+        {
+          "id": "mfg-cement-concrete",
+          "type": "related",
+          "note": "Bone and reinforced concrete are both composites."
+        },
+        {
+          "id": "anat-heart",
+          "type": "related",
+          "note": "Bone marrow makes the blood the heart pumps."
+        }
+      ],
+      "advanced": "Wolff's law (1892) states that bone remodels to match the loads placed on it. Spongy-bone struts align with lines of principal stress, the same lines an engineer would draw for the head of a crane. At the cellular level, osteocytes buried in bone sense fluid flow through tiny channels when bone flexes and signal osteoblasts and osteoclasts accordingly.\n\nScaling matters too: as animals get bigger, weight grows with the cube of length while bone cross-section grows only with the square. Large animals therefore have proportionally thicker bones and more upright postures, a principle Galileo described in 1638.",
+      "revision": [
+        "Adult skeleton: 206 bones; newborns have more, which fuse.",
+        "Bone = mineral (hard) + collagen (tough): a living composite.",
+        "Bone constantly remodels and responds to load.",
+        "Joint types: hinge, ball-and-socket, pivot, saddle, gliding.",
+        "Lever law: effort × distance = load × distance.",
+        "Most body levers trade force for speed and range."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, Ch. 6, 9 and 11: Bone Tissue, Joints, and Muscle Mechanics",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "anat-eye",
+      "subjectId": "anatomy",
+      "title": "The Eye and How We See",
+      "summary": "A living camera: how the cornea and lens focus light, how rods and cones turn it into signals, and how glasses correct blurry vision.",
+      "level": "intermediate",
+      "minutes": 12,
+      "tags": [
+        "eye",
+        "vision",
+        "lens",
+        "retina",
+        "rods",
+        "cones",
+        "optics",
+        "myopia",
+        "anatomy"
+      ],
+      "aliases": [
+        "how the eye works",
+        "vision",
+        "short sight",
+        "long sight",
+        "spectacles"
+      ],
+      "safety": "Never look directly at the Sun, even briefly or through sunglasses, binoculars or a camera. It can permanently damage the retina. Use certified eclipse viewers or pinhole projection.",
+      "whatIsIt": "The eye is an optical instrument that focuses light onto a light-sensitive layer, the retina, at the back of the eyeball. The retina converts light into electrical signals that travel along the optic nerve to the brain, which builds the picture we experience.\n\nIn many ways it works like a camera: a lens system focuses light, an iris controls how much enters, and a sensor records it.",
+      "imagine": "In a dark room with a tiny hole in one curtain, an upside-down image of the outside scene appears on the opposite wall. That is a camera obscura. Your eye is a camera obscura with a lens: the image on your retina is upside down too, and your brain turns it the right way up.",
+      "howItWorks": [
+        "Light passes through the cornea, the clear front window, which does about two-thirds of the eye's focusing.",
+        "The iris (the coloured ring) widens or narrows the pupil to control how much light enters.",
+        "The lens fine-tunes focus. Ciliary muscles change its shape: rounder for near objects, flatter for distant ones (accommodation).",
+        "Light reaches the retina, where about 120 million rods detect dim light and about 6 million cones detect colour and fine detail.",
+        "Three kinds of cones respond most strongly to different ranges of wavelength (roughly long, medium and short); the brain compares their signals to perceive colour.",
+        "Where the optic nerve leaves the eye there are no receptors: a blind spot that the brain fills in."
+      ],
+      "whyItWorks": "Light bends (refracts) when it passes between materials in which it travels at different speeds. A curved surface bends rays from one point by different amounts so that they meet again at a point: a focus. The more curved the surface, the stronger the bending.\n\nIn short sight (myopia) the eyeball is a little too long, or the cornea too curved, so distant objects focus in front of the retina. A diverging (concave) lens spreads the rays slightly so they focus further back. In long sight (hyperopia) the focus falls behind the retina, and a converging (convex) lens corrects it. With age the lens stiffens and cannot round up for near work (presbyopia), which is why many people need reading glasses in their forties.",
+      "formulas": [
+        {
+          "id": "lens-power",
+          "name": "Lens power",
+          "expression": "P = 1 ÷ f",
+          "variables": [
+            {
+              "symbol": "P",
+              "meaning": "power",
+              "unit": "dioptre (D)"
+            },
+            {
+              "symbol": "f",
+              "meaning": "focal length (negative for diverging lenses)",
+              "unit": "m"
+            }
+          ],
+          "notes": "Spectacle prescriptions are written in dioptres. Minus = concave (for myopia); plus = convex.",
+          "example": "A −2.5 D lens has f = 1 ÷ (−2.5) = −0.4 m."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Night vision",
+          "body": "Rods are far more sensitive than cones but don't distinguish colour, which is why colours fade in moonlight. Dim stars are easier to see slightly to the side of where you look, because rods are more plentiful away from the cone-packed centre (the fovea)."
+        },
+        {
+          "title": "Colour blindness",
+          "body": "The most common form, red–green colour vision deficiency, results from altered or missing long- or medium-wavelength cones. It is far more common in males because the genes involved are on the X chromosome."
+        },
+        {
+          "title": "Cameras and phones",
+          "body": "Phone cameras copy the eye's design: lens, aperture and a sensor of millions of light-detecting pixels, often with red, green and blue filters standing in for cones."
+        }
+      ],
+      "shortcuts": [
+        {
+          "id": "minus-myopia",
+          "name": "Which lens fixes which problem",
+          "normal": "Draw ray diagrams to work out where light focuses.",
+          "shortcut": "Myopia → Minus (concave) lens. Hyperopia → plus (convex) lens. Both short words start the same way: “My-” / “Mi-nus”.",
+          "why": "Myopic eyes focus too strongly, so a lens that weakens focus is needed; hyperopic eyes focus too weakly and need extra converging power.",
+          "validWhen": "Simple short or long sight.",
+          "notWhen": "Astigmatism (an unevenly curved cornea), which needs cylindrical lenses, or presbyopia combined with myopia, which may need bifocals or progressive lenses.",
+          "examples": [
+            "Prescription −1.75 D → myopia",
+            "Reading glasses +2.0 D → presbyopia or hyperopia"
+          ]
+        }
+      ],
+      "misconceptions": [
+        {
+          "myth": "The lens does most of the focusing.",
+          "fact": "The cornea provides most of the focusing power; the lens adjusts it for different distances."
+        },
+        {
+          "myth": "Reading in dim light permanently damages your eyes.",
+          "fact": "It can cause temporary eye strain and tiredness, but there is no good evidence that it causes lasting damage."
+        },
+        {
+          "myth": "We see with our eyes alone.",
+          "fact": "The eyes capture light; seeing is constructed by the brain, which fills in the blind spot, flips the image and interprets colour, depth and motion."
+        }
+      ],
+      "questions": [
+        {
+          "id": "anat-eye:q1",
+          "type": "mcq",
+          "prompt": "Which type of lens corrects short sight (myopia)?",
+          "options": [
+            "Converging (convex)",
+            "Diverging (concave)",
+            "Cylindrical",
+            "No lens can correct it"
+          ],
+          "answer": 1,
+          "explanation": "Myopic eyes focus distant light in front of the retina; a diverging lens moves the focus back.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-eye:q2",
+          "type": "numeric",
+          "prompt": "A spectacle lens has a power of −2.5 dioptres. What is its focal length in metres?",
+          "answer": -0.4,
+          "unit": "m",
+          "explanation": "f = 1/P = 1/(−2.5) = −0.4 m. Negative means a diverging lens.",
+          "difficulty": 2
+        },
+        {
+          "id": "anat-eye:q3",
+          "type": "truefalse",
+          "prompt": "The image formed on the retina is upside down.",
+          "answer": true,
+          "explanation": "Like a camera, the eye's lens system forms an inverted image; the brain interprets it upright.",
+          "difficulty": 1
+        },
+        {
+          "id": "anat-eye:q4",
+          "type": "mcq",
+          "prompt": "Which retinal cells are mainly responsible for vision in dim light?",
+          "options": [
+            "Cones",
+            "Rods",
+            "Ganglion cells",
+            "Iris cells"
+          ],
+          "answer": 1,
+          "explanation": "Rods are highly sensitive to low light but do not detect colour.",
+          "difficulty": 1
+        }
+      ],
+      "related": [
+        {
+          "id": "every-sky-blue",
+          "type": "related",
+          "note": "What colour we see depends on light and on our cones."
+        },
+        {
+          "id": "bio-cell",
+          "type": "prerequisite"
+        },
+        {
+          "id": "space-stars",
+          "type": "related"
+        }
+      ],
+      "advanced": "Rods contain the pigment rhodopsin. When a photon is absorbed, part of the molecule (retinal) changes shape, starting a chemical cascade that amplifies a single photon's effect enormously; fully dark-adapted rods can respond to single photons. Retinal is made from vitamin A, which is why severe vitamin A deficiency causes night blindness, still a significant problem in parts of the world.\n\nThe vertebrate retina appears “wired backwards”: light must pass through nerve layers before reaching the receptors, and the nerves must exit through the retina, creating the blind spot. Octopus eyes, which evolved independently, have receptors facing the light and no blind spot, a famous example of how evolution reaches similar solutions by different routes.",
+      "revision": [
+        "Cornea does most focusing; lens adjusts (accommodation).",
+        "Iris controls pupil size.",
+        "Rods: dim light, no colour. Cones: colour and detail (three types).",
+        "Retinal image is inverted; the brain corrects it.",
+        "Myopia → concave (minus) lens; hyperopia → convex (plus).",
+        "P = 1/f (dioptres, f in metres)."
+      ],
+      "sources": [
+        {
+          "title": "OpenStax College Physics 2e, Ch. 26: Vision and Optical Instruments",
+          "url": "https://openstax.org/details/books/college-physics-2e",
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, Ch. 14.1: Sensory Perception",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+          "license": "CC BY 4.0"
+        }
+      ]
+    }
+  ]
+}
