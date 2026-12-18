@@ -163,3 +163,19 @@ test('best brain gym score per game', async () => {
   await repo.recordGym('memory', 5, 5, 1000);
   assert.deepEqual(await repo.bestGym('memory'), { best: 7, plays: 2 });
 });
+
+test('explore articles: cached for offline, saved ones kept, others pruned to 30', async () => {
+  const { repo, clock } = await setup();
+  await repo.cacheArticle('Black hole', '{"a":1}');
+  await repo.setArticleSaved('Black hole', true);
+  for (let i = 0; i < 35; i++) {
+    clock.advance(1000);
+    await repo.cacheArticle(`Topic ${i}`, '{}');
+  }
+  const hist = await repo.exploreHistory(100);
+  assert.equal(hist.length, 31);
+  assert.equal(hist[0].title, 'Black hole');
+  assert.equal(hist[0].saved, true);
+  assert.deepEqual(await repo.cachedArticle('Black hole'), { json: '{"a":1}', saved: true });
+  assert.equal(await repo.cachedArticle('Topic 0'), null);
+});

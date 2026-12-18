@@ -84,6 +84,8 @@ Tests use Node's built-in test runner and `node:sqlite`, so persistence is teste
 
 ## What's inside
 
+- **Explore anything:** search any topic in the world. Spark fetches the free Wikipedia article (Simple English first, then English), and turns it into short swipeable cards that Kai reads aloud with the phone's own voice. Each topic also gets "remember these 3 things", a memory trick (first letters of a list, or a key-word chain), three fill-in-the-blank questions, and related topics. Opened topics are kept for offline reading, and you can save favourites. This is ordinary text processing on the phone, not AI, and every article is credited to Wikipedia (CC BY-SA 4.0). Needs internet the first time you open a topic.
+- **Reels (the first tab):** every lesson is a full-screen, swipeable short video. Kai explains it out loud while the animation plays and the subtitles light up word by word. Each reel ends with a question; wrong answers bring the reel back later. Tabs: For You (mixed, with reviews) plus Maths, Physics & Chem, Body & Life, Space, Tech and Mind. Tap the animation to pause.
 - **Watch mode:** 49 lessons, each with 4–5 animated scenes, short captions and Kai's commentary. Tap the animation to replay it. The **Reduce motion** setting shows still frames.
 - **Read mode:** the full 12-step lesson: what, analogy, how, why, formulas, examples, shortcuts, misconceptions, quiz, connections, advanced, revision.
 - **Kai's quest, Rebuild Civilization:** 15 milestones unlocked by completing lessons.
@@ -95,6 +97,10 @@ Tests use Node's built-in test runner and `node:sqlite`, so persistence is teste
 ### How the animations work
 
 `src/visuals/` holds 54 hand-built SVG explainers (react-native-svg). Each one is a pure function of time and a `step`: a clock ticks about 30 times a second, and the picture is redrawn from it. That makes the animations deterministic and identical on Android, iOS and web, and easy to add. Lessons reference visuals by id in `src/content/packs/scenes.json`, and the content validator rejects unknown ids, missing scenes, or overly long captions.
+
+### Kai's voice
+
+Kai's voice is made with **Kokoro**, a free, open-source text-to-speech model (Apache-2.0), using the `af_heart` voice. The GitHub build turns every line Kai says into a small MP3 (`scripts/make_voice.py`) and packs them into the APK, so the app speaks fully offline with no paid service. The first build takes about 20 extra minutes to make all the clips; later builds reuse them and only voice new or changed lines. To make them on your own computer: `pip install kokoro-onnx soundfile` then `npm run voice`.
 
 ### Adding a lesson
 

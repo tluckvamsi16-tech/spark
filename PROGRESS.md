@@ -1,6 +1,25 @@
 # Spark: Project Progress
 
-_Last updated: 18 December 2026 · Phase 2 (practice and aptitude) complete · v1.2.0_
+_Last updated: 18 December 2026 · Explore update · v1.4.0_
+
+## Explore update: what changed
+- **Explore anything** removes the limit of hand-made topics. Search & Explore (and the search icon on Reels and Library) shows Spark lessons plus Wikipedia results. Opening a result builds an explainer: an intro card with the article's picture, one card per section (1–2 sentences each), "remember these 3 things", a memory trick, three fill-in-the-blank questions with sensible wrong options, and related topics.
+- Kai reads each card aloud with the phone's built-in text-to-speech (free, offline voice engine) and moves on when he finishes; questions wait for you.
+- If Spark has its own animated reel on the topic, Explore links straight to it.
+- Topics you open are stored for offline reading (30 most recent plus everything you save). Database v3.
+- Honest labelling: every explainer names its Wikipedia source and licence and says no AI wrote it.
+- 67 automated tests (9 new: section parsing, sentence splitting, memory tricks, quiz building, API parsing, offline cache).
+- Not yet verified: live Wikipedia responses on a phone (this build environment cannot reach Wikipedia, so tests use sample responses in the real API format).
+
+
+## Reels update: what changed
+- **Reels feed is now the first tab.** Every lesson plays as a full-screen vertical video: swipe up for the next one, tap to pause. Story-style progress bars, word-by-word subtitles, and a side rail with Voice, Save, Deep dive and Replay.
+- **Kai talks.** 332 voice clips generated with the free open-source Kokoro model (voice af_heart), packed into the app (about 10 MB) and working offline. Kai's mouth moves while he speaks. Maths and chemistry symbols are spelled out for the voice (₹, ×, ², CO₂ and so on). A voice switch is on the reel and in You → settings.
+- **Every reel ends with a question** that Kai reads out. Answers go into spaced repetition, so reels you get wrong come back in For You.
+- **For You plus subject tabs.** For You mixes subjects, slips a review reel in after every three new ones, and puts finished reels last.
+- **Library uses tabs** (Maths, Physics & Chem, Body & Life, Space, Tech, Mind) instead of one long list. Each lesson has a play button for its reel.
+- Lesson pages have a "Watch as a reel" button. Read mode, Exam Hall, Brain Gym, Kai's Lab and backups are unchanged.
+- 58 automated tests (5 new for reels, voice text and feed order).
 
 ## Phase 2: what changed
 - **Exam Hall:** timed tests and full mocks (Quantitative, Reasoning or Mixed; 10/20/30/50 questions; 30/45/60 s per question or untimed; three difficulty levels; optional −0.25 negative marking). The results screen shows score, accuracy, time, per-topic bars that link to the lesson, your slowest questions and a full review. Exam answers are kept out of the spaced-repetition deck.

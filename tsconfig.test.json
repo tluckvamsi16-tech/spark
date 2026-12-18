@@ -1,9 +1,22 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "types": ["node"],
+    "types": [
+      "node"
+    ],
     "noEmit": true
   },
-  "include": ["src/**/*.ts", "tests/**/*.ts"],
-  "exclude": ["node_modules", "src/app/**", "src/components/**", "src/state/**", "src/db/expoDriver.ts", "src/db/backupFile.ts"]
+  "include": [
+    "src/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "src/app/**",
+    "src/components/**",
+    "src/state/**",
+    "src/db/expoDriver.ts",
+    "src/db/backupFile.ts",
+    "src/voice/manifest.ts"
+  ]
 }
